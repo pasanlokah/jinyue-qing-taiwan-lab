@@ -1,0 +1,3678 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bcilung ru Uraw｜渡海、界線與變遷：宜蘭金岳清代臺灣探究站</title>
+  <meta name="description" content="國小五下社會第三單元〈成為清帝國的領土〉宜蘭南澳金岳部落×宜蘭澤敖利泰雅語文化回應互動探究教材網" />
+  <style>
+    :root {
+      --ink: #1e2824;
+      --muted: #52615b;
+      --paper: #fcfaf5;
+      --sand: #f4efe3;
+      --card: #ffffff;
+      --line: #dcd4c3;
+      --forest: #234c3c;
+      --forest-soft: #e6f0eb;
+      --stream: #1d6878;
+      --stream-soft: #e4f1f4;
+      --earth: #9c4a2d;
+      --earth-soft: #f7eae4;
+      --ochre: #b57b24;
+      --ochre-soft: #fbf3e2;
+      --ok: #1f6e4a;
+      --ok-bg: #e7f6ee;
+      --warn: #9b3b24;
+      --warn-bg: #fcece8;
+      --radius: 16px;
+      --shadow: 0 8px 24px rgba(30, 40, 36, 0.07);
+      --max: 1060px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.72;
+      font-size: 16px;
+    }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background: var(--forest); color: #fff; padding: 10px 16px; z-index: 1000;
+    }
+    .skip-link:focus { left: 12px; top: 12px; border-radius: 8px; }
+
+    /* Header & Nav */
+    header.topbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(252, 250, 245, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: var(--max); margin: 0 auto; padding: 10px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--ink);
+    }
+    .brand-mark {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: linear-gradient(135deg, var(--forest), var(--stream));
+      display: grid; place-items: center; color: #fff; flex-shrink: 0;
+    }
+    .brand-title { font-weight: 800; font-size: 1.04rem; line-height: 1.2; }
+    .brand-sub { font-size: 0.78rem; color: var(--muted); }
+
+    nav.main-nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    nav.main-nav a {
+      text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.92rem;
+      padding: 7px 13px; border-radius: 999px; transition: background .2s, color .2s;
+    }
+    nav.main-nav a:hover { background: var(--sand); }
+    nav.main-nav a[aria-current="page"] { background: var(--forest); color: #fff; }
+    .pill-log {
+      background: var(--ochre-soft); color: #7a4f0f !important; border: 1px solid #e7d1a4;
+    }
+    .pill-log[aria-current="page"] { background: var(--ochre) !important; color: #fff !important; border-color: var(--ochre); }
+
+    /* Main Container */
+    main { max-width: var(--max); margin: 0 auto; padding: 24px 20px 64px; }
+    main:focus { outline: none; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(145deg, #f3efe4 0%, #e7f0eb 100%);
+      border: 1px solid var(--line); border-radius: 22px; overflow: hidden;
+      display: grid; grid-template-columns: 1.05fr 1fr; gap: 0; box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .hero-copy { padding: 30px 30px 28px; display: flex; flex-direction: column; justify-content: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 6px; width: fit-content;
+      font-size: 0.82rem; font-weight: 700; color: var(--forest);
+      background: #fff; border: 1px solid #cfe0d7; border-radius: 999px; padding: 4px 12px;
+      margin-bottom: 12px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 3.2vw, 2.3rem); line-height: 1.25; color: var(--forest); }
+    .hero .atayal-sub { font-size: 1.02rem; font-weight: 700; color: var(--earth); margin: 0 0 12px; }
+    .hero p.lead { margin: 0 0 20px; color: var(--muted); font-size: 1rem; }
+    .hero-media { position: relative; min-height: 270px; background: #dce7e1; }
+    .hero-media img {
+      width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in;
+    }
+    .media-caption-badge {
+      position: absolute; bottom: 10px; right: 10px;
+      background: rgba(30, 40, 36, 0.72); color: #fff; font-size: 0.76rem;
+      padding: 4px 10px; border-radius: 999px; pointer-events: none;
+    }
+
+    /* Buttons */
+    .btn-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    button, .btn {
+      font: inherit; cursor: pointer; border-radius: 12px; padding: 10px 18px;
+      font-weight: 700; border: 1px solid transparent; text-decoration: none;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      transition: transform .15s, background .2s, box-shadow .2s;
+    }
+    button:active, .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--forest); color: #fff; }
+    .btn-primary:hover { background: #1a3a2d; }
+    .btn-secondary { background: #fff; color: var(--forest); border-color: #b7cbbd; }
+    .btn-secondary:hover { background: var(--forest-soft); }
+    .btn-stream { background: var(--stream); color: #fff; }
+    .btn-stream:hover { background: #15515e; }
+    .btn-earth { background: var(--earth); color: #fff; }
+    .btn-earth:hover { background: #7f3a21; }
+    .btn-sm { padding: 6px 12px; font-size: 0.86rem; border-radius: 9px; }
+    button:disabled { opacity: 0.48; cursor: not-allowed; }
+
+    /* Cards & Sections */
+    .section-block {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow);
+    }
+    .section-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+    .stage-tag {
+      display: inline-block; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em;
+      padding: 3px 10px; border-radius: 999px; margin-bottom: 6px;
+    }
+    .tag-engage { background: var(--ochre-soft); color: #84540f; }
+    .tag-focus { background: var(--stream-soft); color: var(--stream); }
+    .tag-org { background: var(--forest-soft); color: var(--forest); }
+    .tag-transfer { background: var(--earth-soft); color: var(--earth); }
+
+    h2 { margin: 0 0 8px; font-size: 1.38rem; color: var(--ink); line-height: 1.35; }
+    h3 { margin: 0 0 8px; font-size: 1.1rem; color: var(--forest); }
+
+    /* Vocab Strip */
+    .vocab-box {
+      background: var(--sand); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 16px 20px; margin-bottom: 22px;
+    }
+    .vocab-box summary {
+      font-weight: 800; color: var(--earth); cursor: pointer; list-style: none;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .vocab-box summary::-webkit-details-marker { display: none; }
+    .vocab-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 10px; margin-top: 14px;
+    }
+    .vocab-chip {
+      background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+    }
+    .vocab-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .vocab-word { font-weight: 800; color: var(--forest); font-size: 1rem; }
+    .vocab-zh { font-size: 0.88rem; color: var(--ink); font-weight: 600; }
+    .vocab-note { font-size: 0.78rem; color: var(--muted); }
+    .btn-wand-audio {
+      padding: 4px 10px; font-size: 0.8rem; font-weight: 800; border-radius: 999px;
+      background: var(--ochre-soft); color: #7a4f0f; border: 1px solid #e2c48c;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 4px; width: fit-content;
+      transition: background .18s, transform .15s, color .18s;
+    }
+    .btn-wand-audio:hover { background: var(--ochre); color: #fff; border-color: var(--ochre); }
+    .btn-wand-audio.playing { background: var(--earth); color: #fff; border-color: var(--earth); }
+    .btn-wand-audio.playing .wand-ico { display: inline-block; animation: wandSpin .7s ease infinite; }
+    .audio-status-bar {
+      margin-top: 10px; font-size: 0.84rem; color: var(--stream); font-weight: 700; min-height: 1.4em;
+    }
+    .t-word {
+      font-weight: 700; color: var(--earth);
+      background: var(--earth-soft); padding: 1px 6px; border-radius: 6px; font-size: 0.94em;
+    }
+
+    /* Route Grid */
+    .route-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .station-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 20px; display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform .18s, border-color .2s;
+    }
+    .station-card:hover { transform: translateY(-2px); border-color: var(--forest); }
+    .station-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .station-num { font-size: 0.8rem; font-weight: 800; color: var(--stream); }
+    .status-pill {
+      font-size: 0.76rem; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+      background: var(--sand); color: var(--muted);
+    }
+    .status-pill.done { background: var(--ok-bg); color: var(--ok); }
+    .station-meta { font-size: 0.84rem; color: var(--muted); margin: 6px 0 14px; }
+
+    /* Knowledge Cards & SVG Figures */
+    .cards-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 12px; }
+    .info-card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+      padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .info-card .page-ref { font-size: 0.78rem; color: var(--muted); font-weight: 700; }
+    figure.diagram {
+      margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px;
+      overflow: hidden;
+    }
+    figure.diagram .diagram-stage {
+      width: 100%; display: block; cursor: zoom-in; background: #f8f6f0;
+    }
+    figure.diagram .diagram-stage img, figure.diagram .diagram-stage svg {
+      width: 100%; height: auto; display: block;
+    }
+    figure.diagram figcaption {
+      padding: 8px 12px; font-size: 0.82rem; color: var(--muted);
+      border-top: 1px solid #ede7da; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    }
+
+    /* Station PNG Record Export & Padlet Upload Box */
+    .padlet-export-box {
+      background: linear-gradient(145deg, #fffdf8 0%, #eef5f2 100%);
+      border: 1.5px solid #c3d6cc;
+    }
+    .padlet-export-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px; margin: 12px 0;
+    }
+    .padlet-section-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--ochre-soft); color: #7a4f0f; border: 1px solid #e2c48c;
+      padding: 3px 10px; border-radius: 999px; font-size: 0.84rem; font-weight: 800;
+    }
+    .padlet-preview-wrap {
+      margin-top: 14px; background: #fff; border: 1px solid var(--line);
+      border-radius: 12px; padding: 12px;
+    }
+    .padlet-preview-wrap img {
+      width: 100%; max-width: 740px; height: auto; display: block;
+      border-radius: 10px; border: 1px solid #e5dfd1; margin: 8px auto 0;
+    }
+
+    /* SVG Stage Animations (Unit 3) */
+    .u3-s1, .u3-s2, .u3-s3 { opacity: 0; pointer-events: none; }
+    .play-s1 .u3-default,
+    .play-s2 .u3-default,
+    .play-s3 .u3-default,
+    .play-all .u3-default { opacity: 0; transition: opacity 0.25s; }
+
+    .play-s1 .u3-s1 { animation: u3FadeIn 1.2s ease forwards; }
+    .play-s2 .u3-s2 { animation: u3FadeIn 1.2s ease forwards; }
+    .play-s3 .u3-s3 { animation: u3FadeIn 1.2s ease forwards; }
+
+    .play-s1 .pill-1 { fill: #fbe5de; stroke: #9c4a2d; stroke-width: 2.5; }
+    .play-s2 .pill-2 { fill: #fdf0d5; stroke: #b57b24; stroke-width: 2.5; }
+    .play-s3 .pill-3 { fill: #dff2e7; stroke: #1f6e4a; stroke-width: 2.5; }
+
+    .play-all .u3-s1 { animation: u3Seq1 9s ease forwards; }
+    .play-all .u3-s2 { animation: u3Seq2 9s ease forwards; }
+    .play-all .u3-s3 { animation: u3Seq3 9s ease forwards; }
+    .play-all .pill-1 { animation: u3Pill1 9s ease forwards; }
+    .play-all .pill-2 { animation: u3Pill2 9s ease forwards; }
+    .play-all .pill-3 { animation: u3Pill3 9s ease forwards; }
+
+    /* Specific motion accents */
+    .play-flow .anim-dash { stroke-dasharray: 420; stroke-dashoffset: 420; animation: u3Dash 2.2s ease-out forwards; }
+    .play-s1 .anim-dash, .play-s2 .anim-dash, .play-s3 .anim-dash { stroke-dasharray: 420; stroke-dashoffset: 420; animation: u3Dash 1.6s ease-out forwards; }
+    .play-all .anim-dash { stroke-dasharray: 420; stroke-dashoffset: 420; animation: u3Dash 2.4s ease-out forwards; }
+
+    .play-shift .anim-north-arrow { animation: u3ShiftUp 1.8s ease-out forwards; }
+    .play-shift .anim-pop, .play-s2 .anim-pop, .play-s3 .anim-pop { animation: u3Pop 0.9s ease-out forwards; transform-origin: center; }
+    .play-push .anim-boat { animation: u3SailEast 2.4s ease-in-out forwards; }
+    .play-boundary .anim-blue-line { stroke-dasharray: 380; stroke-dashoffset: 380; animation: u3Dash 2.1s ease-out forwards; }
+    .play-boundary .anim-expand-arrow { animation: u3ExpandMount 1.8s ease-out forwards; }
+    .play-train .anim-loco { animation: u3TrainRun 2.5s ease-out forwards; }
+    .play-train .anim-telegraph { animation: u3Pulse 0.8s ease-in-out 3; }
+
+    @keyframes u3FadeIn { 0% { opacity: 0; } 20%, 100% { opacity: 1; } }
+    @keyframes u3Seq1 { 0% { opacity: 0; } 4%, 31% { opacity: 1; } 34%, 100% { opacity: 0; } }
+    @keyframes u3Seq2 { 0%, 32% { opacity: 0; } 36%, 64% { opacity: 1; } 67%, 100% { opacity: 0; } }
+    @keyframes u3Seq3 { 0%, 65% { opacity: 0; } 70%, 100% { opacity: 1; } }
+    @keyframes u3Pill1 { 0%, 33% { fill: #fbe5de; stroke: #9c4a2d; stroke-width: 2.5; } 34%, 100% { fill: #f7f2e6; stroke: #dfd2b4; stroke-width: 1; } }
+    @keyframes u3Pill2 { 0%, 32% { fill: #f7f2e6; stroke: #dfd2b4; stroke-width: 1; } 33%, 66% { fill: #fdf0d5; stroke: #b57b24; stroke-width: 2.5; } 67%, 100% { fill: #f7f2e6; stroke: #dfd2b4; stroke-width: 1; } }
+    @keyframes u3Pill3 { 0%, 65% { fill: #f7f2e6; stroke: #dfd2b4; stroke-width: 1; } 66%, 100% { fill: #dff2e7; stroke: #1f6e4a; stroke-width: 2.5; } }
+    @keyframes u3Dash { to { stroke-dashoffset: 0; } }
+    @keyframes u3ShiftUp { 0% { transform: translateY(44px); opacity: 0.2; } 100% { transform: translateY(0); opacity: 1; } }
+    @keyframes u3Pop { 0% { transform: scale(0.8); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+    @keyframes u3SailEast { 0% { transform: translateX(-28px); opacity: 0.4; } 100% { transform: translateX(26px); opacity: 1; } }
+    @keyframes u3ExpandMount { 0% { transform: translateX(-18px); opacity: 0.2; } 100% { transform: translateX(0); opacity: 1; } }
+    @keyframes u3TrainRun { 0% { transform: translateX(-75px); opacity: 0.35; } 100% { transform: translateX(10px); opacity: 1; } }
+    @keyframes u3Pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes wandSpin {
+      0% { transform: rotate(0deg) scale(1); }
+      40% { transform: rotate(-20deg) scale(1.25); }
+      75% { transform: rotate(18deg) scale(1.15); }
+      100% { transform: rotate(0deg) scale(1); }
+    }
+    .wand-active { display: inline-block; animation: wandSpin .7s ease; }
+
+    /* Interactive Question Controls */
+    .q-box {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+      padding: 16px 18px; margin-bottom: 14px;
+    }
+    .q-title { font-weight: 700; margin-bottom: 10px; }
+    .opt-list { display: flex; flex-direction: column; gap: 8px; }
+    .opt-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      background: #fff; border: 1px solid var(--line); border-radius: 11px;
+      padding: 10px 12px; cursor: pointer; transition: border-color .15s, background .15s;
+    }
+    .opt-item:hover { border-color: var(--stream); background: #fafdfe; }
+    .opt-item input { margin-top: 4px; accent-color: var(--forest); flex-shrink: 0; }
+    .opt-fb { margin-top: 6px; font-size: 0.88rem; padding: 6px 10px; border-radius: 8px; }
+    .fb {
+      margin-top: 10px; padding: 10px 14px; border-radius: 10px; font-size: 0.92rem; font-weight: 600;
+    }
+    .fb.ok, .opt-fb.ok { background: var(--ok-bg); color: var(--ok); border: 1px solid #b8dfc9; }
+    .fb.warn, .opt-fb.warn { background: var(--warn-bg); color: var(--warn); border: 1px solid #ecc0b6; }
+    .fb.info { background: var(--stream-soft); color: var(--stream); border: 1px solid #b8d8e0; }
+
+    /* Matching Table */
+    .match-table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    .match-table th, .match-table td {
+      border: 1px solid var(--line); padding: 11px 12px; text-align: left; vertical-align: top;
+    }
+    .match-table th { background: var(--sand); font-weight: 800; color: var(--forest); }
+    .match-table select {
+      width: 100%; padding: 8px 10px; border-radius: 9px; border: 1px solid #bfc7c1;
+      font: inherit; background: #fff;
+    }
+    .page-badge {
+      display: inline-block; font-size: 0.75rem; font-weight: 800;
+      color: var(--stream); background: var(--stream-soft);
+      border: 1px solid #bfd9df; border-radius: 6px; padding: 1px 7px; margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* Teacher Prep Structured Styles */
+    .teacher-hero {
+      background: linear-gradient(135deg, #edf4ee 0%, #e4eee8 100%);
+      border: 1px solid #cddcd2; border-radius: 18px; padding: 26px 28px; margin-bottom: 22px;
+    }
+    .teacher-eyebrow {
+      font-size: 0.85rem; font-weight: 800; color: var(--earth); margin-bottom: 6px;
+    }
+    .teacher-hero h1 {
+      margin: 0 0 8px; font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--forest); line-height: 1.25;
+    }
+    .teacher-table { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 0.94rem; }
+    .teacher-table th, .teacher-table td {
+      border-bottom: 1px solid #e4dfd2; padding: 12px 14px; text-align: left; vertical-align: top;
+    }
+    .teacher-table thead th {
+      background: #e9f0ec; color: var(--forest); font-weight: 800; border-top: 1px solid #d2dfd7;
+    }
+    .teacher-table tbody tr:last-child td { border-bottom: none; }
+    .teacher-callout {
+      background: #f2f5f2; border: 1px solid #d9e3dc; border-radius: 12px;
+      padding: 14px 16px; margin-top: 14px; font-size: 0.93rem;
+    }
+    .teacher-callout strong { display: block; color: var(--forest); margin-bottom: 4px; }
+    .teacher-footnote {
+      font-size: 0.82rem; color: var(--muted); margin-top: 12px; line-height: 1.6;
+    }
+    .teacher-footnote a { color: var(--stream); font-weight: 600; }
+
+    /* Station 4 Proposal */
+    .evidence-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 14px 0; }
+    .ev-card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px;
+    }
+    .ev-badge {
+      display: inline-block; font-size: 0.76rem; font-weight: 800;
+      background: var(--stream); color: #fff; padding: 2px 8px; border-radius: 6px; margin-bottom: 6px;
+    }
+    .stake-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0; }
+    .stake-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px;
+    }
+    .stake-card summary { font-weight: 700; cursor: pointer; color: var(--forest); }
+    textarea, input[type="text"], select.form-select {
+      width: 100%; padding: 10px 12px; border: 1px solid #c3cbbd; border-radius: 10px;
+      font: inherit; background: #fff; color: var(--ink);
+    }
+    textarea { min-height: 92px; resize: vertical; }
+    .field-group { margin-bottom: 14px; }
+    .field-group label.field-label { display: block; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
+    .char-hint { font-size: 0.8rem; color: var(--muted); text-align: right; margin-top: 3px; }
+
+    /* 5W1H Grid in Station 4 */
+    .w5h1-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 14px; }
+
+    /* Extension 3-Column Pioneers Comparison */
+    .arch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 12px; }
+    .arch-card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 14px;
+    }
+
+    /* Quiz Stimulus Box */
+    .quiz-stimulus {
+      background: #fff; border: 1px solid var(--line); border-radius: 14px;
+      padding: 16px; margin-bottom: 14px;
+    }
+    .quiz-stimulus svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .quiz-reading {
+      background: #f8f5ec; border-left: 4px solid var(--earth);
+      padding: 12px 15px; border-radius: 0 10px 10px 0; font-size: 0.94rem; line-height: 1.75;
+    }
+    .quiz-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .quiz-table th, .quiz-table td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+    .quiz-table th { background: #e9f0ec; color: var(--forest); font-weight: 800; }
+
+    /* Progress Bar */
+    progress {
+      width: 100%; height: 12px; border-radius: 999px; overflow: hidden; accent-color: var(--forest);
+    }
+
+    /* Dialog Lightbox */
+    dialog.lightbox {
+      max-width: min(920px, 94vw); width: 100%; border: none; border-radius: 18px;
+      padding: 0; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); background: #fff;
+    }
+    dialog.lightbox::backdrop { background: rgba(15, 22, 19, 0.68); }
+    .lb-head {
+      padding: 12px 18px; border-bottom: 1px solid var(--line);
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .lb-body { padding: 16px; background: #f8f6f0; text-align: center; }
+    .lb-body img, .lb-body svg { max-width: 100%; max-height: 70vh; height: auto; border-radius: 10px; }
+    .lb-cap { padding: 12px 18px 16px; font-size: 0.92rem; color: var(--muted); }
+
+    /* Certificate Print View */
+    .cert-box {
+      border: 4px double var(--forest); border-radius: 16px; padding: 28px;
+      background: linear-gradient(135deg, #fffdf8 0%, #f4f7f2 100%);
+      text-align: center; margin-top: 16px;
+    }
+    .cert-title { font-size: 1.7rem; font-weight: 900; color: var(--forest); margin: 6px 0; }
+    .cert-name {
+      font-size: 1.5rem; font-weight: 800; color: var(--earth);
+      border-bottom: 2px solid var(--ochre); display: inline-block; padding: 2px 24px; margin: 10px 0;
+    }
+
+    @page { size: A4 landscape; margin: 12mm; }
+    @media print {
+      header.topbar, .no-print, footer.site-footer { display: none !important; }
+      body { background: #fff; }
+      main { max-width: 100%; padding: 0; }
+      .section-block { border: none; box-shadow: none; padding: 0; }
+      .cert-box { page-break-inside: avoid; border-width: 5px; padding: 36px; }
+    }
+
+    footer.site-footer {
+      border-top: 1px solid var(--line); background: var(--sand);
+      padding: 20px; text-align: center; font-size: 0.85rem; color: var(--muted);
+    }
+
+    @media (max-width: 960px) {
+      .cards-grid, .arch-grid, .evidence-grid, .w5h1-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; }
+      .route-grid, .evidence-grid, .stake-grid, .arch-grid, .w5h1-grid { grid-template-columns: 1fr; }
+      .hero-copy { padding: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#app">跳到主要內容</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 19l6-11 5 8 3-4 4 7H3z"/>
+            <path d="M2 22c4-2 8 2 12 0s6-2 8 0"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">Bcilung ru Uraw｜渡海、界線與變遷</div>
+          <div class="brand-sub">宜蘭金岳清代臺灣探究站 · 五年級社會第三單元</div>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a href="#home" data-nav="home">探究地圖</a>
+        <a href="#quiz" data-nav="quiz">單元檢核</a>
+        <a href="#teacher" data-nav="teacher">教師備課</a>
+        <a href="#log" data-nav="log" class="pill-log" id="nav-log-pill">我的紀錄 0/4</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div>Bcilung ru Uraw｜渡海、界線與變遷：宜蘭南澳金岳部落五年級社會第三單元探究站（對應課本 p.54–75〈成為清帝國的領土〉）</div>
+    <div>Lokah su! 本教材延續金岳部落（Ryohen 流興社／Buta 老武塔與宜蘭山海視野）文化回應探究架構，並採用授課教師親錄「宜蘭澤敖利泰雅語」本地音檔。</div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <div class="lb-head">
+      <strong id="lb-title">放大檢視</strong>
+      <button type="button" class="btn-secondary btn-sm" id="lb-close">關閉</button>
+    </div>
+    <div class="lb-body" id="lb-body"></div>
+    <div class="lb-cap" id="lb-cap"></div>
+  </dialog>
+
+  <script>
+  (() => {
+    /* ============================================================
+       1. 宜蘭澤敖利泰雅語詞彙表（第三單元歷史主題專屬版）
+          - 13 個單元相關詞彙沿用授課教師親錄在地音檔 audio/
+          - 9 個歷史新詞拼寫依《族語E樂園》宜蘭澤敖利泰雅語（did=11）查證，預留待教師補錄
+       ============================================================ */
+    const VOCAB = [
+      { word: "Lokah su!", zh: "你好！加油！", note: "課堂開始與小組討論彼此鼓勵的招呼語", audio: "audio/lokah-su.m4a" },
+      { word: "mhway su.", zh: "謝謝你。", note: "感謝 uba、uya、老師與學習夥伴的用語", audio: "audio/mhway-su.m4a" },
+      { word: "lela", zh: "以前、過去", note: "清代時間軸裡的過去年代與歷史時空（p.56–69）", audio: "", pendingAudio: true },
+      { word: "yaw lela", zh: "故事、過去的事", note: "聆聽與記錄流興 Ryohen、老武塔 Buta 先人故事", audio: "", pendingAudio: true },
+      { word: "bcilung", zh: "海、海洋", note: "橫渡臺灣海峽、開港通商與海防建設起點（p.56、64）", audio: "audio/bcilung.m4a" },
+      { word: "kasu", zh: "船", note: "渡海移民船隻、貿易航運與輪船運輸（p.57、64、69）", audio: "", pendingAudio: true },
+      { word: "uraw", zh: "土地、泥土", note: "開墾水田、宜蘭紅藍界線與生活空間（p.58、62）", audio: "audio/uraw.m4a" },
+      { word: "rgyax", zh: "山、山脈", note: "屏障深山原住民、較少受漢化的家園守護（p.63）", audio: "audio/rgyax.m4a" },
+      { word: "khoni", zh: "森林／樹木", note: "清末北部與宜蘭淺山「樟腦產地」山林資源（p.64–65）", audio: "audio/khoni.m4a" },
+      { word: "’sya", zh: "水", note: "八堡圳、瑠公圳、曹公圳引水灌溉生命線（p.58）", audio: "audio/sya.m4a" },
+      { word: "btunux", zh: "石頭、岩石", note: "八堡圳竹編石笱填石抬水、二鯤鯓砲臺石材（p.58、67）", audio: "audio/btunux.m4a" },
+      { word: "llyung", zh: "河、河流", note: "淡水河水運帶動艋舺與大稻埕集散興起（p.59、65）", audio: "audio/llyung.m4a" },
+      { word: "tu’i", zh: "道路", note: "開墾越界路線與劉銘傳鐵路交通連結（p.62、69）", audio: "", pendingAudio: true },
+      { word: "alang", zh: "部落、村莊", note: "宜蘭平埔村社與我們金岳泰雅部落家園（p.62–63）", audio: "audio/alang.m4a" },
+      { word: "sali", zh: "房子、家屋", note: "不同族群在這片土地建立家園的居所（p.56–58）", audio: "audio/sali.m4a" },
+      { word: "c’oli / atayan", zh: "人／族群", note: "不同族群在臺灣相遇、競爭或交流共存（p.60–63）", audio: "", pendingAudio: true },
+      { word: "bayi / pila", zh: "買／錢", note: "一府二鹿貿易與土地契字買賣交換（p.59、62）", audio: "", pendingAudio: true },
+      { word: "m’iyu", zh: "改變", note: "經濟重心北移與清帝國治臺態度的轉折（p.64、69）", audio: "", pendingAudio: true },
+      { word: "biru / miru", zh: "書／書寫", note: "讀漢文、台語羅馬字印刷與六何法筆記（p.63、72–73）", audio: "", pendingAudio: true },
+      { word: "bbrwan ke Tayal", zh: "泰雅文字", note: "對比巴克禮羅馬字報紙，用拼音保存泰雅母語（p.72）", audio: "", pendingAudio: true },
+      { word: "uba", zh: "祖父、阿公", note: "講述流興社與老武塔歷史記憶的長輩", audio: "audio/uba.m4a" },
+      { word: "uya", zh: "祖母、阿嬤", note: "代代傳承母語文化與生活智慧的長輩", audio: "audio/uya.m4a" },
+      { word: "Gaga", zh: "祖訓與生活規範", note: "面對界線爭議與文化相遇時的互敬準則", audio: "" }
+    ];
+
+    /* ============================================================
+       2. 程式化 SVG 教學圖解系統（緊扣課本 p.54–75＋互動動畫）
+       ============================================================ */
+    const SVG_DIAGRAMS = {
+      migrationPushPull(mode = "") {
+        const cls = mode === "push" ? "play-push" : "";
+        return `
+        <svg viewBox="0 0 640 310" class="${cls}" role="img" aria-label="中國東南沿海渡臺推力與臺灣自然環境拉力及渡臺禁令示意圖">
+          <rect width="640" height="310" fill="#eef6f8"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">1684 渡臺禁令與「推力 × 拉力」（課本 p.56–57）</text>
+
+          <!-- Mainland China Left -->
+          <path d="M18 68 L225 68 Q210 155 180 245 L18 292 Z" fill="#dfd4bd" stroke="#b6a481" stroke-width="2"/>
+          <text x="34" y="96" font-size="15" font-weight="800" fill="#7a4f0f">中國東南沿海（推力）</text>
+          <text x="34" y="120" font-size="13" font-weight="700" fill="#52615b">• 福建（泉州、漳州）、廣東</text>
+          <text x="34" y="142" font-size="13" font-weight="700" fill="#52615b">• 人口不斷增加</text>
+          <text x="34" y="164" font-size="13" font-weight="700" fill="#9c4a2d">• 耕地不足、生活困難</text>
+          <rect x="30" y="186" width="154" height="72" rx="10" fill="#fceee9" stroke="#dfa89a"/>
+          <text x="42" y="210" font-size="13.5" font-weight="800" fill="#9b3b24">渡臺禁令（1684）</text>
+          <text x="42" y="232" font-size="12.5" font-weight="700" fill="#7d3320">1. 須申請渡臺證/驗票單</text>
+          <text x="42" y="250" font-size="12.5" font-weight="700" fill="#7d3320">2. 不准攜帶家眷</text>
+
+          <!-- Taiwan Strait Sea -->
+          <rect x="200" y="170" width="210" height="44" rx="22" fill="#d9eef4" stroke="#9cc6d1"/>
+          <text x="305" y="197" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1d6878">臺灣海峽 bcilung（含偷渡）</text>
+          <path d="M210 130 Q300 105 385 130" fill="none" stroke="#9c4a2d" stroke-width="4" stroke-dasharray="8 6"/>
+          <polygon points="382,123 398,132 380,138" fill="#9c4a2d"/>
+
+          <!-- Animated Junk Boat -->
+          <g class="anim-boat" transform="translate(275,92)">
+            <path d="M0 32 L54 32 L46 44 L8 44 Z" fill="#8b5a2b"/>
+            <polygon points="18,30 18,4 38,24" fill="#fffdf6" stroke="#8b5a2b" stroke-width="1.5"/>
+          </g>
+
+          <!-- Taiwan Island Right -->
+          <path d="M445 86 Q505 64 552 88 Q588 135 568 205 Q540 268 492 288 Q442 252 428 192 Q420 130 445 86 Z" fill="#cde1c3" stroke="#234c3c" stroke-width="2.5"/>
+          <path d="M488 104 L515 168 L502 246" fill="none" stroke="#6d8f68" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+          <rect x="408" y="180" width="210" height="96" rx="12" fill="#ebf6ef" stroke="#a6cfb5"/>
+          <text x="422" y="205" font-size="14.5" font-weight="800" fill="#1f6e4a">臺灣自然條件（拉力）</text>
+          <text x="422" y="229" font-size="13" font-weight="700" fill="#1e2824">• 平原廣闊 uraw 肥沃</text>
+          <text x="422" y="249" font-size="13" font-weight="700" fill="#1e2824">• 氣候適合水稻生長</text>
+          <text x="422" y="269" font-size="12.5" font-weight="700" fill="#84540f">→ 許多人選擇偷渡開墾！</text>
+        </svg>`;
+      },
+
+      babaoIrrigation(mode = "") {
+        const clsMap = { s1: "play-s1", s2: "play-s2", s3: "play-s3", all: "play-all" };
+        const cls = clsMap[mode] || "";
+        return `
+        <svg viewBox="0 0 640 320" class="${cls}" role="img" aria-label="清帝國時期八堡圳石笱引水三步驟與瑠公圳曹公圳分布示意圖">
+          <rect width="640" height="320" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">水利工程與「八堡圳」三步驟（課本 p.58）</text>
+
+          <!-- Left mini Taiwan map of 3 major canals -->
+          <rect x="18" y="60" width="175" height="244" rx="12" fill="#e7f2f5" stroke="#bfd9df"/>
+          <text x="30" y="84" font-size="13.5" font-weight="800" fill="#1d6878">三大著名水圳位置</text>
+          <path d="M98 100 Q135 110 140 145 Q138 205 112 260 Q90 278 80 245 Q66 190 78 135 Z" fill="#cfe2c3" stroke="#234c3c" stroke-width="2"/>
+          <circle cx="118" cy="116" r="6" fill="#9c4a2d"/><text x="128" y="120" font-size="12" font-weight="800" fill="#9c4a2d">瑠公圳</text>
+          <circle cx="88" cy="176" r="7" fill="#1f6e4a"/><text x="26" y="180" font-size="12.5" font-weight="800" fill="#1f6e4a">八堡圳</text>
+          <circle cx="84" cy="236" r="6" fill="#b57b24"/><text x="26" y="240" font-size="12" font-weight="800" fill="#84540f">曹公圳</text>
+
+          <!-- Step pills at top right -->
+          <rect x="206" y="60" width="132" height="32" rx="8" class="pill-1" fill="#f7f2e6" stroke="#dfd2b4"/>
+          <text x="272" y="81" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9c4a2d">1. 施世榜投資</text>
+          <rect x="346" y="60" width="134" height="32" rx="8" class="pill-2" fill="#f7f2e6" stroke="#dfd2b4"/>
+          <text x="413" y="81" text-anchor="middle" font-size="12.5" font-weight="800" fill="#84540f">2. 石笱抬高水位</text>
+          <rect x="488" y="60" width="134" height="32" rx="8" class="pill-3" fill="#f7f2e6" stroke="#dfd2b4"/>
+          <text x="555" y="81" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1f6e4a">3. 稻產與市街</text>
+
+          <!-- Default overview -->
+          <g class="u3-default">
+            <rect x="206" y="102" width="416" height="202" rx="14" fill="#fffdf8" stroke="#dcd4c3"/>
+            <path d="M224 252 Q360 225 604 242" fill="none" stroke="#4f9db2" stroke-width="20" stroke-linecap="round"/>
+            <path d="M370 228 Q455 170 595 162" fill="none" stroke="#2d8da6" stroke-width="10" stroke-linecap="round"/>
+            <!-- Bamboo Gabion (石笱) -->
+            <polygon points="348,242 394,218 408,240 362,262" fill="#cfa968" stroke="#7a4f0f" stroke-width="2"/>
+            <circle cx="368" cy="244" r="5" fill="#7c8782"/><circle cx="382" cy="236" r="5" fill="#7c8782"/><circle cx="390" cy="245" r="5" fill="#7c8782"/>
+            <text x="224" y="132" font-size="14.5" font-weight="800" fill="#234c3c">林先生設計「竹編石笱」＋ btunux（石塊）引水</text>
+            <text x="224" y="156" font-size="13" font-weight="700" fill="#52615b">• 施世榜出資開發中部八堡圳，盼增產與提升地價</text>
+            <text x="224" y="178" font-size="13" font-weight="700" fill="#52615b">• 放入石笱增高溪水水位，讓 ’sya（水）順利流進水圳</text>
+            <text x="224" y="290" font-size="13" font-weight="800" fill="#1f6e4a">→ 吸引許多漢人前來開墾，形成「員林仔街（今員林市）」</text>
+          </g>
+
+          <!-- Stage 1 -->
+          <g class="u3-s1">
+            <rect x="206" y="102" width="416" height="202" rx="14" fill="#fceee9" stroke="#e2b4a8"/>
+            <text x="226" y="136" font-size="16" font-weight="800" fill="#9c4a2d">步驟 1｜為何興建？施世榜投資開發</text>
+            <text x="226" y="168" font-size="13.5" font-weight="700" fill="#1e2824">• 中部地區急需穩定灌溉 ’sya（水源）</text>
+            <text x="226" y="194" font-size="13.5" font-weight="700" fill="#1e2824">• 有水圳不僅能提高稻米產量，也能增加土地價值</text>
+            <text x="226" y="220" font-size="13.5" font-weight="700" fill="#1e2824">• 工人開挖長長的水道，卻遇到溪水太低引不進來的難題</text>
+            <path d="M236 266 Q410 250 584 266" fill="none" stroke="#b99364" stroke-width="18" stroke-linecap="round"/>
+            <text x="410" y="271" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">人工挖掘的水圳水道（需要抬高溪水位）</text>
+          </g>
+
+          <!-- Stage 2 -->
+          <g class="u3-s2">
+            <rect x="206" y="102" width="416" height="202" rx="14" fill="#fbf3e2" stroke="#dfc185"/>
+            <text x="226" y="136" font-size="16" font-weight="800" fill="#84540f">步驟 2｜如何克服？林先生教製「石笱」</text>
+            <path d="M224 252 Q360 225 604 242" fill="none" stroke="#4f9db2" stroke-width="22" stroke-linecap="round"/>
+            <path class="anim-dash" d="M362 232 Q445 178 594 172" fill="none" stroke="#1d6878" stroke-width="11" stroke-linecap="round"/>
+            <g class="anim-pop">
+              <polygon points="338,242 396,214 412,240 354,266" fill="#d3ab63" stroke="#7a4f0f" stroke-width="2.2"/>
+              <circle cx="362" cy="242" r="6" fill="#6b7470"/><circle cx="380" cy="233" r="6" fill="#6b7470"/><circle cx="389" cy="245" r="6" fill="#6b7470"/>
+            </g>
+            <text x="226" y="166" font-size="13.5" font-weight="700" fill="#1e2824">• 用竹子綁成圓錐狀「石笱」，底部置入 btunux（石塊）</text>
+            <text x="226" y="192" font-size="13.5" font-weight="700" fill="#1e2824">• 放入溪中抬高水位，讓溪水順著水圳分流到農田！</text>
+          </g>
+
+          <!-- Stage 3 -->
+          <g class="u3-s3">
+            <rect x="206" y="102" width="416" height="202" rx="14" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="226" y="136" font-size="16" font-weight="800" fill="#1f6e4a">步驟 3｜帶來改變：農業豐收與員林仔街</text>
+            <rect x="228" y="198" width="165" height="82" rx="10" fill="#b7d89c" stroke="#4f834a"/>
+            <text x="310" y="242" text-anchor="middle" font-size="14" font-weight="800" fill="#234c3c">大片灌溉水稻田</text>
+            <g class="anim-pop">
+              <rect x="424" y="190" width="176" height="90" rx="10" fill="#fff" stroke="#8ab89d"/>
+              <rect x="440" y="220" width="36" height="36" fill="#c96b4b"/><polygon points="436,220 458,202 480,220" fill="#8b3b24"/>
+              <rect x="492" y="220" width="36" height="36" fill="#d9895f"/><polygon points="488,220 510,202 532,220" fill="#8b3b24"/>
+              <rect x="544" y="220" width="36" height="36" fill="#c96b4b"/><polygon points="540,220 562,202 584,220" fill="#8b3b24"/>
+              <text x="512" y="274" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1f6e4a">員林仔街（今彰化員林市）</text>
+            </g>
+            <text x="226" y="168" font-size="13.5" font-weight="700" fill="#1e2824">• 灌溉擴大 → 人口聚集交易 → 形成熱鬧的市街！</text>
+          </g>
+        </svg>`;
+      },
+
+      portTradeFlow(mode = "") {
+        const cls = mode === "flow" ? "play-flow" : "";
+        return `
+        <svg viewBox="0 0 640 310" class="${cls}" role="img" aria-label="一府二鹿三艋舺與臺灣中國輸出入貨物示意圖">
+          <rect width="640" height="310" fill="#eef6f8"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">「一府二鹿三艋舺」與跨海貿易（課本 p.59）</text>
+
+          <!-- Mainland Left -->
+          <path d="M18 68 L175 68 Q158 175 125 294 L18 294 Z" fill="#dfd4bd" stroke="#b6a481" stroke-width="2"/>
+          <text x="34" y="102" font-size="16" font-weight="800" fill="#7a4f0f">福建／中國沿海</text>
+
+          <!-- Trade Flows -->
+          <path class="anim-dash" d="M365 118 L185 118" fill="none" stroke="#c96b3b" stroke-width="6" stroke-linecap="round"/>
+          <polygon points="188,108 168,118 188,128" fill="#c96b3b"/>
+          <rect x="206" y="76" width="152" height="36" rx="9" fill="#fceee9" stroke="#dfa89a"/>
+          <text x="282" y="99" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9b3b24">輸出：稻米、蔗糖</text>
+
+          <path class="anim-dash" d="M175 212 L348 212" fill="none" stroke="#1f6e4a" stroke-width="6" stroke-linecap="round"/>
+          <polygon points="344,202 364,212 344,222" fill="#1f6e4a"/>
+          <rect x="192" y="224" width="172" height="44" rx="9" fill="#ebf6ef" stroke="#a6cfb5"/>
+          <text x="278" y="244" text-anchor="middle" font-size="13" font-weight="800" fill="#1f6e4a">輸入：藥材、布匹</text>
+          <text x="278" y="261" text-anchor="middle" font-size="11.5" font-weight="700" fill="#52615b">（以日常民生用品為主）</text>
+
+          <!-- Taiwan Ports Right -->
+          <path d="M430 68 Q490 56 528 84 Q544 150 510 245 Q475 294 445 268 Q410 205 405 135 Z" fill="#cde1c3" stroke="#234c3c" stroke-width="2.5"/>
+          <!-- 3 Ports -->
+          <circle cx="468" cy="96" r="8" fill="#9c4a2d"/>
+          <rect x="484" y="72" width="138" height="58" rx="9" fill="#fff" stroke="#dcd4c3"/>
+          <text x="494" y="93" font-size="13.5" font-weight="800" fill="#9c4a2d">③ 艋舺（今萬華）</text>
+          <text x="494" y="114" font-size="12" font-weight="700" fill="#52615b">水運發達·剝皮寮老街</text>
+
+          <circle cx="422" cy="158" r="8" fill="#1d6878"/>
+          <rect x="440" y="138" width="182" height="58" rx="9" fill="#fff" stroke="#dcd4c3"/>
+          <text x="450" y="159" font-size="13.5" font-weight="800" fill="#1d6878">② 鹿港（五福街）</text>
+          <text x="450" y="180" font-size="12" font-weight="700" fill="#52615b">防風避雨·不見天街</text>
+
+          <circle cx="424" cy="228" r="8" fill="#1f6e4a"/>
+          <rect x="440" y="206" width="182" height="62" rx="9" fill="#fff" stroke="#dcd4c3"/>
+          <text x="450" y="227" font-size="13.5" font-weight="800" fill="#1f6e4a">① 府城（今臺南）</text>
+          <text x="450" y="248" font-size="12" font-weight="700" fill="#52615b">早期首府·五條港商用河港</text>
+        </svg>`;
+      },
+
+      rebellionVsFeud() {
+        return `
+        <svg viewBox="0 0 640 310" role="img" aria-label="清帝國時期民變與械鬥原因、案例與歷史遺跡對比圖">
+          <rect width="640" height="310" fill="#f8f5ec"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">社會動亂對比：「民變」vs.「械鬥」（課本 p.60–61）</text>
+
+          <!-- Left: Rebellion -->
+          <g transform="translate(18,62)">
+            <rect width="292" height="232" rx="14" fill="#fceee9" stroke="#e2b4a8" stroke-width="1.5"/>
+            <rect x="14" y="14" width="264" height="38" rx="9" fill="#9c4a2d"/>
+            <text x="146" y="39" text-anchor="middle" font-size="15.5" font-weight="800" fill="#fff">民變（民眾反抗政府統治）</text>
+            <text x="18" y="78" font-size="13.5" font-weight="800" fill="#9b3b24">誰與誰衝突：民眾 ↔ 清帝國官府</text>
+            <text x="18" y="104" font-size="13" font-weight="700" fill="#1e2824">• 原因：人口增加、官員貪汙與管理不當</text>
+            <text x="18" y="128" font-size="13" font-weight="700" fill="#1e2824">• 三大民變：朱一貴、戴潮春、林爽文事件</text>
+            <text x="18" y="152" font-size="13" font-weight="700" fill="#1e2824">• 反映現象：清帝國在臺灣統治力量薄弱</text>
+            <rect x="14" y="170" width="264" height="48" rx="9" fill="#fffdf8" stroke="#dfa89a"/>
+            <text x="24" y="191" font-size="12.5" font-weight="800" fill="#7d3320">歷史現場線索：</text>
+            <text x="24" y="209" font-size="12.5" font-weight="700" fill="#52615b">臺南赤嵌樓石碑、新竹褒忠亭義民廟</text>
+          </g>
+
+          <!-- Right: Armed Feud -->
+          <g transform="translate(330,62)">
+            <rect width="292" height="232" rx="14" fill="#ebf6ef" stroke="#add3bc" stroke-width="1.5"/>
+            <rect x="14" y="14" width="264" height="38" rx="9" fill="#234c3c"/>
+            <text x="146" y="39" text-anchor="middle" font-size="15.5" font-weight="800" fill="#fff">械鬥（武裝群體之間衝突）</text>
+            <text x="18" y="78" font-size="13.5" font-weight="800" fill="#1f6e4a">誰與誰衝突：不同祖籍或族群彼此衝突</text>
+            <text x="18" y="104" font-size="13" font-weight="700" fill="#1e2824">• 原因：為保護 uraw 土地、爭奪水源與利益</text>
+            <text x="18" y="128" font-size="13" font-weight="700" fill="#1e2824">• 實例：漳州人 vs. 泉州人（士林芝山岩）</text>
+            <text x="18" y="152" font-size="13" font-weight="700" fill="#1e2824">• 影響：族群遷徙分居、開墾完成後秩序漸穩</text>
+            <rect x="14" y="170" width="264" height="48" rx="9" fill="#fffdf8" stroke="#add3bc"/>
+            <text x="24" y="191" font-size="12.5" font-weight="800" fill="#1f6e4a">歷史現場線索：</text>
+            <text x="24" y="209" font-size="12.5" font-weight="700" fill="#52615b">開漳聖王廟、芝山岩隘門、同歸所（大墓公）</text>
+          </g>
+        </svg>`;
+      },
+
+      yilanBoundaryMap(mode = "") {
+        const cls = mode === "boundary" ? "play-boundary" : "";
+        return `
+        <svg viewBox="0 0 640 320" class="${cls}" role="img" aria-label="宜蘭噶瑪蘭族遷移與清代漢人原住民紅藍界線往山區移動示意圖">
+          <rect width="640" height="320" fill="#eef6f8"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">宜蘭現場：噶瑪蘭族遷移與紅藍界線（課本 p.62）</text>
+
+          <!-- Mountain left-bottom / Plain middle / Pacific Ocean right -->
+          <rect x="18" y="60" width="380" height="244" rx="14" fill="#d9e7cb" stroke="#85a67c" stroke-width="2"/>
+          <!-- Deep Mountains on Left -->
+          <path d="M18 60 L152 60 Q135 170 165 304 L18 304 Z" fill="#6f9c6d"/>
+          <text x="30" y="96" font-size="14" font-weight="800" fill="#fff">雪山／南澳深山</text>
+          <text x="30" y="116" font-size="12" font-weight="700" fill="#eef6ee">rgyax 山區原民空間</text>
+          <!-- Sea on Right -->
+          <path d="M325 60 L398 60 L398 304 L305 304 Q345 190 325 60 Z" fill="#70b3c7"/>
+          <text x="342" y="185" font-size="13" font-weight="800" fill="#fff" transform="rotate(90 360 185)">太平洋 bcilung</text>
+          <!-- Lanyang River -->
+          <path d="M95 220 Q210 185 332 166" fill="none" stroke="#3f8ba1" stroke-width="10" stroke-linecap="round"/>
+
+          <!-- Red Old Line (near coast/river mouth) -->
+          <path d="M276 74 Q290 175 268 290" fill="none" stroke="#c93b2b" stroke-width="5" stroke-dasharray="9 5"/>
+          <rect x="242" y="76" width="84" height="24" rx="6" fill="#c93b2b"/>
+          <text x="284" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">舊界線（早期）</text>
+
+          <!-- Blue New Line (closer to mountain) -->
+          <path class="anim-blue-line" d="M168 74 Q146 185 182 290" fill="none" stroke="#1860a8" stroke-width="5.5"/>
+          <rect x="122" y="138" width="90" height="24" rx="6" fill="#1860a8"/>
+          <text x="167" y="154" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">新界線（晚期）</text>
+
+          <!-- Expansion arrows -->
+          <g class="anim-expand-arrow" fill="#9c4a2d">
+            <path d="M262 192 L200 192" stroke="#9c4a2d" stroke-width="4"/><polygon points="204,184 186,192 204,200"/>
+            <path d="M256 244 L198 244" stroke="#9c4a2d" stroke-width="4"/><polygon points="202,236 184,244 202,252"/>
+            <rect x="182" y="206" width="114" height="24" rx="6" fill="#fff" stroke="#9c4a2d"/>
+            <text x="239" y="222" text-anchor="middle" font-size="12" font-weight="800" fill="#9c4a2d">漢人開墾向山區擴大</text>
+          </g>
+
+          <!-- Right 3-step summary -->
+          <g transform="translate(410,60)">
+            <rect width="212" height="244" rx="14" fill="#fffdf8" stroke="#dcd4c3"/>
+            <text x="14" y="28" font-size="14.5" font-weight="800" fill="#234c3c">噶瑪蘭族遷移三階段</text>
+            <rect x="12" y="42" width="188" height="58" rx="9" fill="#fceee9" stroke="#e2b4a8"/>
+            <text x="22" y="63" font-size="12.5" font-weight="800" fill="#9b3b24">1. 吳沙募墾衝突</text>
+            <text x="22" y="84" font-size="12" fill="#1e2824">部分噶瑪蘭族為護家園衝突</text>
+            <rect x="12" y="108" width="188" height="58" rx="9" fill="#fbf3e2" stroke="#dfc185"/>
+            <text x="22" y="129" font-size="12.5" font-weight="800" fill="#84540f">2. 買賣交易土地</text>
+            <text x="22" y="150" font-size="12" fill="#1e2824">立下漢番契約與手印取得土地</text>
+            <rect x="12" y="174" width="188" height="58" rx="9" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="22" y="195" font-size="12.5" font-weight="800" fill="#1f6e4a">3. 留下或遷居花蓮</text>
+            <text x="22" y="216" font-size="12" fill="#1e2824">山區原住民生活空間持續縮減</text>
+          </g>
+        </svg>`;
+      },
+
+      cultureShiftAndAtayal() {
+        return `
+        <svg viewBox="0 0 640 300" role="img" aria-label="平埔族群受漢文化影響與深山原住民族保留文化對照圖">
+          <rect width="640" height="300" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">漢人文化成為主流 × 深山守護（課本 p.63＋金岳脈絡）</text>
+
+          <!-- Left: Plains Indigenous -->
+          <g transform="translate(18,62)">
+            <rect width="292" height="222" rx="14" fill="#fbf3e2" stroke="#dfc185"/>
+            <text x="16" y="30" font-size="15" font-weight="800" fill="#84540f">海岸與平原：平埔族群深受漢化</text>
+            <text x="16" y="60" font-size="13" font-weight="700" fill="#1e2824">• 通婚與交易：租地、買賣土地給漢人</text>
+            <text x="16" y="88" font-size="13" font-weight="700" fill="#1e2824">• 學校與姓氏：村社兒童讀漢文、改用漢姓</text>
+            <text x="16" y="116" font-size="13" font-weight="700" fill="#1e2824">• 信仰融合：將「老太祖」刻成神像並配土狗</text>
+            <rect x="14" y="138" width="264" height="68" rx="10" fill="#fffdf8" stroke="#e2c48c"/>
+            <text x="24" y="164" font-size="13" font-weight="800" fill="#9c4a2d">結果：</text>
+            <text x="24" y="188" font-size="12.5" font-weight="700" fill="#52615b">平埔族群的傳統語言與社會文化快速流失。</text>
+          </g>
+
+          <!-- Right: Deep Mountain Atayal -->
+          <g transform="translate(330,62)">
+            <rect width="292" height="222" rx="14" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="16" y="30" font-size="15" font-weight="800" fill="#1f6e4a">深山 rgyax：受漢化較少、保有文化</text>
+            <text x="16" y="60" font-size="13" font-weight="700" fill="#1e2824">• 課本 p.63：深山原住民仍能保有原來文化</text>
+            <text x="16" y="88" font-size="13" font-weight="700" fill="#1e2824">• 金岳祖先：昔居 Ryohen（流興）與 Buta（老武塔）</text>
+            <text x="16" y="116" font-size="13" font-weight="700" fill="#1e2824">• 生活傳承：守 Gaga、說泰雅語、耕織與建 sali</text>
+            <rect x="14" y="138" width="264" height="68" rx="10" fill="#fffdf8" stroke="#add3bc"/>
+            <text x="24" y="164" font-size="13" font-weight="800" fill="#1f6e4a">思考連結：</text>
+            <text x="24" y="188" font-size="12.5" font-weight="700" fill="#52615b">但到清末採樟與開山後，山林也將迎來新考驗！</text>
+          </g>
+        </svg>`;
+      },
+
+      fourTreatyPorts() {
+        return `
+        <svg viewBox="0 0 640 320" role="img" aria-label="1860年代臺灣開放雞籠、淡水、安平、打狗四大通商港口與領事館洋行分布圖">
+          <rect width="640" height="320" fill="#e8f3f6"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">1860 年代開港通商：四大港口與領事館洋行（課本 p.64）</text>
+
+          <!-- Taiwan Island -->
+          <path d="M310 66 Q370 76 382 128 Q376 205 335 288 Q305 304 288 265 Q256 196 272 122 Z" fill="#cde1c3" stroke="#234c3c" stroke-width="2.5"/>
+
+          <!-- Northern Ports -->
+          <circle cx="348" cy="76" r="8" fill="#1f6e4a"/><text x="370" y="78" font-size="13.5" font-weight="800" fill="#1f6e4a">雞籠（今基隆）</text>
+          <circle cx="316" cy="80" r="8" fill="#1f6e4a"/>
+          <rect x="34" y="68" width="218" height="72" rx="11" fill="#fff" stroke="#8ab89d"/>
+          <text x="46" y="92" font-size="14" font-weight="800" fill="#1f6e4a">淡水（北部核心出口港）</text>
+          <text x="46" y="114" font-size="12.5" font-weight="700" fill="#52615b">• 主要外銷：茶葉、樟腦</text>
+          <text x="46" y="132" font-size="12" font-weight="700" fill="#1d6878">• 鄰近大稻埕集散商業興起</text>
+          <line x1="252" y1="90" x2="308" y2="80" stroke="#1f6e4a" stroke-width="2" stroke-dasharray="4 3"/>
+
+          <!-- Southern Ports -->
+          <circle cx="272" cy="216" r="8" fill="#b57b24"/>
+          <rect x="26" y="168" width="226" height="68" rx="11" fill="#fff" stroke="#dfc185"/>
+          <text x="38" y="191" font-size="14" font-weight="800" fill="#84540f">安平（今臺南）</text>
+          <text x="38" y="212" font-size="12.5" font-weight="700" fill="#52615b">• 德國東興洋行：以「糖」為主力</text>
+          <line x1="252" y1="205" x2="266" y2="215" stroke="#b57b24" stroke-width="2" stroke-dasharray="4 3"/>
+
+          <circle cx="282" cy="248" r="8" fill="#9c4a2d"/>
+          <rect x="26" y="244" width="244" height="64" rx="11" fill="#fff" stroke="#dfa89a"/>
+          <text x="38" y="266" font-size="14" font-weight="800" fill="#9b3b24">打狗（今高雄）</text>
+          <text x="38" y="287" font-size="12.5" font-weight="700" fill="#52615b">• 英國打狗領事館（全臺首座正式領事館）</text>
+
+          <!-- Legend Right -->
+          <rect x="408" y="114" width="214" height="178" rx="12" fill="#fffdf8" stroke="#dcd4c3"/>
+          <text x="422" y="140" font-size="14.5" font-weight="800" fill="#234c3c">西方駐臺據點分工</text>
+          <text x="422" y="168" font-size="13" font-weight="800" fill="#1d6878">1. 領事館：</text>
+          <text x="422" y="188" font-size="12.5" fill="#1e2824">外國官員辦公、接待與保護僑民</text>
+          <text x="422" y="218" font-size="13" font-weight="800" fill="#9c4a2d">2. 洋行：</text>
+          <text x="422" y="238" font-size="12.5" fill="#1e2824">西方商人在港口設貿易據點，</text>
+          <text x="422" y="256" font-size="12.5" fill="#1e2824">收購茶、糖、樟腦外銷世界</text>
+        </svg>`;
+      },
+
+      northwardShift(mode = "") {
+        const cls = mode === "shift" ? "play-shift" : "";
+        return `
+        <svg viewBox="0 0 640 320" class="${cls}" role="img" aria-label="清代開港後經濟作物分布與經濟重心由南往北轉移動畫圖">
+          <rect width="640" height="320" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">為什麼經濟重心「由南往北」轉移？（課本 p.64–65）</text>
+
+          <!-- Island Map with crop zones -->
+          <path d="M168 68 Q228 76 240 128 Q234 205 192 288 Q164 304 148 265 Q116 196 132 122 Z" fill="#f2deb0" stroke="#234c3c" stroke-width="2.5"/>
+          <!-- North tea/camphor zone -->
+          <path d="M140 100 Q188 74 236 102 Q232 152 198 168 Q154 156 140 100 Z" fill="#5da66b" opacity="0.82"/>
+          <text x="186" y="114" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">北部：茶葉＋樟腦</text>
+          <!-- Mid-mountain camphor strip -->
+          <path d="M188 158 L216 160 L200 226 L174 220 Z" fill="#3a8899" opacity="0.85"/>
+          <text x="148" y="218" font-size="12.5" font-weight="800" fill="#84540f">中南部：蔗糖產地</text>
+
+          <!-- Animated Northward Arrow -->
+          <g class="anim-north-arrow">
+            <path d="M74 245 L74 102" fill="none" stroke="#9c4a2d" stroke-width="8" stroke-linecap="round"/>
+            <polygon points="58,108 74,76 90,108" fill="#9c4a2d"/>
+            <rect x="24" y="142" width="100" height="44" rx="9" fill="#9c4a2d"/>
+            <text x="74" y="162" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">經濟重心</text>
+            <text x="74" y="178" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">由南往北移</text>
+          </g>
+
+          <!-- Comparison Panel Right -->
+          <g transform="translate(274,64)">
+            <rect width="348" height="114" rx="12" fill="#ebf6ef" stroke="#9cc5ab"/>
+            <text x="16" y="28" font-size="14.5" font-weight="800" fill="#1f6e4a">北部崛起：茶葉與樟腦（由淡水出口）</text>
+            <text x="16" y="54" font-size="13" font-weight="700" fill="#1e2824">• 茶葉、樟腦產地主要在北部丘陵與山區</text>
+            <text x="16" y="78" font-size="13" font-weight="700" fill="#1e2824">• 國際搶購茶葉與樟腦，外銷金額超越蔗糖</text>
+            <text x="16" y="100" font-size="12.5" font-weight="800" fill="#1d6878">→ 帶動淡水港與大稻埕新興市街快速繁榮！</text>
+          </g>
+
+          <g transform="translate(274,190)">
+            <rect width="348" height="114" rx="12" fill="#fbf3e2" stroke="#dfc185"/>
+            <text x="16" y="28" font-size="14.5" font-weight="800" fill="#84540f">南部原有基礎：蔗糖（由安平、打狗出口）</text>
+            <text x="16" y="54" font-size="13" font-weight="700" fill="#1e2824">• 糖的外銷歷史悠久、出口穩定（設洋行領事館）</text>
+            <text x="16" y="78" font-size="13" font-weight="700" fill="#1e2824">• 但因北方茶腦產值大增且重鎮移往臺北盆地</text>
+            <text x="16" y="100" font-size="12.5" font-weight="800" fill="#9c4a2d">→ 經濟重心不再只集中於南部府城一帶</text>
+          </g>
+        </svg>`;
+      },
+
+      dadaochengHub(mode = "") {
+        const cls = mode === "flow" ? "play-flow" : "";
+        return `
+        <svg viewBox="0 0 640 300" class="${cls}" role="img" aria-label="大稻埕沒種茶卻透過水運與揀茶加工成為茶商集散地示意圖">
+          <rect width="640" height="300" fill="#eef6f8"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">想一想：大稻埕沒種茶，為何成茶商集散地？（課本 p.65）</text>
+
+          <!-- River path -->
+          <path d="M580 185 Q420 198 280 165 Q150 135 55 155" fill="none" stroke="#4f9db2" stroke-width="26" stroke-linecap="round" opacity="0.35"/>
+          <path class="anim-dash" d="M575 185 Q420 198 280 165 Q150 135 60 155" fill="none" stroke="#1d6878" stroke-width="5" stroke-dasharray="10 6"/>
+
+          <!-- 3 Nodes -->
+          <g transform="translate(432,76)">
+            <rect width="188" height="194" rx="13" fill="#ebf6ef" stroke="#9cc5ab"/>
+            <text x="14" y="28" font-size="14" font-weight="800" fill="#1f6e4a">① 北部山區茶園</text>
+            <polygon points="34,126 94,72 156,126" fill="#5da66b"/>
+            <text x="14" y="150" font-size="12.5" font-weight="700" fill="#1e2824">• 丘陵山地種植與採茶</text>
+            <text x="14" y="172" font-size="12.5" font-weight="700" fill="#1e2824">• 順淡水河 llyung 運下山</text>
+          </g>
+
+          <g transform="translate(226,76)">
+            <rect width="188" height="194" rx="13" fill="#fbf3e2" stroke="#dfc185" stroke-width="2"/>
+            <text x="14" y="28" font-size="14" font-weight="800" fill="#84540f">② 大稻埕（集散中心）</text>
+            <rect x="24" y="54" width="140" height="58" rx="8" fill="#d9895f"/><polygon points="18,54 94,38 170,54" fill="#8b3b24"/>
+            <text x="94" y="88" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">茶行揀茶、包裝、交易</text>
+            <text x="14" y="138" font-size="12.5" font-weight="700" fill="#1e2824">• 臨近淡水港與河運交會</text>
+            <text x="14" y="160" font-size="12.5" font-weight="700" fill="#1e2824">• 聚集茶葉與樟腦商品</text>
+            <text x="14" y="182" font-size="12.5" font-weight="800" fill="#9c4a2d">→ 商業興盛成新興市街！</text>
+          </g>
+
+          <g transform="translate(20,76)">
+            <rect width="188" height="194" rx="13" fill="#e4f1f4" stroke="#9cc6d1"/>
+            <text x="14" y="28" font-size="14" font-weight="800" fill="#1d6878">③ 淡水港外銷世界</text>
+            <path d="M36 105 L146 105 L128 124 L54 124 Z" fill="#7a4f0f"/>
+            <polygon points="74,102 74,54 114,92" fill="#fff" stroke="#7a4f0f"/>
+            <text x="14" y="150" font-size="12.5" font-weight="700" fill="#1e2824">• 精製好茶經港口上船</text>
+            <text x="14" y="172" font-size="12.5" font-weight="700" fill="#1e2824">• 外銷歐美與世界各地</text>
+          </g>
+        </svg>`;
+      },
+
+      camphorAndAtayal() {
+        return `
+        <svg viewBox="0 0 640 300" role="img" aria-label="清末淺山樟腦產地對港口商人與山林泰雅族人的雙重視角對照圖">
+          <rect width="640" height="300" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">樟腦產地背後：外銷熱潮 × 誰的 khoni（森林）？</text>
+
+          <g transform="translate(18,62)">
+            <rect width="292" height="222" rx="14" fill="#fbf3e2" stroke="#dfc185"/>
+            <text x="16" y="30" font-size="15" font-weight="800" fill="#84540f">視角 A｜港口洋行與採樟腦丁</text>
+            <text x="16" y="62" font-size="13" font-weight="700" fill="#1e2824">• 課本 p.65：工人用刀將樟木刨成片提煉樟腦油</text>
+            <text x="16" y="90" font-size="13" font-weight="700" fill="#1e2824">• 世界市場需求大，臺灣樟腦產量曾名列世界前茅</text>
+            <text x="16" y="118" font-size="13" font-weight="700" fill="#1e2824">• 為取得更多老樟樹，腦灶一步步深入淺山與山林</text>
+            <rect x="14" y="146" width="264" height="60" rx="10" fill="#fffdf8" stroke="#dfc185"/>
+            <text x="24" y="172" font-size="12.5" font-weight="800" fill="#9c4a2d">看到的是：賺取外匯與開墾空間。</text>
+          </g>
+
+          <g transform="translate(330,62)">
+            <rect width="292" height="222" rx="14" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="16" y="30" font-size="15" font-weight="800" fill="#1f6e4a">視角 B｜山林主人：泰雅族與原民部落</text>
+            <text x="16" y="62" font-size="13" font-weight="700" fill="#1e2824">• 課本 p.64 地圖：樟腦分布涵蓋北部至宜蘭山區</text>
+            <text x="16" y="90" font-size="13" font-weight="700" fill="#1e2824">• 這片 rgyax 與 khoni 是世代生活、狩獵與水源領域</text>
+            <text x="16" y="118" font-size="13" font-weight="700" fill="#1e2824">• 外來伐木熬腦未經部落同意越界，容易引發衝突</text>
+            <rect x="14" y="146" width="264" height="60" rx="10" fill="#fffdf8" stroke="#add3bc"/>
+            <text x="24" y="172" font-size="12.5" font-weight="800" fill="#1f6e4a">思考問題：開發資源前，如何尊重原本的居民？</text>
+          </g>
+        </svg>`;
+      },
+
+      qingTimeline(mode = "") {
+        const clsMap = { s1: "play-s1", s2: "play-s2", all: "play-all" };
+        const cls = clsMap[mode] || "";
+        return `
+        <svg viewBox="0 0 640 310" class="${cls}" role="img" aria-label="清帝國治臺前期（橘色）與治臺後期（藍色）大事時間軸對照圖">
+          <rect width="640" height="310" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">雙色時間軸：清帝國治臺前後期轉變（課本 p.69＋p.64）</text>
+
+          <!-- Timeline Axis -->
+          <rect x="24" y="72" width="256" height="30" rx="8" fill="#ea8c32"/>
+          <text x="152" y="92" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fff">清帝國治臺前期（消極防範）</text>
+          <rect x="288" y="72" width="328" height="30" rx="8" fill="#1d6878"/>
+          <text x="452" y="92" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fff">清帝國治臺後期（積極防務與建設）</text>
+
+          <line x1="34" y1="126" x2="606" y2="126" stroke="#52615b" stroke-width="3"/>
+          <!-- Years -->
+          <circle cx="58" cy="126" r="7" fill="#ea8c32"/><text x="58" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#9c4a2d">1684</text>
+          <circle cx="172" cy="126" r="7" fill="#ea8c32"/><text x="172" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#9c4a2d">1786</text>
+          <circle cx="312" cy="126" r="7" fill="#1d6878"/><text x="312" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1d6878">1858/60s</text>
+          <circle cx="408" cy="126" r="7" fill="#1d6878"/><text x="408" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#1d6878">1874</text>
+          <circle cx="496" cy="126" r="7" fill="#1d6878"/><text x="496" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#1d6878">1884</text>
+          <circle cx="578" cy="126" r="7" fill="#1d6878"/><text x="578" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#1d6878">1885</text>
+
+          <!-- Default Cards -->
+          <g class="u3-default">
+            <rect x="24" y="168" width="256" height="126" rx="12" fill="#fceee9" stroke="#e2b4a8"/>
+            <text x="38" y="194" font-size="14" font-weight="800" fill="#9b3b24">前期（1684～1786）</text>
+            <text x="38" y="218" font-size="12.5" font-weight="700" fill="#1e2824">• 1684 納臺版圖、頒布渡臺禁令</text>
+            <text x="38" y="240" font-size="12.5" font-weight="700" fill="#1e2824">• 1786 林爽文事件、清廷派兵鎮壓</text>
+            <text x="38" y="266" font-size="12" font-weight="800" fill="#9c4a2d">態度：防反叛、少主動建設</text>
+
+            <rect x="292" y="168" width="324" height="126" rx="12" fill="#e4f1f4" stroke="#9cc6d1"/>
+            <text x="306" y="194" font-size="14" font-weight="800" fill="#1d6878">後期（1858 簽約開港～1885）</text>
+            <text x="306" y="216" font-size="12.5" font-weight="700" fill="#1e2824">• 1858 條約定案／1860 年代實際開港通商</text>
+            <text x="306" y="238" font-size="12.5" font-weight="700" fill="#1e2824">• 1874 牡丹社事件（沈葆楨建砲臺、恆春城）</text>
+            <text x="306" y="260" font-size="12.5" font-weight="700" fill="#1e2824">• 1884 清法戰爭 → 1885 建省（劉銘傳現代化）</text>
+          </g>
+
+          <g class="u3-s1">
+            <rect x="24" y="168" width="592" height="126" rx="12" fill="#fceee9" stroke="#e2b4a8" stroke-width="2"/>
+            <text x="44" y="200" font-size="16" font-weight="800" fill="#9b3b24">聚焦治臺前期（橘色）：為什麼一開始採取限制與消極態度？</text>
+            <text x="44" y="230" font-size="13.5" font-weight="700" fill="#1e2824">• 擔心過多漢人移入反抗，頒布渡臺禁令、劃界隔離原住民</text>
+            <text x="44" y="256" font-size="13.5" font-weight="700" fill="#1e2824">• 官員治理薄弱加上貪汙，1786 年爆發規模最大的林爽文事件</text>
+          </g>
+
+          <g class="u3-s2">
+            <rect x="24" y="168" width="592" height="126" rx="12" fill="#e4f1f4" stroke="#9cc6d1" stroke-width="2"/>
+            <text x="44" y="200" font-size="16" font-weight="800" fill="#1d6878">聚焦治臺後期（藍色）：外國勢力衝擊帶來關鍵轉折！</text>
+            <text x="44" y="230" font-size="13.5" font-weight="700" fill="#1e2824">• 1858 簽約定開港（1860 年代實際開港）後，外商與外交衝突日增</text>
+            <text x="44" y="256" font-size="13.5" font-weight="700" fill="#1e2824">• 歷經 1874 牡丹社事件與 1884 清法戰爭，1885 臺灣正式建省並積極建設！</text>
+          </g>
+        </svg>`;
+      },
+
+      mudanAndDefense(mode = "") {
+        const clsMap = { s1: "play-s1", s2: "play-s2", s3: "play-s3", all: "play-all" };
+        const cls = clsMap[mode] || "";
+        return `
+        <svg viewBox="0 0 640 315" class="${cls}" role="img" aria-label="牡丹社事件、沈葆楨海防建設與愛與和平紀念石碑三階段示意圖">
+          <rect width="640" height="315" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">牡丹社事件、海防建設與「愛與和平」（課本 p.66–67）</text>
+
+          <rect x="18" y="60" width="194" height="32" rx="8" class="pill-1" fill="#f7f2e6" stroke="#dfd2b4"/>
+          <text x="115" y="81" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9c4a2d">1. 1871 漂流與 1874 出兵</text>
+          <rect x="223" y="60" width="194" height="32" rx="8" class="pill-2" fill="#f7f2e6" stroke="#dfd2b4"/>
+          <text x="320" y="81" text-anchor="middle" font-size="12.5" font-weight="800" fill="#84540f">2. 沈葆楨建砲臺恆春城</text>
+          <rect x="428" y="60" width="194" height="32" rx="8" class="pill-3" fill="#f7f2e6" stroke="#dfd2b4"/>
+          <text x="525" y="81" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1f6e4a">3. 愛與和平跨文化反思</text>
+
+          <g class="u3-default">
+            <rect x="18" y="102" width="604" height="200" rx="14" fill="#fffdf8" stroke="#dcd4c3"/>
+            <text x="36" y="136" font-size="14.5" font-weight="800" fill="#9c4a2d">起因（1871→1874）：琉球人遭遇颱風漂流遇害 → 日本以此為藉口攻打牡丹社等部落</text>
+            <text x="36" y="168" font-size="14.5" font-weight="800" fill="#1d6878">轉變（沈葆楨）：驚覺外國野心 → 設臺南二鯤鯓西式砲臺（首座）與凹凸城牆恆春城</text>
+            <rect x="36" y="190" width="568" height="92" rx="12" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="52" y="220" font-size="14" font-weight="800" fill="#1f6e4a">延伸對話：為什麼屏東與日本都有「愛與和平」紀念石碑？</text>
+            <text x="52" y="246" font-size="13" font-weight="700" fill="#1e2824">百年後，事件雙方後代選擇面對歷史傷痛、共飲祈福，學習以理解取代仇恨。</text>
+          </g>
+
+          <g class="u3-s1">
+            <rect x="18" y="102" width="604" height="200" rx="14" fill="#fceee9" stroke="#e2b4a8"/>
+            <text x="38" y="138" font-size="16" font-weight="800" fill="#9b3b24">階段 1｜1871 漂流事件 → 1874 日本出兵攻打牡丹社</text>
+            <text x="38" y="172" font-size="13.5" font-weight="700" fill="#1e2824">• 1871 年琉球人民遇颱風漂流至臺灣南端，因語言不通誤闖部落遇害</text>
+            <text x="38" y="202" font-size="13.5" font-weight="700" fill="#1e2824">• 1874 年日本以此為藉口出兵臺灣南部，震撼原本消極防範的清廷</text>
+          </g>
+
+          <g class="u3-s2">
+            <rect x="18" y="102" width="604" height="200" rx="14" fill="#fbf3e2" stroke="#dfc185"/>
+            <text x="38" y="138" font-size="16" font-weight="800" fill="#84540f">階段 2｜沈葆楨來臺強化海防：二鯤鯓砲臺 × 恆春城</text>
+            <text x="38" y="170" font-size="13.5" font-weight="700" fill="#1e2824">• 臺南二鯤鯓砲臺：清廷在臺灣修建的第一座西式砲臺（以 btunux 磚石築防）</text>
+            <text x="38" y="198" font-size="13.5" font-weight="700" fill="#1e2824">• 恆春城牆設計成「凹凸狀」：既提供掩護、又能方便多角度射擊防禦！</text>
+            <path d="M56 266 L56 236 L116 236 L116 254 L176 254 L176 236 L236 236 L236 266 Z" fill="#b7553b" stroke="#7d3320" stroke-width="2"/>
+            <text x="256" y="256" font-size="13" font-weight="800" fill="#9c4a2d">← 凹凸城牆防禦結構示意</text>
+          </g>
+
+          <g class="u3-s3">
+            <rect x="18" y="102" width="604" height="200" rx="14" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="38" y="138" font-size="16" font-weight="800" fill="#1f6e4a">階段 3｜走出衝突：面對歷史，選擇「愛與和平」</text>
+            <text x="38" y="172" font-size="13.5" font-weight="700" fill="#1e2824">• 屏東牡丹與日本沖繩都有「愛與和平」紀念石碑</text>
+            <text x="38" y="202" font-size="13.5" font-weight="700" fill="#1e2824">• 提醒我們看待歷史衝突時，要傾聽不同族群與後代的聲音</text>
+            <text x="38" y="232" font-size="13.5" font-weight="800" fill="#1d6878">→ 從認識彼此的處境開始，建立尊重與和平！</text>
+          </g>
+        </svg>`;
+      },
+
+      sinoFrenchAndRail(mode = "") {
+        const cls = mode === "train" ? "play-train" : "";
+        return `
+        <svg viewBox="0 0 640 310" class="${cls}" role="img" aria-label="1884清法戰爭、1885臺灣建省與劉銘傳興建基隆到新竹鐵路及電報系統圖解">
+          <rect width="640" height="310" fill="#eef6f8"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">清法戰爭、1885 臺灣建省與劉銘傳現代化（課本 p.68–69）</text>
+
+          <!-- Timeline top strip -->
+          <rect x="18" y="62" width="290" height="72" rx="12" fill="#fceee9" stroke="#e2b4a8"/>
+          <text x="32" y="88" font-size="14" font-weight="800" fill="#9b3b24">1884 清法戰爭（基隆、淡水戰火）</text>
+          <text x="32" y="114" font-size="12.5" font-weight="700" fill="#1e2824">劉銘傳來臺指揮擋下法軍，清廷更加重視臺灣</text>
+
+          <rect x="332" y="62" width="290" height="72" rx="12" fill="#ebf6ef" stroke="#add3bc"/>
+          <text x="346" y="88" font-size="14" font-weight="800" fill="#1f6e4a">1885 宣布臺灣建省（脫離福建省）</text>
+          <text x="346" y="114" font-size="12.5" font-weight="700" fill="#1e2824">任命劉銘傳為首任臺灣巡撫，展開現代化建設</text>
+
+          <!-- Modernization stage -->
+          <rect x="18" y="148" width="604" height="148" rx="14" fill="#fffdf8" stroke="#c8d8cd"/>
+          <!-- Railway Track -->
+          <line x1="48" y1="240" x2="380" y2="240" stroke="#52615b" stroke-width="4"/>
+          <circle cx="62" cy="240" r="6" fill="#9c4a2d"/><text x="44" y="264" font-size="12.5" font-weight="800" fill="#1e2824">新竹</text>
+          <circle cx="220" cy="240" r="6" fill="#1f6e4a"/><text x="206" y="264" font-size="12.5" font-weight="800" fill="#1e2824">臺北</text>
+          <circle cx="364" cy="240" r="6" fill="#1d6878"/><text x="350" y="264" font-size="12.5" font-weight="800" fill="#1e2824">基隆</text>
+
+          <!-- Animated Locomotive 騰雲號 -->
+          <g class="anim-loco" transform="translate(185,186)">
+            <rect x="0" y="18" width="52" height="26" rx="4" fill="#234c3c"/>
+            <rect x="38" y="8" width="22" height="36" rx="3" fill="#9c4a2d"/>
+            <rect x="8" y="4" width="10" height="14" fill="#1e2824"/>
+            <circle cx="14" cy="46" r="7" fill="#b57b24"/><circle cx="44" cy="46" r="7" fill="#b57b24"/>
+            <text x="4" y="-4" font-size="12" font-weight="800" fill="#234c3c">騰雲號鐵路</text>
+          </g>
+
+          <!-- Telegraph & Steamship Box Right -->
+          <g transform="translate(410,162)">
+            <rect width="196" height="120" rx="11" fill="#e4f1f4" stroke="#9cc6d1"/>
+            <text x="14" y="26" font-size="14" font-weight="800" fill="#1d6878">海陸交通與訊息革新</text>
+            <text x="14" y="52" font-size="12.5" font-weight="700" fill="#1e2824">• 基隆—新竹鐵路運輸</text>
+            <text x="14" y="74" font-size="12.5" font-weight="700" fill="#1e2824">• 購置新式輪船通兩岸</text>
+            <text class="anim-telegraph" x="14" y="96" font-size="12.5" font-weight="800" fill="#9c4a2d">• 架設電報：軍情傳遞更快！</text>
+          </g>
+        </svg>`;
+      },
+
+      swinhoeDiscovery() {
+        return `
+        <svg viewBox="0 0 640 295" role="img" aria-label="英國人斯文豪在臺灣調查與命名鳥類、蛙類與爬蟲類物種示意圖">
+          <rect width="640" height="295" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">斯文豪（1836–1877）的臺灣自然探索（課本 p.70）</text>
+
+          <g transform="translate(18,62)">
+            <rect width="260" height="218" rx="14" fill="#e4f1f4" stroke="#9cc6d1"/>
+            <text x="16" y="30" font-size="15" font-weight="800" fill="#1d6878">以外交官身分深入山林</text>
+            <text x="16" y="60" font-size="13" font-weight="700" fill="#1e2824">• 活動地點：打狗（高雄）、淡水等</text>
+            <text x="16" y="88" font-size="13" font-weight="700" fill="#1e2824">• 調查對象：鳥類、蛙類與哺乳類</text>
+            <text x="16" y="116" font-size="13" font-weight="700" fill="#1e2824">• 發表《福爾摩沙鳥類誌》</text>
+            <rect x="14" y="138" width="232" height="64" rx="10" fill="#fff" stroke="#9cc6d1"/>
+            <text x="24" y="164" font-size="13" font-weight="800" fill="#1f6e4a">驚人貢獻：</text>
+            <text x="24" y="186" font-size="12.5" font-weight="700" fill="#52615b">臺灣近三分之一的鳥類由他發現！</text>
+          </g>
+
+          <g transform="translate(294,62)">
+            <rect width="328" height="218" rx="14" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="16" y="30" font-size="15" font-weight="800" fill="#1f6e4a">為什麼許多物種以他命名？</text>
+            <rect x="16" y="48" width="296" height="40" rx="9" fill="#fff" stroke="#add3bc"/>
+            <text x="28" y="73" font-size="13.5" font-weight="800" fill="#234c3c">1. 斯文豪氏攀蜥（棲息山林樹幹）</text>
+            <rect x="16" y="96" width="296" height="40" rx="9" fill="#fff" stroke="#add3bc"/>
+            <text x="28" y="121" font-size="13.5" font-weight="800" fill="#234c3c">2. 斯文豪氏赤蛙（棲息清澈溪流）</text>
+            <rect x="16" y="144" width="296" height="40" rx="9" fill="#fff" stroke="#add3bc"/>
+            <text x="28" y="169" font-size="13.5" font-weight="800" fill="#234c3c">3. 斯文豪氏游蛇／大蝸牛（p.73）</text>
+            <text x="16" y="205" font-size="12.5" font-weight="800" fill="#84540f">→ 展現臺灣地形氣候多樣，孕育極豐富的生態！</text>
+          </g>
+        </svg>`;
+      },
+
+      medicalEduRoman() {
+        return `
+        <svg viewBox="0 0 640 300" role="img" aria-label="馬雅各、馬偕與巴克禮在醫療、教育與羅馬字印刷的文化交流圖解">
+          <rect width="640" height="300" fill="#f7f5ee"/>
+          <rect x="18" y="14" width="604" height="36" rx="10" fill="#fff" stroke="#c8d8cd"/>
+          <text x="32" y="38" font-size="16.5" font-weight="800" fill="#234c3c">醫療、教育與羅馬字印刷的文化資產（課本 p.71–75）</text>
+
+          <g transform="translate(18,62)">
+            <rect width="192" height="222" rx="13" fill="#ebf6ef" stroke="#add3bc"/>
+            <text x="14" y="30" font-size="15" font-weight="800" fill="#1f6e4a">馬雅各（南部）</text>
+            <text x="14" y="56" font-size="12.5" font-weight="700" fill="#52615b">1836–1921</text>
+            <text x="14" y="88" font-size="13" font-weight="700" fill="#1e2824">• 開設全臺第一座西式醫館</text>
+            <text x="14" y="118" font-size="13" font-weight="700" fill="#1e2824">• 初期受謠言排斥</text>
+            <text x="14" y="148" font-size="13" font-weight="700" fill="#1e2824">• 助病患擺脫病痛後漸獲信任</text>
+          </g>
+
+          <g transform="translate(224,62)">
+            <rect width="192" height="222" rx="13" fill="#fbf3e2" stroke="#dfc185"/>
+            <text x="14" y="30" font-size="15" font-weight="800" fill="#84540f">馬偕（北部淡水）</text>
+            <text x="14" y="56" font-size="12.5" font-weight="700" fill="#52615b">1844–1901 · 6/2 馬偕日</text>
+            <text x="14" y="88" font-size="13" font-weight="700" fill="#1e2824">• 免費拔牙、學台語、娶張聰明</text>
+            <text x="14" y="118" font-size="13" font-weight="700" fill="#1e2824">• 建理學堂大書院（牛津學堂）</text>
+            <text x="14" y="148" font-size="13" font-weight="700" fill="#1e2824">• 設淡水女學堂提倡女子教育</text>
+            <text x="14" y="178" font-size="12.5" font-weight="700" fill="#9c4a2d">• 輸入胡蘿蔔、花椰菜種子</text>
+          </g>
+
+          <g transform="translate(430,62)">
+            <rect width="192" height="222" rx="13" fill="#e4f1f4" stroke="#9cc6d1"/>
+            <text x="14" y="30" font-size="15" font-weight="800" fill="#1d6878">巴克禮（臺南）</text>
+            <text x="14" y="56" font-size="12.5" font-weight="700" fill="#52615b">1849–1935 · 1875 來臺</text>
+            <text x="14" y="88" font-size="13" font-weight="700" fill="#1e2824">• 創臺南神學院與教會公報社</text>
+            <text x="14" y="118" font-size="13" font-weight="700" fill="#1e2824">• 將聖經譯成「台語羅馬字」</text>
+            <text x="14" y="148" font-size="13" font-weight="700" fill="#1e2824">• 1885 辦臺灣第一份報紙</text>
+            <text x="14" y="178" font-size="12.5" font-weight="800" fill="#1f6e4a">→ 共鳴：泰雅語羅馬拼音保存！</text>
+          </g>
+        </svg>`;
+      }
+    };
+
+    /* ============================================================
+       3. 課程資料結構（緊扣課本 p.54–75 ＋ 金岳泰雅文化脈絡）
+       ============================================================ */
+    const WARMUPS = [
+      {
+        id: "w1",
+        q: "1. 翻開課本 p.69 頁頂的「清帝國治臺大事時間軸」，為什麼會分別使用「橘色」與「藍色」兩種長條來標示時期？",
+        options: [
+          "橘色代表治臺前期（限制來臺、消極防範），藍色代表治臺後期（開港後重視防務與積極建設）",
+          "只是為了版面好看，兩種顏色沒有任何歷史意義差異",
+          "橘色代表日本統治時期，藍色代表荷蘭統治時期"
+        ],
+        answer: 0,
+        ok: "答對了！雙色時間軸正是在提醒我們：清帝國治理臺灣的態度從前期的消極防範，轉變成後期的積極海防與現代化建設！（課本 p.69）",
+        hint: "看看課本 p.69 時間軸左邊標示的「清帝國治臺前期」與「清帝國治臺後期」，兩者做的事有什麼大轉變？"
+      },
+      {
+        id: "w2",
+        q: "2. 看單元前導漫畫「漫漫看」（課本 p.55）時，主角在淡水聊到清帝國對外通商的港口，除淡水外還提到雞籠、安平和打狗。要找出它們分布在哪裡，第一步看地圖要看什麼？",
+        options: [
+          "先看圖例與港口符號（小圓點），對照臺灣北、中、南方位與產地顏色",
+          "只看漫畫人物穿什麼顏色的衣服",
+          "不用看地圖，用猜的就好"
+        ],
+        answer: 0,
+        ok: "完全正確！先看圖例符號與方位，才能把「北部雞籠淡水」和「南部安平打狗」跟經濟作物分布連起來思考！（課本 p.55、p.64）",
+        hint: "還記得我們上單元學過的讀圖步驟嗎？要分辨地圖符號與區域分布要先找哪個區塊？（課本 p.64）"
+      }
+    ];
+
+    const LESSONS = {
+      stage1: {
+        id: "stage1",
+        num: "第一站",
+        title: "渡海、水圳與界線：早期家園與族群相遇",
+        pages: "課本 p.56–63",
+        summary: "從渡臺禁令、水利開墾、民變械鬥，一路看到宜蘭「紅藍界線」的推進，思考新移民與原住民族如何共處同一片 uraw（土地）。",
+        predictPrompt: "Lokah su! 1684 年清帝國限制漢人渡海來臺，還不准帶家眷，但最後卻有越來越多人來開墾並建立家園。你直覺猜測：當人口暴增、紛紛開闢水田時，對原本住在海岸、平原與山區的居民（包括我們宜蘭的鄰居與祖先）會帶來什麼影響？",
+        predictOptions: [
+          "完全沒有任何衝突，大家土地多到不用分界線。",
+          "為了搶水源、耕地與生活空間，不同群體與原住民之間容易爆發衝突與遷徙。",
+          "所有人立刻都搬去外國，沒有人留在臺灣。"
+        ],
+        cards: [
+          {
+            title: "1. 渡臺禁令下的「推力 × 拉力」與偷渡",
+            page: "課本 p.56–57",
+            body: "西元 1684 年清帝國將臺灣納入版圖，為防漢人反叛而規定須申請渡臺證（驗票單）且禁攜家眷。但中國東南沿海（福建泉州、漳州與廣東）人口多、耕地不足（推力），加上臺灣環境適合種水稻（拉力），許多人仍冒險橫渡 bcilung（海峽）偷渡來臺。",
+            diagram: "migrationPushPull",
+            animBtns: [
+              { label: "▶ 播放推拉力渡海動畫", key: "migrationPushPull", mode: "push", style: "btn-stream" }
+            ],
+            caption: "點擊按鈕觀察「中國東南推力 → 橫渡海峽 → 臺灣拉力」與驗票單禁令（課本 p.56–57）。"
+          },
+          {
+            title: "2. 興建水圳：「八堡圳」石笱引 ’sya（水）三步驟",
+            page: "課本 p.58",
+            body: "為擴大耕地，各地興建瑠公圳、八堡圳與曹公圳。中部施世榜為提高稻產與地價投資開鑿八堡圳；林先生教大家把竹子編成「石笱」、底部裝入 btunux（石塊）放在溪中抬高水位，順利將溪水引入水圳，形成繁榮的員林仔街（今彰化員林）。",
+            diagram: "babaoIrrigation",
+            animBtns: [
+              { label: "▶ 步驟1 投資", key: "babaoIrrigation", mode: "s1", style: "btn-earth" },
+              { label: "▶ 步驟2 石笱", key: "babaoIrrigation", mode: "s2", style: "btn-stream" },
+              { label: "▶ 步驟3 市街", key: "babaoIrrigation", mode: "s3", style: "btn-primary" },
+              { label: "▶ 完整連播", key: "babaoIrrigation", mode: "all", style: "btn-secondary" }
+            ],
+            caption: "依序點擊步驟按鈕，看「石笱＋石塊」如何讓水流入農田與帶動聚落（課本 p.58）。"
+          },
+          {
+            title: "3. 農業帶動貿易：「一府二鹿三艋舺」",
+            page: "課本 p.59",
+            body: "水圳讓稻米與蔗糖產量大增，臺灣將稻米、蔗糖銷往中國，並進口藥材與布匹等日常民生用品。西部陸續發展出三大貿易港口——府城（今臺南，五條港）、鹿港（不見天街）與艋舺（今臺北萬華，剝皮寮老街）。",
+            diagram: "portTradeFlow",
+            animBtns: [
+              { label: "▶ 播放跨海輸出入航線", key: "portTradeFlow", mode: "flow", style: "btn-stream" }
+            ],
+            caption: "觀察三大港口位置與「輸出農產（米糖）vs. 輸入民生品（藥材布匹）」流向（課本 p.59）。"
+          },
+          {
+            title: "4. 社會動亂辨識：「民變」vs.「械鬥」",
+            page: "課本 p.60–61",
+            body: "官員貪汙與管理不當引起民眾集體反抗政府，稱為「民變」（如朱一貴、戴潮春、規模最大的林爽文事件，留有赤嵌樓石碑與新竹褒忠亭義民廟）。不同祖籍或族群為保護土地、爭水爭利而爆發的武裝衝突，則稱為「械鬥」（如漳泉械鬥留下士林芝山岩隘門與同歸所）。",
+            diagram: "rebellionVsFeud",
+            caption: "比較誰打誰：民變（民對官）vs. 械鬥（武裝群體互鬥），點擊放大閱讀細節（課本 p.60–61）。"
+          },
+          {
+            title: "5. 宜蘭現場：「噶瑪蘭族遷移」與紅藍界線",
+            page: "課本 p.62",
+            body: "漢人開墾進入海岸與平原，常侵犯平埔族群空間並起衝突。清廷雖曾設界隔離，但越界開墾使界線一再往山區推進——在宜蘭，吳沙招募漢人開墾，透過衝突與契約買賣取得土地，迫使部分噶瑪蘭族遷居花蓮，地圖上「紅線（早期靠海）」往山邊移向「藍線（晚期）」。",
+            diagram: "yilanBoundaryMap",
+            animBtns: [
+              { label: "▶ 播放紅線→藍線外推", key: "yilanBoundaryMap", mode: "boundary", style: "btn-earth" }
+            ],
+            caption: "觀察我們宜蘭家鄉古地圖上「舊界線（紅線）」與「新界線（藍線）」的空間移動（課本 p.62）。"
+          },
+          {
+            title: "6. 文化衝擊與深山 alang（部落）的守護",
+            page: "課本 p.63＋金岳脈絡",
+            body: "平原與漢人接觸頻繁的平埔族群，因通婚、租賣土地、清廷鼓勵讀漢文與用漢姓，連信仰神明「老太祖」也雕成漢式神像，使原有語言文化快速流失。不過課本 p.63 指出：生活在深山的原住民受漢化影響較少（如同我們早期住 Ryohen 流興、Buta 老武塔的泰雅祖先），仍能保有原有文化與 Gaga。",
+            diagram: "cultureShiftAndAtayal",
+            caption: "對照平埔族群漢化歷程與深山部落保留傳統文化的差異（課本 p.63）。"
+          }
+        ],
+        evidence: {
+          prompt: "對照上方「宜蘭紅藍界線地圖」與第一站知識卡（課本 p.56–63），勾選出【有圖文證據支持】的說法（可複選）：",
+          refDiagram: {
+            key: "yilanBoundaryMap",
+            title: "對照圖：宜蘭噶瑪蘭族遷移與紅藍界線變動（課本 p.62）",
+            cap: "仔細對照紅線（舊界線）與藍線（新界線）的相對位置再進行判斷。"
+          },
+          items: [
+            {
+              text: "在宜蘭古地圖中，靠近海岸與河口的紅線是較早期的界線，後來的新界線（藍線）往山區方向推進，顯示漢人開墾範圍擴大、原住民生活空間縮減。",
+              correct: true,
+              fb: "有證據！圖中紅線靠近海岸、藍線逼近山麓，與課本 p.62 圖說完全一致。"
+            },
+            {
+              text: "林先生教人們把竹子綁成石笱並放入石塊置於溪中，目的是抬高溪水水位以順利引水進入八堡圳。",
+              correct: true,
+              fb: "有證據！課本 p.58 清楚拆解了石笱增高溪水水位的原理。"
+            },
+            {
+              text: "清帝國時期只要是臺灣島上的所有原住民族，都在同一時間全部放棄自己的語言並改用漢姓。",
+              correct: false,
+              fb: "過度推論！課本 p.63 明確寫出「生活在深山的原住民，因為受漢化影響較少，仍能保有原來的文化」。"
+            },
+            {
+              text: "清代「一府二鹿三艋舺」主要向中國輸出稻米與蔗糖，輸入則以藥材、布匹等日常用品為主。",
+              correct: true,
+              fb: "有證據！課本 p.59 的跨海貿易流向圖明確標示這組商品往來。"
+            }
+          ]
+        },
+        tool: {
+          title: "條件配對表：第一課重要事件與原因配對（課本 p.56–63）",
+          desc: "請對照課本 p.56–63，把左欄的「歷史現象或課題」，配對到右欄最正確的「原因或結果」：",
+          options: [
+            "東南沿海耕地不足（推力）與臺灣適種水稻（拉力）吸引許多人冒險偷渡",
+            "以竹編「石笱」填石抬高水位引水，提高稻產並帶動員林仔街興起",
+            "農產大增帶動跨海輸出米糖、輸入藥材布匹，發展成三大貿易港口",
+            "前者反抗官府貪汙不當管理（如林爽文），後者為群體爭地爭水衝突（如芝山岩）",
+            "開墾範圍不斷向山邊擴大（紅線→藍線），迫使噶瑪蘭族簽契遷移或漢化"
+          ],
+          rows: [
+            { cond: "清廷頒布渡臺禁令卻仍有大量移民來臺", page: "課本 p.56–57", ans: 0, explain: "雖然須申請驗票單且禁攜眷，生存推力與自然拉力仍使偷渡盛行（p.56–57）。" },
+            { cond: "中部開鑿八堡圳解決灌溉問題", page: "課本 p.58", ans: 1, explain: "施世榜投資、林先生石笱抬水，帶動員林地區開墾繁榮（p.58）。" },
+            { cond: "一府二鹿三艋舺的跨海商業往來", page: "課本 p.59", ans: 2, explain: "府城、鹿港、艋舺因農產輸出與日用品輸入而崛起（p.59）。" },
+            { cond: "清代「民變」與「械鬥」造成社會動亂", page: "課本 p.60–61", ans: 3, explain: "能區分「民反官（民變）」與「民打民（械鬥）」是本課核心（p.60–61）。" },
+            { cond: "宜蘭平原噶瑪蘭族與漢人界線變化", page: "課本 p.62", ans: 4, explain: "界線從海岸紅線往山區藍線推進，原住民族生活空間縮減（p.62）。" }
+          ]
+        },
+        tasks: [
+          {
+            q: "挑戰 1：課本 p.59 問：「水圳的開鑿對商業發展可能會產生什麼影響？」下列哪一條因果鏈最合理？",
+            options: [
+              "有穩定灌溉 → 稻米與蔗糖產量增加 → 多餘農產可運往港口銷往中國 → 帶動港口與市街貿易興盛",
+              "開鑿水圳 → 港口立刻乾涸無法行船 → 商業完全停擺",
+              "開鑿水圳只為了給大家游泳玩水，和農業、貿易沒有任何關係"
+            ],
+            answer: 0,
+            ok: "完全正確！穩定灌溉讓產量大幅增加，才有了足夠的米、糖外銷並撐起「一府二鹿三艋舺」的商業榮景（課本 p.58–59）。",
+            hint: "把 p.58（稻米產量增加）和 p.59（輸出稻米蔗糖）兩頁連起來看！"
+          },
+          {
+            q: "挑戰 2：比較「林爽文事件」與「士林芝山岩隘門與同歸所」，兩者在歷史分類上有什麼重要差別？",
+            options: [
+              "林爽文事件是民眾反抗官員欺壓政府的「民變」；芝山岩遺跡見證的是漳州人與泉州人爭地的「械鬥」",
+              "林爽文事件是外國軍隊入侵；芝山岩遺跡是興建水圳留下的",
+              "兩個都是為了慶祝豐收而蓋的廟宇"
+            ],
+            answer: 0,
+            ok: "抓準關鍵區別了！看清楚衝突對象是「官府」還是「民間不同族群」，就能分清民變與械鬥（課本 p.60–61）。",
+            hint: "回到卡片 4 對照圖，看看誰是民變、誰是械鬥。"
+          },
+          {
+            q: "挑戰 3：觀察課本 p.62 宜蘭「紅藍界線」的移動，這對當時住在宜蘭平原的噶瑪蘭族與鄰近山區的原住民族帶來什麼影響？",
+            options: [
+              "生活土地空間持續縮減，部分族人遷移到花蓮，留下的也承受強烈的語言文化同化壓力",
+              "界線往海裡退後，原住民族的領地變得比以前大兩倍",
+              "因為有畫線，之後完全沒有任何人越界開墾"
+            ],
+            answer: 0,
+            ok: "很棒的讀圖推理！地圖上紅線退到藍線正是「空間壓縮與迫遷」的歷史證據（課本 p.62–63）。",
+            hint: "再確認一次卡片 5：紅線（早期靠海）→ 藍線（晚期靠山）代表哪一方的範圍擴大？"
+          }
+        ],
+        scenarios: [
+          {
+            q: "生活遷移 1：你在課本 p.63 看見平埔族群村社兒童學習寫漢文、改用漢姓與租地契字，而深山部落（如金岳祖先原本居住的 Ryohen、Buta）較能保有原來文化。這提醒我們今天在 alang（部落）與學校為什麼要學族語和寫拼音？",
+            options: [
+              "因為沒有紀錄與持續使用，語言和祖先的歷史記憶就容易在生活變遷中快速流失",
+              "學族語只是為了考試拿分數，平時不需要講",
+              "只要住在大城市，文化就會自己永遠保存下去"
+            ],
+            answer: 0,
+            ok: "說得太好了！看到過去平埔族群文化流失的歷史，讓我們更懂得珍惜族語、守護 Gaga 與部落名字！（課本 p.63）",
+            hint: "想一想 p.63 平埔族群為什麼會面臨語言與社會文化快速流失？"
+          },
+          {
+            q: "生活遷移 2：早期不同族群移民在土地與水源有限時，常常靠「械鬥」來爭搶資源（課本 p.61）。如果今天金岳部落周邊與鄰近社區對水源或土地使用有不同看法，現代民主社會應該怎麼解決才不會重演衝突？",
+            options: [
+              "直接派人圍堵道路，不准任何人說話",
+              "透過部落會議、公開溝通與制定共同遵守的規範（如 Gaga 與水資源分配約定）來協商共存",
+              "把所有資料藏起來，自己悄悄決定就好"
+            ],
+            answer: 1,
+            ok: "非常成熟的公民態度！歷史告訴我們暴力衝突會帶來傷痛（如同歸所），理性溝通與互敬規則才能長久共榮。",
+            hint: "想一想械鬥留下「同歸所」的傷痛，今天我們有什麼更好的方法解決資源爭議？"
+          }
+        ]
+      },
+
+      stage2: {
+        id: "stage2",
+        num: "第二站",
+        title: "開港、樟腦與經濟重心北移",
+        pages: "課本 p.64–65＋淺山山林視角",
+        summary: "從四大通商港口的位置與產地地圖出發，推論臺灣經濟重心為何由南往北移動，並看見茶葉與淺山樟腦產業背後的多元視角。",
+        predictPrompt: "清帝國前期最熱鬧的城市多在南部（像是「一府」臺南府城），為什麼到了 1860 年代開港通商以後，北部的大稻埕與淡水反而快速超越南部，變成全臺灣最繁忙的商業重心？先猜猜看原因：",
+        predictOptions: [
+          "因為外國船隻喜歡喝北部產的茶葉，也需要北部與山區的樟腦，讓北部港口出口大賺錢。",
+          "因為南部氣候突然變冷，甘蔗全部結冰不能種了。",
+          "因為北部挖出了全亞洲最大的金礦和石油。"
+        ],
+        cards: [
+          {
+            title: "1. 1860 年代四大開港港口與領事館、洋行",
+            page: "課本 p.64",
+            body: "臺灣位居東亞航運要道、物產豐富。1860 年代西方國家迫使清帝國開放雞籠（今基隆）、淡水、安平（今臺南）、打狗（今高雄）四個通商港口。外國官員在此設立領事館（如英國打狗領事館是全臺首座正式領事館），外商則設洋行（如臺南德國東興洋行外銷糖）。",
+            diagram: "fourTreatyPorts",
+            caption: "開港通商港口獨立大圖：對照北二港（雞籠、淡水）與南二港（安平、打狗）（課本 p.64）。"
+          },
+          {
+            title: "2. 作物產地與「經濟重心北移」動畫",
+            page: "課本 p.64–65",
+            body: "對照分布圖：蔗糖產地在中南部，由安平、打狗出口；而外銷需求龐大的「茶葉」與「樟腦」主要產於北部與中北部山區，經淡水港大量出口！這兩項高價值商品讓北部商業暴增，使臺灣經濟重心逐漸「由南往北轉移」。",
+            diagram: "northwardShift",
+            animBtns: [
+              { label: "▶ 播放經濟重心北移動畫", key: "northwardShift", mode: "shift", style: "btn-earth" }
+            ],
+            caption: "點擊按鈕觀察經濟作物區位如何帶動經濟重心由南往北移動（課本 p.64–65）。"
+          },
+          {
+            title: "3. 大稻埕沒種茶，為何變成茶商集散地？",
+            page: "課本 p.65",
+            body: "茶葉種在北部山區丘陵，但大稻埕（今臺北市大同區）剛好臨近淡水港，又位處淡水河 llyung（河流）水運交會處！山區茶葉與樟腦透過水路運到大稻埕進行揀茶、加工、包裝與交易，再經淡水港外銷世界，促使大稻埕成為新興繁榮市街。",
+            diagram: "dadaochengHub",
+            animBtns: [
+              { label: "▶ 播放山區→大稻埕→淡水航線", key: "dadaochengHub", mode: "flow", style: "btn-stream" }
+            ],
+            caption: "從「產地 → 水運集散 → 港口外銷」看懂大稻埕的交通區位優勢（課本 p.65）。"
+          },
+          {
+            title: "4. 誰的 khoni（森林）？樟腦地圖的多元視角",
+            page: "課本 p.64–65＋金岳延伸",
+            body: "細看課本 p.64 的綠色／藍綠色「樟腦產地」——涵蓋北部山麓一路延伸到我們宜蘭的山區！工人拿刀將樟木刨成片提煉樟腦油賺取外匯；但對世居 rgyax（山地）與 khoni（森林）的原住民族（包含泰雅族）而言，大批外來腦丁入山伐樟，卻往往成為侵入傳統領域與衝突的開端。",
+            diagram: "camphorAndAtayal",
+            caption: "同一份樟腦產地地圖，外商、工人與山林原住民看見的不同世界（課本 p.64–65）。"
+          }
+        ],
+        evidence: {
+          prompt: "對照下方「四大港口與領事館洋行分布圖」及第二站知識卡（課本 p.64–65），勾選出【有證據支持】的說法（可複選）：",
+          refDiagram: {
+            key: "fourTreatyPorts",
+            title: "對照圖：清帝國後期臺灣經濟作物與通商港口分布圖（課本 p.64）",
+            cap: "對照地圖上的北二港、南二港與作物產區，辨別有證據的說法。"
+          },
+          items: [
+            {
+              text: "英國在高雄設立的打狗領事館是臺灣第一個外國正式領事館；德國商人在臺南設東興洋行則以糖為主要出口商品。",
+              correct: true,
+              fb: "有證據！課本 p.64 圖說明確記載打狗領事館與東興洋行的功能與商品。"
+            },
+            {
+              text: "茶與樟腦的產地主要位於北部地區，帶動大稻埕與淡水港商業興盛，使經濟重心由南往北轉移。",
+              correct: true,
+              fb: "有證據！課本 p.64–65 地圖與內文都證實北部茶腦外銷帶動經濟北移。"
+            },
+            {
+              text: "因為大稻埕整座城市都種滿大片高山茶樹，所以不需要依靠淡水河水運就能外銷茶葉。",
+              correct: false,
+              fb: "再看課本 p.65「想一想」！大稻埕本身並沒有種茶，是靠臨近淡水港與水運匯集北部茶葉、樟腦才成為集散地。"
+            },
+            {
+              text: "地圖顯示樟腦產地只分布在臺南與高雄的平坦海邊沙灘上。",
+              correct: false,
+              fb: "再看地圖 p.64！綠色樟腦產地主要在中北部及宜蘭山麓丘陵，安平、打狗一帶產的是蔗糖。"
+            }
+          ]
+        },
+        tool: {
+          title: "交叉比對表：開港後的港口、商品與影響（課本 p.64–65）",
+          desc: "請對照課本 p.64–65，把左欄的「地點或產區」，配對到右欄正確的「外銷商品或商業角色」：",
+          options: [
+            "外銷中南部「糖」的重要港口，設有東興洋行與英國打狗領事館",
+            "外銷北部「茶葉與樟腦」的主要出口港，帶動北部國際貿易大增",
+            "本身不產茶，卻因臨近淡水港與水運匯集茶腦而成為新興商業市街",
+            "產出外銷高價樟腦油，卻也讓外來採樟人深入山林與原住民族接觸衝突"
+          ],
+          rows: [
+            { cond: "南部通商港口：安平（臺南）、打狗（高雄）", page: "課本 p.64–65", ans: 0, explain: "中南部蔗糖產區由安平、打狗出口，洋行與領事館林立（p.64–65）。" },
+            { cond: "北部通商港口：淡水（搭配雞籠）", page: "課本 p.64–65", ans: 1, explain: "茶葉與樟腦多由淡水出口，使經濟重心逐漸由南往北移動（p.64–65）。" },
+            { cond: "北部水運樞紐：大稻埕（今臺北市大同區）", page: "課本 p.65", ans: 2, explain: "交通位置優越讓茶商聚集揀茶包裝，成為繁榮集散地（p.65）。" },
+            { cond: "北部與宜蘭淺山丘陵：樟腦產區", page: "課本 p.64–65", ans: 3, explain: "樟腦熱潮一方面賺取利益，一方面也使採樟活動與原民山林互動趨於緊張。" }
+          ]
+        },
+        tasks: [
+          {
+            q: "挑戰 1：課本 p.65 問：「大稻埕沒有種茶，為什麼會成為茶商集散地？」最關鍵的兩項條件是什麼？",
+            options: [
+              "臨近淡水港方便出口，加上河運交通便利，能把北部山區產的茶葉與樟腦運到此處集散加工",
+              "因為大稻埕比玉山還高，氣候最適合直接開墾茶園",
+              "因為清廷規定全臺灣的茶葉只能送給大稻埕的官員免費喝"
+            ],
+            answer: 0,
+            ok: "答對了！「臨近港口＋水運匯集」就是商業集散地誕生的黃金條件（課本 p.65）。",
+            hint: "回到課本 p.65 第一段，找找大稻埕臨近哪個港口、能運送哪兩項商品？"
+          },
+          {
+            q: "挑戰 2：比較安平／打狗出口的「糖」，以及淡水出口的「茶與樟腦」，為什麼是後者推動了經濟重心往北移？",
+            options: [
+              "因為茶葉和樟腦主要產在北部且開港後國際需求極旺，吸引大量資金、商人和市街往北部集中",
+              "因為糖比較重、船隻沒辦法從高雄開出海",
+              "因為開港以後南部完全禁止耕種任何作物"
+            ],
+            answer: 0,
+            ok: "完全命中！高價出口商品的產區在哪裡，資金與商業人口就會往哪裡移動（課本 p.64–65）。",
+            hint: "看 p.64 分布圖中茶葉和樟腦的綠色塊集中在臺灣哪個方位。"
+          },
+          {
+            q: "挑戰 3：從 p.64 的樟腦產地圖回看金岳與山區原住民族的歷史，我們能從中學到什麼讀圖態度？",
+            options: [
+              "地圖上的資源不只是出口數字，背後也牽動山林裡原住民的生活領域與生態保護問題",
+              "地圖上沒畫出人的名字，就代表山林裡完全沒有人住",
+              "只要能賣錢外銷，把整座森林的老樟樹砍光也沒有關係"
+            ],
+            answer: 0,
+            ok: "非常棒的歷史同理心與多視角思考！讀一張產地地圖，同時要看見背後不同群體的處境。",
+            hint: "回想卡片 4 提到的「港口商人視角」與「山林主人視角」。"
+          }
+        ],
+        scenarios: [
+          {
+            q: "生活遷移 1：如果今天金岳部落要協助推展特色農產或編織工藝品到外縣市，從「大稻埕成為集散地」的經驗裡，我們最該重視哪兩件事？",
+            options: [
+              "產品的加工品質包裝，以及對外交通接駁與共同集散平台",
+              "把所有產品藏在深山裡，完全不讓別人知道",
+              "只要名字叫大稻埕就一定會賣光"
+            ],
+            answer: 0,
+            ok: "很棒的遷移思考！有好產品（產地），再加上品質整理與交通通路（集散），才能走進更大的市場。",
+            hint: "想想大稻埕幫茶葉做了「揀茶＋包裝＋交通出口」哪些工作？"
+          },
+          {
+            q: "生活遷移 2：想像有一位外地開發商看到南澳山林長滿珍貴樹種（khoni），想直接開怪手進山大量砍伐賣給外商。如果你是部落小小代表，你會依據什麼立場跟他溝通？",
+            options: [
+              "直接簽名讓他們把樹全部砍光，不用問長輩",
+              "指出這片森林是部落傳統領域與水源命脈，應尊重原民知情同意並遵守 Gaga 永續規範",
+              "跟他說只有北部才有樟樹，南澳沒有"
+            ],
+            answer: 1,
+            ok: "很棒的部落守護意識！發展經濟必須尊重在地主權、生活空間與山林永續。",
+            hint: "結合樟腦歷史的教訓與泰雅族的 Gaga 山林規範來回答。"
+          }
+        ]
+      },
+
+      stage3: {
+        id: "stage3",
+        num: "第三站",
+        title: "外患、海防與現代化轉型",
+        pages: "課本 p.66–72、p.74–75",
+        summary: "從 1874 牡丹社事件與 1884 清法戰爭出發，看清帝國如何從「消極」轉向「建省與現代化」，並認識西方人帶來的科學、醫療、教育與羅馬字資產。",
+        predictPrompt: "清帝國前期常對臺灣「能省則省、限制移民」，但後來日本和法國先後派軍隊打到臺灣！你猜清帝國經歷這兩場危機後，對待臺灣的方式會變成什麼樣子？",
+        predictOptions: [
+          "乾脆把所有港口關起來，以後再也不蓋任何建築。",
+          "驚覺臺灣戰略地位重要，開始積極興建砲臺、建省並修築鐵路與電報等現代化建設。",
+          "把所有臺灣居民都強迫搬回福建。"
+        ],
+        cards: [
+          {
+            title: "1. 雙色時間軸：清帝國治臺態度的關鍵轉折",
+            page: "課本 p.69＋p.64",
+            body: "課本 p.69 用橘色代表前期（1684 納臺禁渡、1786 林爽文事件）、藍色代表後期（1858 簽約／1860s 實際開港、1874 牡丹社、1884 清法戰爭、1885 臺灣建省）。小提醒：1858 年清廷簽約允諾開港，1860 年代起四港陸續開張營業。",
+            diagram: "qingTimeline",
+            animBtns: [
+              { label: "▶ 前期（橘）", key: "qingTimeline", mode: "s1", style: "btn-earth" },
+              { label: "▶ 後期（藍）", key: "qingTimeline", mode: "s2", style: "btn-stream" },
+              { label: "▶ 雙期對照", key: "qingTimeline", mode: "all", style: "btn-secondary" }
+            ],
+            caption: "點擊按鈕比較清帝國治臺「前期消極」與「後期積極」的重大事件時間軸（課本 p.69）。"
+          },
+          {
+            title: "2. 牡丹社事件、沈葆楨海防與「愛與和平」",
+            page: "課本 p.66–67",
+            body: "1871 年琉球人漂流遇害，1874 年日本以此為藉口攻打南部牡丹社等部落。清廷派沈葆楨來臺防範，修建全臺第一座西式砲臺「臺南二鯤鯓砲臺」及凹凸城牆的「恆春城」。而在屏東牡丹與日本沖繩，雙方後代如今共立「愛與和平」紀念石碑，用理解取代仇恨。",
+            diagram: "mudanAndDefense",
+            animBtns: [
+              { label: "▶ 1. 事件起因", key: "mudanAndDefense", mode: "s1", style: "btn-earth" },
+              { label: "▶ 2. 沈葆楨防務", key: "mudanAndDefense", mode: "s2", style: "btn-stream" },
+              { label: "▶ 3. 愛與和平", key: "mudanAndDefense", mode: "s3", style: "btn-primary" },
+              { label: "▶ 完整連播", key: "mudanAndDefense", mode: "all", style: "btn-secondary" }
+            ],
+            caption: "依序觀看事件起因、凹凸城牆防禦結構，以及「愛與和平」石碑的跨世代和解（課本 p.66–67）。"
+          },
+          {
+            title: "3. 清法戰爭、1885 建省與劉銘傳現代化建設",
+            page: "課本 p.68–69",
+            body: "1884 年清法戰爭戰火波及基隆與淡水，清廷派劉銘傳來臺擋下法軍；1885 年正式宣布將原本屬於福建省的臺灣「建省」，劉銘傳擔任首任巡撫。他購置騰雲號火車頭興建基隆至新竹鐵路、添購輪船並架設電報系統，使臺灣邁向現代化起點。",
+            diagram: "sinoFrenchAndRail",
+            animBtns: [
+              { label: "▶ 播放鐵路與電報啟動動畫", key: "sinoFrenchAndRail", mode: "train", style: "btn-primary" }
+            ],
+            caption: "點擊按鈕觀察「1884 清法戰爭 → 1885 建省 → 騰雲號鐵路與電報」建設流程（課本 p.68–69）。"
+          },
+          {
+            title: "4. 斯文豪的自然探索與臺灣物種紀錄",
+            page: "課本 p.70",
+            body: "開港後西方人不只經商，也深入臺灣調查研究。英國外交官斯文豪（1836–1877）深入山林記錄鳥類、蛙類與哺乳類，發表臺灣第一份鳥類紀錄《福爾摩沙鳥類誌》（發現近 1/3 臺灣鳥類），今天常見的斯文豪氏攀蜥、赤蛙與游蛇都因他的紀錄而命名。",
+            diagram: "swinhoeDiscovery",
+            caption: "認識斯文豪的自然史研究，思考臺灣多樣地形如何孕育豐富生態（課本 p.70）。"
+          },
+          {
+            title: "5. 醫療、女子教育與羅馬字的文化資產",
+            page: "課本 p.71–72、p.74–75",
+            body: "西方傳教士曾因文化差異遭誤解，但仍留下深刻貢獻：馬雅各在南部設全臺第一座西式醫館；馬偕（6/2 馬偕日）在淡水免費拔牙、學台語、創理學堂大書院與提倡女子教育的淡水女學堂；巴克禮在臺南創《臺灣府城教會報》（1885，臺灣首份報紙）並譯台語羅馬字聖經，跟我們用羅馬字母保存泰雅族語一樣珍貴！",
+            diagram: "medicalEduRoman",
+            caption: "馬雅各、馬偕與巴克禮在醫療、教育、印刷與母語拼音紀錄上的貢獻（課本 p.71–75）。"
+          }
+        ],
+        evidence: {
+          prompt: "對照下方「雙色時間軸」與第三站知識卡（課本 p.66–72），勾選出【有證據支持】的說法（可複選）：",
+          refDiagram: {
+            key: "qingTimeline",
+            title: "對照圖：清帝國治臺前後期時間軸（課本 p.69＋p.64）",
+            cap: "確認事件先後與主持人物（沈葆楨 vs. 劉銘傳），再選出有證據的說法。"
+          },
+          items: [
+            {
+              text: "牡丹社事件後清廷派沈葆楨來臺強化海防，修建二鯤鯓砲臺與恆春城；清法戰爭後臺灣於 1885 年建省，由首任巡撫劉銘傳推動鐵路與電報。",
+              correct: true,
+              fb: "有證據！時間軸與課本 p.66–69 清楚對齊了沈葆楨與劉銘傳的先後任期與建設。"
+            },
+            {
+              text: "巴克禮引進現代化印刷技術，於 1885 年創辦臺灣第一份報紙《臺灣府城教會報》，並將聖經翻譯成台語羅馬字。",
+              correct: true,
+              fb: "有證據！課本 p.72 詳實記錄了巴克禮在教育與出版上的貢獻。"
+            },
+            {
+              text: "劉銘傳在清法戰爭後把鐵路蓋到屏東恆春，並徹底取代了全臺灣所有的海運船隻。",
+              correct: false,
+              fb: "不符史實！課本 p.69 寫明當時修建的是「基隆到新竹」之間的鐵路，且同時也購置輪船通行兩岸。"
+            },
+            {
+              text: "馬偕在臺灣北部除了傳教、免費拔牙與創辦理學堂大書院外，也特別設立淡水女學堂提倡女子教育。",
+              correct: true,
+              fb: "有證據！課本 p.71 與 p.75 都記錄了馬偕興建淡水女學堂照顧女性受教權的史實。"
+            }
+          ]
+        },
+        tool: {
+          title: "人物與事蹟配對表：清末危機與跨文化貢獻（課本 p.66–75）",
+          desc: "請對照課本 p.66–75，把左欄的「事件或代表人物」，配對到右欄正確的「主要影響或歷史貢獻」：",
+          options: [
+            "派沈葆楨來臺建二鯤鯓西式砲臺與恆春城，使清廷開始重視海防",
+            "戰後促使 1885 年臺灣建省，首任巡撫劉銘傳修築基隆到新竹鐵路與電報",
+            "以外交官身分深入山林發表《福爾摩沙鳥類誌》，多種臺灣新物種以其命名",
+            "分別在醫療（首座西式醫館、拔牙）、教育（女學堂）與台語羅馬字報紙留下文化資產"
+          ],
+          rows: [
+            { cond: "1874 牡丹社事件與沈葆楨", page: "課本 p.66–67", ans: 0, explain: "牡丹社事件讓清廷驚覺外力野心，派沈葆楨來臺強化海防（p.66–67）。" },
+            { cond: "1884 清法戰爭與劉銘傳", page: "課本 p.68–69", ans: 1, explain: "清法戰爭後臺灣建省，劉銘傳推動鐵路、輪船與電報建設（p.68–69）。" },
+            { cond: "英國外交官斯文豪（Robert Swinhoe）", page: "課本 p.70", ans: 2, explain: "斯文豪對臺灣鳥類與爬蟲、蛙類自然史紀錄貢獻極大（p.70）。" },
+            { cond: "馬雅各、馬偕與湯瑪斯・巴克禮", page: "課本 p.71–75", ans: 3, explain: "三人跨越文化隔閡，推動西醫、男女教育與羅馬字出版（p.71–75）。" }
+          ]
+        },
+        tasks: [
+          {
+            q: "挑戰 1：比較沈葆楨與劉銘傳在臺灣推動的建設重點，下列哪項整理最正確？",
+            options: [
+              "兩人都跟外患衝擊有關；沈葆楨著重砲臺與恆春城等海防建設，劉銘傳在建省後進一步擴及鐵路、輪船與電報等交通通訊現代化",
+              "沈葆楨主要負責蓋臺北捷運，劉銘傳負責蓋基隆漁港",
+              "兩人都只在南部活動，從未到過北部"
+            ],
+            answer: 0,
+            ok: "整理得超精準！海防（沈葆楨）→ 建省與交通電報（劉銘傳）正是清末一步步現代化的關鍵脈絡（課本 p.66–69）。",
+            hint: "分別對照 p.67 的建設項目與 p.69 的建設項目。"
+          },
+          {
+            q: "挑戰 2：課本 p.71 問：「清帝國時期，西方傳教士來臺灣傳教時，為何要同時推動醫療或以創辦學校等方式進行？」最核心的原因為何？",
+            options: [
+              "因為初期文化差異常遭謠言與民眾排斥，透過實質解除病痛、普及教育與學習在地語言，才能建立信任並幫助社會",
+              "因為清廷規定傳教士一定要先當火車駕駛員",
+              "因為當時臺灣已經有數百間現代大學，他們只是想增加學校數量"
+            ],
+            answer: 0,
+            ok: "很有深度的體會！馬雅各在臺南被排斥、馬偕在淡水被吐口水，都是靠真心行醫、學台語與奉獻教育一步步贏得人們信任（課本 p.71、74–75）。",
+            hint: "看看 p.71 馬雅各故事的步驟 1 和步驟 2。"
+          },
+          {
+            q: "挑戰 3：斯文豪在臺灣期間能發現這麼多新物種（如近三分之一的鳥類），與臺灣的自然環境有什麼關聯？",
+            options: [
+              "臺灣高山起伏、氣候多樣且森林溪流棲地豐富，才能孕育出獨特且多樣的動植物生態",
+              "因為當時全臺灣只有他一個人認識動物",
+              "因為這些動物全部是英國人搭船從倫敦帶過來放生的"
+            ],
+            answer: 0,
+            ok: "結合了地理與歷史！高山與平原交錯的多元生態系，正是斯文豪不斷發現臺灣新物種的秘密（課本 p.70）。",
+            hint: "回想我們上單元學過的臺灣地形特色，為什麼能養出這麼多不同物種？"
+          }
+        ],
+        scenarios: [
+          {
+            q: "生活遷移 1：課本 p.72 提到巴克禮用台語羅馬字翻譯並創辦報紙，讓平常不認識艱深漢字的民眾也能閱讀記錄生活。這和我們網站上用羅馬拼音寫出「Lokah su!」「rgyax」「uraw」有什麼共通意義？",
+            options: [
+              "羅馬拼音能精準拼出母語的真實聲音，讓部落裡的小朋友與長輩都能把族群的語言、故事與知識代代記錄流傳",
+              "兩者完全沒有任何關係，我們只是覺得英文字母比較流行",
+              "用了羅馬拼音後就再也不用聽長輩開口說話了"
+            ],
+            answer: 0,
+            ok: "非常棒的跨文化連結！文字與拼音是保存母語和歷史聲音最珍貴的工具（課本 p.72）。",
+            hint: "想一想為什麼巴克禮要花心力翻譯「台語羅馬字」給民眾看？"
+          },
+          {
+            q: "生活遷移 2：看過牡丹社「愛與和平」紀念石碑（p.66），如果未來不同族群或世代在課本裡讀到彼此祖先曾有過的歷史誤會或衝突，我們該採取哪一種探究態度？",
+            options: [
+              "把那段歷史撕掉假裝沒發生過",
+              "先查證多方史料了解當時處境與傷痛，再學習彼此傾聽與和解，不把仇恨帶到下一代",
+              "永遠責怪對方的後代，拒絕任何合作與溝通"
+            ],
+            answer: 1,
+            ok: "這就是歷史教育最可貴的力量：看見真實、同理彼此、共同走向未來！",
+            hint: "想想看牡丹與日本沖繩雙方後代為什麼要共同立起「愛與和平」紀念碑（課本 p.66）？"
+          }
+        ]
+      }
+    };
+
+    /* 第四站：「探究社會有絕招（六何法 5W1H）」× 金岳與清代臺灣跨時空對話企劃 */
+    const TRANSFER_DATA = {
+      evidences: [
+        {
+          id: "A",
+          img: "images/ev-a-elders-yilan.jpg",
+          alt: "金岳部落長輩 uba 與 uya 在溪畔講述先人自流興與老武塔遷徙故事的插畫",
+          title: "資料 A｜宜蘭界線變遷與金岳祖居記憶（課本 p.62–63）",
+          body: "課本 p.62 顯示吳沙入墾後宜蘭紅線（舊界線）逐步推進至山區藍線（新界線），迫使噶瑪蘭族遷徙或漢化；而住在深山舊社 Ryohen（流興）與 Buta（老武塔）的泰雅祖先，在 uba、uya 傳承的 Gaga 下相對保留了語言與山林制度。"
+        },
+        {
+          id: "B",
+          img: "images/ev-b-camphor-forest.jpg",
+          alt: "清末淺山樟腦工寮與山脊上泰雅山林守護者遙遙相望的歷史插畫",
+          title: "資料 B｜淺山樟腦熱潮與山林主人的相遇（課本 p.64–65）",
+          body: "1860 年代開港後，北部茶葉與樟腦成為外銷明星商品，經濟重心北移。採樟工人深入北部至宜蘭淺山砍伐老樟熬腦，卻與原住民族傳統領域交疊——繁榮商業背後，潛藏著對 khoni（森林）主權與生態取用的張力。"
+        },
+        {
+          id: "C",
+          img: "images/ev-c-love-peace-stone.jpg",
+          alt: "屏東牡丹沿海草地上的愛與和平紀念石碑與不同族群後代並肩望向大海的插畫",
+          title: "資料 C｜牡丹社與「愛與和平」跨世代對話（課本 p.66）",
+          body: "1874 年牡丹社事件是原住民族與外來勢力的重大衝突；但百餘年後，屏東與琉球／日本後代共立「愛與和平」石碑，示範了「不遺忘歷史事實，同時以尊重與對話化解對立」的現代歷史素養。"
+        },
+        {
+          id: "D",
+          img: "images/ev-d-romanization-books.jpg",
+          alt: "陽光窗畔木桌上同時放著古早羅馬字報紙與現代泰雅族語繪本筆記本的插畫",
+          title: "資料 D｜文字記錄的力量：從羅馬字報紙到族語書寫（課本 p.70–75）",
+          body: "斯文豪用圖文記錄近三分之一的臺灣鳥類（《福爾摩沙鳥類誌》），巴克禮用台語羅馬字創辦《臺灣府城教會報》保存常民語言。今天我們在網站用宜蘭澤敖利泰雅語拼音錄音並做「六何法」筆記，正是用自己的筆寫自己的歷史！"
+        }
+      ],
+      topics: [
+        {
+          id: "topic1",
+          name: "主題一｜宜蘭紅藍界線與淺山採樟：誰在寫山林與平原的歷史？",
+          desc: "結合資料 A、B，用六何法整理宜蘭平埔族群、漢人開墾者與山區泰雅族人面對土地與森林時的不同需求與影響。"
+        },
+        {
+          id: "topic2",
+          name: "主題二｜從羅馬字報紙到泰雅語課本：語言文字如何守住文化？",
+          desc: "結合資料 A、D，對比平埔族群漢化流失語言的歷史與巴克禮羅馬字印刷，規劃在金岳部落推廣母語書寫的小行動。"
+        },
+        {
+          id: "topic3",
+          name: "主題三｜向斯文豪與馬偕學習：編寫一份金岳自然生態與人物六何筆記",
+          desc: "結合課本 p.73「六何法」，把觀察自然物種與訪問部落長輩 uba/uya 的方法結合，記錄部落的物種與故事。"
+        }
+      ],
+      stakeholders: [
+        { role: "金岳部落長輩（uba / uya）", voice: "「Lokah su! 課本畫出了宜蘭平原的界線，但我們老家 Ryohen 與 Buta 的山林故事要靠你們多問、多聽，再用泰雅語記下來！」" },
+        { role: "族語與本土文化老師", voice: "「看巴克禮用羅馬字讓大家看懂母語報紙，我們這堂課練習用宜蘭澤敖利泰雅語拼音說說看、寫寫看，就是在延續最珍貴的文化資產。」" },
+        { role: "社會課小組探究夥伴", voice: "「用課本 p.73 的六何法（何人、何時、何地、何事、為何、如何）整理資料真的很快！不容易漏掉重要歷史線索。」" },
+        { role: "地方文史與自然紀錄者", voice: "「斯文豪當年走進山林記錄許多臺灣鳥類和兩棲類；現在換你們用孩子的眼睛，替自己的家鄉留下圖文紀錄！」" }
+      ]
+    };
+
+    /* 15 題單元檢核：第 1–10 題為高誘答概念檢核，第 11–15 題為臺灣素養探索題（有圖、有表、有閱讀） */
+    const QUIZ = [
+      {
+        tag: "概念檢核 1｜渡臺推拉力與禁令",
+        q: "西元 1684 年清帝國將臺灣納入版圖後頒布渡臺禁令，規定須申請驗票單且不准攜帶家眷，但仍有大批漢人冒險偷渡來臺。這主要是受到哪一組因素驅動？",
+        opts: [
+          "清廷贈送免費渡輪與黃金給所有想來臺灣開墾的移民",
+          "中國東南沿海人口增、耕地不足（推力），加上臺灣自然環境適合種水稻（拉力）",
+          "因為當時福建與臺灣已經建好鐵路，往來非常快速方便",
+          "清帝國規定每個村莊每年至少要派出一百人來臺灣開墾"
+        ],
+        ans: 1,
+        ref: "課本 p.56–57",
+        exp: "東南沿海糧食與耕地不足形成推力，臺灣適合水稻生長的自然環境形成拉力，促使人們冒險偷渡。"
+      },
+      {
+        tag: "概念檢核 2｜八堡圳水利智慧",
+        q: "清代中部「八堡圳」興建時面臨溪水位過低的問題，後來是哪一種就地取材的做法成功把溪水引入水圳？",
+        opts: [
+          "直接用進口抽水馬達日夜猛抽地下水",
+          "林先生教人們把竹子綁成「石笱」並置入石塊放進溪中，以抬高溪水水位",
+          "把整座山脈剷平填進溪谷裡",
+          "只靠雨水天然積在高低不平的台地上"
+        ],
+        ans: 1,
+        ref: "課本 p.58",
+        exp: "課本 p.58 詳述林先生以竹編石笱填石置入溪中抬高水位，順利引水灌溉並形成員林仔街。"
+      },
+      {
+        tag: "概念檢核 3｜一府二鹿三艋舺貿易",
+        q: "清帝國時期臺灣三大貿易港口「一府二鹿三艋舺」與中國之間貨物往來頻繁。下列關於當時臺灣「輸出」與「輸入」商品的敘述，哪一項正確？",
+        opts: [
+          "臺灣輸出茶葉與電報機；中國輸入大批甘蔗與稻米",
+          "臺灣主要向中國輸出稻米與蔗糖；輸入則以藥材、布匹等日常民生用品為主",
+          "臺灣只輸出石油與火車頭；中國只輸入臺灣的珊瑚礁岩石",
+          "三大港口全面禁止貿易，完全沒有任何貨物往來"
+        ],
+        ans: 1,
+        ref: "課本 p.59",
+        exp: "隨水圳開鑿農產增加，臺灣向中國輸出稻米、蔗糖，並換回日常所需的藥材與布匹。"
+      },
+      {
+        tag: "概念檢核 4｜民變與械鬥區辨",
+        q: "清代臺灣社會秩序動盪，常出現「民變」與「械鬥」。比較林爽文事件與臺北市士林芝山岩「隘門、同歸所」遺跡，兩者的正確分類是？",
+        opts: [
+          "兩者都是臺灣居民聯手反抗法國軍隊的戰爭",
+          "林爽文事件屬於「民變」（反抗官府貪汙不當管理）；芝山岩遺跡見證「械鬥」（漳州人與泉州人間武裝衝突）",
+          "林爽文事件屬於「械鬥」；芝山岩遺跡見證「民變」",
+          "兩者都是清帝國為了興建鐵路所發起的工程比賽"
+        ],
+        ans: 1,
+        ref: "課本 p.60–61",
+        exp: "民變是民眾反抗政府統治（朱一貴、林爽文、戴潮春）；械鬥則是民間武裝群體為地、水、利衝突（如漳泉械鬥）。"
+      },
+      {
+        tag: "概念檢核 5｜平埔族群與深山原住民",
+        q: "清帝國時期漢人文化逐漸成為主流，下列關於當時臺灣原住民族處境的敘述，哪一項符合課本內容？",
+        opts: [
+          "海岸與平原的平埔族群因通婚、買賣土地與讀漢文改漢姓，原有語言文化快速流失；深山原住民受漢化較少，仍較能保有原來文化",
+          "宜蘭的噶瑪蘭族在吳沙入墾後從未與漢人發生過任何土地買賣或衝突",
+          "清廷鼓勵所有人改講原住民族語並禁止設立漢人學校",
+          "深山裡的原住民最早被漢化，平原的平埔族群完全沒有改變"
+        ],
+        ans: 0,
+        ref: "課本 p.62–63",
+        exp: "課本 p.62–63 指出平埔族群與漢人接觸頻繁而快速漢化，深山原住民因接觸較少仍保有原有文化。"
+      },
+      {
+        tag: "概念檢核 6｜開港與經濟重心北移",
+        q: "1860 年代開港通商後，臺灣的經濟重心為什麼會從原本繁榮的南部逐漸「由南往北」轉移？",
+        opts: [
+          "因為北部出產外銷極旺的茶葉與樟腦，加上大稻埕與淡水港水運集散便利，帶動商業重心北移",
+          "因為安平與打狗沒有外國洋行願意前往設立",
+          "因為南部在 1860 年代後全部改成工業區不再種甘蔗",
+          "因為劉銘傳把臺南府城直接搬到淡水"
+        ],
+        ans: 0,
+        ref: "課本 p.64–65",
+        exp: "茶葉與樟腦產地多在北部（淺山），外銷暢旺使北部淡水與大稻埕迅速崛起，經濟重心因而北移。"
+      },
+      {
+        tag: "概念檢核 7｜牡丹社事件與海防建設",
+        q: "1874 年日本出兵攻打臺灣南部部落引發「牡丹社事件」，這場危機使清帝國對臺灣的治理產生什麼轉變？",
+        opts: [
+          "更加消極不管，直接廢除所有南部城市",
+          "驚覺外國勢力野心，開始重視海防，派沈葆楨修建臺南二鯤鯓西式砲臺與恆春城",
+          "立刻宣布將臺灣建省並興建基隆到新竹的鐵路",
+          "開放臺灣北部讓外國人開設全臺第一所女子學校"
+        ],
+        ans: 1,
+        ref: "課本 p.66–67",
+        exp: "牡丹社事件促成清廷重視海防，由沈葆楨推動二鯤鯓砲臺與恆春城（凹凸城牆）。鐵路則是清法戰爭後劉銘傳所建。"
+      },
+      {
+        tag: "概念檢核 8｜清法戰爭與劉銘傳建設",
+        q: "西元 1884 年清法戰爭波及基隆與淡水，戰後隔年（1885）清廷宣布將臺灣建省並任命劉銘傳為首任巡撫。下列哪一組建設全都是劉銘傳任內推動的現代化成果？",
+        opts: [
+          "開鑿八堡圳、興建恆春城、建造二鯤鯓砲臺",
+          "興建基隆至新竹鐵路（騰雲號）、購置新式輪船通行兩岸、架設電報系統",
+          "創辦《臺灣府城教會報》、設立理學堂大書院與淡水女學堂",
+          "撰寫《福爾摩沙鳥類誌》並頒布渡臺禁令"
+        ],
+        ans: 1,
+        ref: "課本 p.68–69",
+        exp: "劉銘傳在 1885 年臺灣建省後推動鐵路（騰雲號）、輪船與電報系統，奠定臺灣現代化交通通訊基礎。"
+      },
+      {
+        tag: "概念檢核 9｜斯文豪的自然探索",
+        q: "英國外交官斯文豪在臺灣深入山林進行調查研究，發表了《福爾摩沙鳥類誌》。下列關於他的敘述何者正確？",
+        opts: [
+          "他是來臺灣帶兵作戰的法國海軍將領",
+          "臺灣有近三分之一的鳥類由他發現紀錄，現今「斯文豪氏攀蜥、赤蛙、游蛇」都是以他命名",
+          "他只研究南部沿海的甘蔗種植方式，從未進入山林",
+          "他是在清代初期偷渡來臺開鑿瑠公圳的漢人移民"
+        ],
+        ans: 1,
+        ref: "課本 p.70、p.73",
+        exp: "斯文豪調查鳥類、蛙類與爬蟲、哺乳類等生物，為臺灣早期自然史留下重要紀錄。"
+      },
+      {
+        tag: "概念檢核 10｜馬偕與巴克禮的文化資產",
+        q: "比較清末在臺灣奉獻的西方傳教士馬偕（北部）與巴克禮（南部），下列哪一組配對完全正確？",
+        opts: [
+          "馬偕：在臺南創辦《臺灣府城教會報》；巴克禮：在淡水設立女學堂並免費拔牙",
+          "馬偕：在淡水免費拔牙、創理學堂大書院與淡水女學堂；巴克禮：在臺南譯台語羅馬字聖經並發行臺灣第一份報紙",
+          "馬偕：在臺南開設全臺第一座西式醫館；巴克禮：興建臺北到新竹鐵路",
+          "兩人都在臺灣生活一年就離開，與在地文化沒有任何互動"
+        ],
+        ans: 1,
+        ref: "課本 p.71–72、p.74–75",
+        exp: "南部首位西醫館為馬雅各；馬偕深耕淡水醫療教育與女學堂；巴克禮則在臺南推動神學院、台語羅馬字與第一份報紙。"
+      },
+      {
+        tag: "素養探索 11｜雙色時間軸讀圖推論",
+        stimulus: `
+          <svg viewBox="0 0 600 185" role="img" aria-label="清帝國治臺前期與後期雙色大事時間軸">
+            <rect width="600" height="185" fill="#faf7ef"/>
+            <text x="18" y="26" font-size="14.5" font-weight="800" fill="#234c3c">清帝國治臺政策轉變雙色時間軸（簡化示意圖）</text>
+            <rect x="20" y="42" width="210" height="26" rx="6" fill="#ea8c32"/>
+            <text x="125" y="59" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">甲時期（1684 ～ 1786）</text>
+            <rect x="238" y="42" width="342" height="26" rx="6" fill="#1d6878"/>
+            <text x="409" y="59" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">乙時期（1858 簽約開港 ～ 1885）</text>
+            <line x1="25" y1="88" x2="575" y2="88" stroke="#52615b" stroke-width="2.5"/>
+            <circle cx="52" cy="88" r="5" fill="#ea8c32"/><text x="52" y="108" text-anchor="middle" font-size="11.5" font-weight="700">1684</text><text x="52" y="124" text-anchor="middle" font-size="10.5" fill="#52615b">限渡來臺</text>
+            <circle cx="165" cy="88" r="5" fill="#ea8c32"/><text x="165" y="108" text-anchor="middle" font-size="11.5" font-weight="700">1786</text><text x="165" y="124" text-anchor="middle" font-size="10.5" fill="#52615b">林爽文事件</text>
+            <circle cx="275" cy="88" r="5" fill="#1d6878"/><text x="275" y="108" text-anchor="middle" font-size="11.5" font-weight="700">1858/60s</text><text x="275" y="124" text-anchor="middle" font-size="10.5" fill="#52615b">開港通商</text>
+            <circle cx="378" cy="88" r="5" fill="#1d6878"/><text x="378" y="108" text-anchor="middle" font-size="11.5" font-weight="700">1874</text><text x="378" y="124" text-anchor="middle" font-size="10.5" fill="#52615b">牡丹社事件</text>
+            <circle cx="468" cy="88" r="5" fill="#1d6878"/><text x="468" y="108" text-anchor="middle" font-size="11.5" font-weight="700">1884</text><text x="468" y="124" text-anchor="middle" font-size="10.5" fill="#52615b">清法戰爭</text>
+            <circle cx="548" cy="88" r="5" fill="#1d6878"/><text x="548" y="108" text-anchor="middle" font-size="11.5" font-weight="700">1885</text><text x="548" y="124" text-anchor="middle" font-size="10.5" fill="#52615b">臺灣建省</text>
+            <text x="22" y="160" font-size="12.5" font-weight="800" fill="#9c4a2d">觀察提問：從甲時期到乙時期，清帝國為什麼不再只是「派兵鎮壓或限制渡臺」？</text>
+          </svg>
+        `,
+        q: "觀察上方時間軸的甲、乙兩個時期，小泰推論清帝國治臺態度發生重大轉變的原因與結果，下列哪一項分析【最符合時間軸上的歷史證據】？",
+        opts: [
+          "甲時期因擔心島內民眾反叛，採限渡與消極治理；乙時期在開港與接連經歷牡丹社事件、清法戰爭兩次外患後，轉為強化海防、建省並加速現代化建設",
+          "甲時期已經完成了基隆到新竹鐵路；乙時期反而因為沒錢而拆掉所有砲臺與鐵路",
+          "乙時期清帝國重新頒布渡臺禁令，把雞籠和淡水四個港口全部封鎖關閉",
+          "時間軸顯示 1885 年臺灣建省發生在 1684 年之前，是為了準備應付明代鄭成功"
+        ],
+        ans: 0,
+        ref: "課本 p.66–69",
+        exp: "雙色時間軸清楚區分前期消極防範（1684–1786）與後期因開港、外患衝擊轉為積極建防與建省建設（1858/1860s–1885）。"
+      },
+      {
+        tag: "素養探索 12｜讀表分析（港口與經濟轉變）",
+        stimulus: `
+          <div style="font-weight:800;color:var(--forest);margin-bottom:8px;">清帝國後期臺灣重要通商據點調查表</div>
+          <div style="overflow-x:auto;">
+            <table class="quiz-table">
+              <thead><tr><th>地點</th><th>方位與水域位置</th><th>主要進出口物產／功能</th><th>當時設立的代表機構或現象</th></tr></thead>
+              <tbody>
+                <tr><td><strong>淡水港</strong></td><td>北部河口港</td><td>出口北部茶葉、淺山樟腦</td><td>帶動北部商業貿易總額大增</td></tr>
+                <tr><td><strong>大稻埕</strong></td><td>北部淡水河中下游河岸（臨近淡水港）</td><td>本身不產茶，卻集中北部茶與樟腦加工包裝</td><td>洋行與茶商聚集，發展為新興繁榮市街</td></tr>
+                <tr><td><strong>安平港</strong></td><td>南部沿海</td><td>出口中南部蔗糖</td><td>德國商人設立「東興洋行」</td></tr>
+                <tr><td><strong>打狗港</strong></td><td>南部沿海</td><td>出口蔗糖、外國官員駐點</td><td>英國設立全臺第一座正式領事館「打狗領事館」</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        q: "根據上表資訊推理：假設你在 1875 年是一位想收購大量「茶葉與樟腦」並加工裝箱賣往歐美的西方茶商，考量產地距離與水運集散便利性，你的商行最適合設在表中哪兩個據點的組合？",
+        opts: [
+          "安平港與打狗港（因為當地已經有德國東興洋行與英國領事館，離樟腦最近）",
+          "大稻埕與淡水港（在大稻埕收購揀茶集散，再由臨近的淡水港裝船出口）",
+          "彰化員林仔街與屏東恆春城（因為當地有最長的八堡圳與西式砲臺）",
+          "臺南府城與新竹褒忠亭（因為五條港最靠近北部高山茶園）"
+        ],
+        ans: 1,
+        ref: "課本 p.64–65",
+        exp: "表中有明確線索：北部產茶與樟腦、大稻埕臨近淡水港並負責揀茶集散、淡水港負責北部出口。"
+      },
+      {
+        tag: "素養探索 13｜讀圖推論（宜蘭界線變遷）",
+        stimulus: `
+          <svg viewBox="0 0 600 185" role="img" aria-label="宜蘭古地圖漢人開墾從海岸紅線往山區藍線推進示意圖">
+            <rect width="600" height="185" fill="#eef6f8"/>
+            <rect x="20" y="20" width="560" height="145" rx="12" fill="#d9e7cb" stroke="#85a67c"/>
+            <path d="M20 20 L155 20 L140 165 L20 165 Z" fill="#6f9c6d"/>
+            <text x="32" y="65" font-size="13" font-weight="800" fill="#fff">山區（原民生活空間）</text>
+            <path d="M485 20 L580 20 L580 165 L470 165 Z" fill="#70b3c7"/>
+            <text x="502" y="96" font-size="13" font-weight="800" fill="#fff">海洋</text>
+            <line x1="390" y1="26" x2="375" y2="158" stroke="#c93b2b" stroke-width="4.5" stroke-dasharray="7 5"/>
+            <text x="398" y="45" font-size="12" font-weight="800" fill="#c93b2b">紅線（早期靠海界線）</text>
+            <line x1="195" y1="26" x2="215" y2="158" stroke="#1860a8" stroke-width="5"/>
+            <text x="218" y="45" font-size="12" font-weight="800" fill="#1860a8">藍線（晚期靠山界線）</text>
+            <path d="M360 112 L236 112" stroke="#9c4a2d" stroke-width="4"/><polygon points="240,104 222,112 240,120" fill="#9c4a2d"/>
+            <text x="248" y="134" font-size="12.5" font-weight="800" fill="#9c4a2d">漢人開墾範圍擴大方向</text>
+          </svg>
+        `,
+        q: "對照課本 p.62 與上方簡化圖，比較紅線（早期界線）與藍線（晚期界線）的變化。這張地圖【最直接證明】了什麼歷史現象？",
+        opts: [
+          "清代在宜蘭劃設隔離界線後，漢人從未越界開墾，因此紅線與藍線始終重疊在一起",
+          "隨著漢人移民人數與土地需求大增，越界與買賣開墾不斷向山邊推進，導致原本平埔與山區原住民族的生存空間逐漸縮小",
+          "因為海水不斷上漲淹沒宜蘭平原，所以原住民族自願將海岸土地送給外商建洋行",
+          "這張地圖證明了噶瑪蘭族在清代從宜蘭全部搬到臺北艋舺居住"
+        ],
+        ans: 1,
+        ref: "課本 p.62",
+        exp: "界線從早期靠海的紅線往山邊移動到藍線，清楚展現漢人開墾擴大、原住民族土地空間被擠壓的事實。"
+      },
+      {
+        tag: "素養探索 14｜閱讀思辨（多元視角與對話）",
+        stimulus: `
+          <div class="quiz-reading">
+            <strong>【讀史小筆記：一塊樟腦木的兩種故事】</strong><br/>
+            西元 1860 年代開港後，臺灣樟腦躍居世界重要市場。當時北部與宜蘭一帶的採樟工人，常拿著工具進入淺山森林砍伐老樟樹熬煮樟腦油，運往大稻埕與淡水出口賺取豐厚利潤。然而同一時期，那些茂密的山林卻是世居此地的泰雅族等原住民族世代狩獵、守護水源與遵行 <span class="t-word">Gaga</span> 的生活領域。外來者未經同意越界伐木，常讓原本平靜的山林陷入衝突。
+          </div>
+        `,
+        q: "讀完上方短文，如果要用「多元視角」向五年級學弟妹說明清末臺灣樟腦產業興盛這段歷史，哪一種講法【最公正且有歷史思辨力】？",
+        opts: [
+          "樟腦讓北部港口賺了很多錢，因此外人進山伐樟完全只有好處、沒有任何問題",
+          "為了避免衝突，清末應該把所有外國洋行趕走，並禁止全世界使用樟腦",
+          "一方面要看見樟腦促進北部商業繁榮與國際貿易；另一方面也要理解它同時擠壓了原住民族的山林領域，學習尊重在地族群的生活空間",
+          "因為地圖上沒有畫出泰雅族的部落名字，所以當時山林裡根本沒有原住民生活"
+        ],
+        ans: 2,
+        ref: "課本 p.64–65＋在地多元視角",
+        exp: "同一歷史現象往往對不同群體帶來截然不同的結果：能同時看見經濟繁榮與山林原住民受擠壓的處境，正是社會科探究的核心素養。"
+      },
+      {
+        tag: "素養探索 15｜跨文本綜合比較（文化保存）",
+        stimulus: `
+          <div style="font-weight:800;color:var(--forest);margin-bottom:8px;">清末來臺外國先驅的紀錄與文化貢獻對照表</div>
+          <div style="overflow-x:auto;">
+            <table class="quiz-table">
+              <thead><tr><th>人物</th><th>來臺身分與主要區域</th><th>面對環境或文化的實際行動</th><th>留給臺灣的長遠資產</th></tr></thead>
+              <tbody>
+                <tr><td><strong>斯文豪</strong></td><td>英國外交官（打狗、淡水及山林）</td><td>深入臺灣山林調查鳥類、蛙類、爬蟲與哺乳類</td><td>《福爾摩沙鳥類誌》與大量物種命名紀錄</td></tr>
+                <tr><td><strong>馬偕</strong></td><td>加拿大傳教士（淡水、北臺灣）</td><td>學台語、免費拔牙、建理學堂大書院與淡水女學堂</td><td>結合醫學、科學考察與兩性平等教育精神</td></tr>
+                <tr><td><strong>巴克禮</strong></td><td>英國傳教士（臺南）</td><td>引進印刷術、創神學院、將聖經譯為台語羅馬字</td><td>1885 創《臺灣府城教會報》保存常民語言與史料</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        q: "綜合比較上表中斯文豪、馬偕與巴克禮三人的行動，對今天在宜蘭金岳部落就讀的我們來說，最大的共通啟發是什麼？",
+        opts: [
+          "只有從外國搭船來的人才有資格研究臺灣的自然生態與語言文化",
+          "他們用「深入實地觀察、尊重並學習在地語言、再用文字與教育系統化記錄」的方法，提醒我們也能用拼音與筆記保存家鄉的生態和泰雅文化",
+          "只要會背他們三人的出生年份，就能讓部落的母語永遠不流失",
+          "這三個人來臺灣的主要目的都是為了協助清帝國修建基隆到新竹的鐵路"
+        ],
+        ans: 1,
+        ref: "課本 p.70–75",
+        exp: "實地觀察＋尊重學習在地語言＋用文字印刷系統記錄，正是跨文化交流與保存本土記憶最核心的方法論。"
+      }
+    ];
+
+    /* ============================================================
+       4. 狀態管理與本機儲存
+       ============================================================ */
+    const STORE_KEY = "atayal-culi-qing-taiwan-v1";
+    let storageOK = true;
+    function defaultState() {
+      return {
+        warmups: {},
+        predictions: {},
+        evidence: {},
+        tools: {},
+        tasks: {},
+        scenarios: {},
+        transfer: { topic: "", cited: [], role: "", w5h1: { who: "", when: "", where: "", why: "" }, actionPlan: "", submitted: false },
+        quizIdx: 0,
+        quizAnswers: {},
+        quizDone: false,
+        bestScore: null,
+        bestWrongRefs: [],
+        certName: "",
+        groupName: "",
+        stationNotes: {}
+      };
+    }
+    let state = defaultState();
+    try {
+      const saved = localStorage.getItem(STORE_KEY);
+      if (saved) state = Object.assign(defaultState(), JSON.parse(saved));
+      if (!state.stationNotes || typeof state.stationNotes !== "object") state.stationNotes = {};
+      if (!state.transfer.w5h1 || typeof state.transfer.w5h1 !== "object") state.transfer.w5h1 = { who: "", when: "", where: "", why: "" };
+    } catch (e) { storageOK = false; }
+
+    const PADLET_BOARD_URL = "https://padlet.com/lokahtayal/padlet-s0266gj8qiw6alkl1enp";
+    const PADLET_STATIONS = {
+      stage1: {
+        stationLabel: "第一站｜渡海、水圳與界線",
+        sectionTitle: "第一站｜渡海、水圳與界線",
+        accent: "#234c3c",
+        softBg: "#e6f0eb",
+        url: PADLET_BOARD_URL,
+        notePlaceholder: "例：我從宜蘭紅藍界線看出漢人開墾向山區推進，深山部落保存了較多原來文化！"
+      },
+      stage2: {
+        stationLabel: "第二站｜開港、樟腦與北移",
+        sectionTitle: "第二站｜開港、樟腦與北移",
+        accent: "#1d6878",
+        softBg: "#e4f1f4",
+        url: PADLET_BOARD_URL,
+        notePlaceholder: "例：茶葉與樟腦讓大稻埕興起、重心北移，也提醒我們注意淺山森林資源的主權！"
+      },
+      stage3: {
+        stationLabel: "第三站｜外患、海防與轉型",
+        sectionTitle: "第三站｜外患、海防與轉型",
+        accent: "#9c4a2d",
+        softBg: "#f7eae4",
+        url: PADLET_BOARD_URL,
+        notePlaceholder: "例：牡丹社和清法戰爭促使建省建鐵路，巴克禮的羅馬字就像我們的族語拼音！"
+      },
+      transfer: {
+        stationLabel: "第四站｜六何法部落探究",
+        sectionTitle: "第四站｜六何法部落探究",
+        accent: "#b57b24",
+        softBg: "#fbf3e2",
+        url: PADLET_BOARD_URL,
+        notePlaceholder: "例：我想用六何法整理宜蘭山林與泰雅族祖先的互動故事！"
+      }
+    };
+
+    function saveState() {
+      updateNavPill();
+      if (!storageOK) return;
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { storageOK = false; }
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    function isLessonDone(id) {
+      const L = LESSONS[id];
+      if (!L) return false;
+      const ev = state.evidence[id];
+      const evOk = ev && ev.passed;
+      const toolOk = state.tools[id] && state.tools[id].passed;
+      const tasksOk = L.tasks.every((_, i) => state.tasks[`${id}-${i}`] === L.tasks[i].answer);
+      const scenOk = L.scenarios.every((s, i) => state.scenarios[`${id}-${i}`] === s.answer);
+      return Boolean(evOk && toolOk && tasksOk && scenOk);
+    }
+
+    function getDoneCount() {
+      return ["stage1", "stage2", "stage3"].filter(isLessonDone).length + (state.transfer.submitted ? 1 : 0);
+    }
+
+    function updateNavPill() {
+      const pill = document.getElementById("nav-log-pill");
+      if (pill) pill.textContent = `我的紀錄 ${getDoneCount()}/4`;
+    }
+
+    /* ============================================================
+       5. 燈箱檢視（放大圖片或 SVG）
+       ============================================================ */
+    const lb = document.getElementById("lightbox");
+    const lbTitle = document.getElementById("lb-title");
+    const lbBody = document.getElementById("lb-body");
+    const lbCap = document.getElementById("lb-cap");
+    document.getElementById("lb-close").addEventListener("click", () => lb.close());
+    lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+
+    function openLightbox(title, htmlContent, caption) {
+      lbTitle.textContent = title;
+      lbBody.innerHTML = htmlContent;
+      lbCap.textContent = caption || "";
+      if (typeof lb.showModal === "function") lb.showModal();
+    }
+
+    /* ============================================================
+       6. 各頁面渲染函式
+       ============================================================ */
+    const app = document.getElementById("app");
+
+    function renderHome() {
+      const doneCount = getDoneCount();
+      const stationList = [
+        { id: "stage1", num: "第一站", title: "渡海、水圳與界線：早期家園與族群相遇", pages: "課本 p.56–63", desc: "從渡臺禁令、八堡圳石笱水利、民變械鬥，走進宜蘭「紅藍界線」看平埔與深山部落的差異。", done: isLessonDone("stage1") },
+        { id: "stage2", num: "第二站", title: "開港、樟腦與經濟重心北移", pages: "課本 p.64–65", desc: "對照四大通商港口與茶糖樟腦分布圖，推理經濟重心為何北移，並看見樟腦背後的山林視角。", done: isLessonDone("stage2") },
+        { id: "stage3", num: "第三站", title: "外患、海防與現代化轉型", pages: "課本 p.66–72、74–75", desc: "比較清代治臺前後期的轉折：牡丹社、清法戰爭、鐵路電報與斯文豪、馬偕、巴克禮文化資產。", done: isLessonDone("stage3") },
+        { id: "transfer", num: "第四站", title: "探究社會有絕招：六何法 × 金岳歷史對話", pages: "課本 p.73＋在地遷移", desc: "綜合 4 份單元歷史資料，用「六何法（5W1H）」撰寫一份屬於金岳部落的歷史與文化記錄企劃。", done: state.transfer.submitted }
+      ];
+
+      app.innerHTML = `
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">Lokah su! 五年級社會第三單元〈成為清帝國的領土〉· 宜蘭金岳文化回應版</span>
+            <h1>渡海、界線與變遷</h1>
+            <p class="atayal-sub">Bcilung ru Uraw — 宜蘭金岳清代臺灣探究站</p>
+            <p class="lead">
+              <span class="t-word">lela（過去）</span>兩百多年前，移民搭 <span class="t-word">kasu（船）</span> 橫渡 <span class="t-word">bcilung（海）</span>、開水圳改變 <span class="t-word">uraw（土地）</span>，讓不同 <span class="t-word">atayan（族群）</span> 在平原和 <span class="t-word">rgyax（山林）</span> 相遇；隨後開港與現代化建設如何 <span class="t-word">m’iyu（改變）</span> 臺灣？帶著 <span class="t-word">uba / uya</span> 的眼光，一起用證據讀懂這段 <span class="t-word">yaw lela（歷史故事）</span>！
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="#stage1">Lokah! 開始第一站探究</a>
+              <a class="btn btn-secondary" href="#warmup-box">先練習讀時間軸與地圖</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="images/hero-qing-taiwan.jpg" alt="從雲霧高山部落順著蜿蜒大河來到清代北方港口商街與蒸氣火車的全景插畫" data-zoom-img="images/hero-qing-taiwan.jpg" data-zoom-title="Bcilung ru Uraw｜從山林部落到開港水岸的清代臺灣" data-zoom-cap="同一片山河之間，同時承載著山林部落、水岸農田與開港通商的多元歷史故事。"/>
+            <span class="media-caption-badge">點擊圖片可放大觀察</span>
+          </div>
+        </section>
+
+        <section class="section-block" style="background:linear-gradient(135deg,#f8f4ea,#edf4ee);padding:18px 22px;">
+          <span class="stage-tag tag-transfer">文化連結｜為什麼金岳部落的孩子也要讀這段清代歷史？</span>
+          <h3 style="margin:4px 0 6px;">從宜蘭平原的「紅藍界線」，望向深山 Ryohen 與 Buta 的祖先記憶</h3>
+          <p style="margin:0;font-size:.94rem;color:var(--ink);">
+            課本第 62 頁就畫著我們<strong>宜蘭</strong>的地圖！清代漢人開墾讓平原上的噶瑪蘭族面臨衝突與遷移，而當時居住在深山舊社 <strong>Ryohen（流興社）</strong> 與 <strong>Buta（老武塔）</strong> 的泰雅祖先，則因 <span class="t-word">rgyax（山脈）</span> 屏障而保有語言與 <span class="t-word">Gaga</span>。到了清末開港，外國人與採樟人一步步走近淺山 <span class="t-word">khoni（森林）</span>，也開啟了山海之間更多元、需要用雙眼細看證據的歷史對話！
+          </p>
+        </section>
+
+        <details class="vocab-box" open>
+          <summary>
+            <span>✦ 宜蘭澤敖利泰雅語第三單元詞彙小卡（點「✦ 魔法棒」聽老師發音；歷史新詞待老師補錄）</span>
+            <span style="font-size:.82rem;color:var(--muted);">共 ${VOCAB.length} 個單元關鍵詞</span>
+          </summary>
+          <div class="vocab-grid">
+            ${VOCAB.map((v, idx) => `
+              <div class="vocab-chip">
+                <div>
+                  <div class="vocab-top">
+                    <span class="vocab-word">${escapeHtml(v.word)}</span>
+                  </div>
+                  <div class="vocab-zh">${escapeHtml(v.zh)}</div>
+                  <div class="vocab-note">${escapeHtml(v.note)}</div>
+                </div>
+                ${v.audio
+                  ? `<button type="button" class="btn-wand-audio" data-play-vocab="${idx}" aria-label="播放 ${escapeHtml(v.word)}（${escapeHtml(v.zh)}）的宜蘭澤敖利泰雅語發音"><span class="wand-ico">✦</span> 魔法棒聽發音</button>`
+                  : `<span style="font-size:.76rem;color:${v.pendingAudio ? '#84540f' : 'var(--muted)'};font-weight:700;">${v.pendingAudio ? '✦ 第三單元新詞（待老師補錄／課堂帶讀）' : '✦ 由老師／長輩現場帶讀'}</span>`
+                }
+              </div>
+            `).join("")}
+          </div>
+          <div class="audio-status-bar" id="vocab-audio-status" role="status"></div>
+          <p style="margin:6px 0 0;font-size:.82rem;color:var(--muted);">※ 全部詞彙拼寫皆依 <a href="https://klokah.iformosa.com.tw/" target="_blank" rel="noopener">《族語E樂園》（宜蘭澤敖利泰雅語）</a> 校對；已附魔法棒按鈕者使用授課教師親錄本地音檔，歷史新詞（如 <code>lela</code>、<code>kasu</code>、<code>tu’i</code>、<code>biru / miru</code>、<code>bbrwan ke Tayal</code>）預留給老師日後補錄音檔。</p>
+        </details>
+
+        <section class="section-block">
+          <div class="section-head">
+            <div>
+              <span class="stage-tag tag-org">探究路線</span>
+              <h2>四大探究站（已完成 ${doneCount} / 4 站）</h2>
+            </div>
+            <progress value="${doneCount}" max="4" style="max-width:220px;"></progress>
+          </div>
+          <div class="route-grid">
+            ${stationList.map(s => `
+              <article class="station-card">
+                <div>
+                  <div class="station-top">
+                    <span class="station-num">${s.num} · ${s.pages}</span>
+                    <span class="status-pill ${s.done ? 'done' : ''}">${s.done ? '✓ 已完成' : '待探究'}</span>
+                  </div>
+                  <h3>${s.title}</h3>
+                  <p class="station-meta">${s.desc}</p>
+                </div>
+                <div>
+                  <a class="btn ${s.done ? 'btn-secondary' : 'btn-primary'} btn-sm" href="#${s.id}">${s.done ? '再次回顧' : '進入這一站 →'}</a>
+                </div>
+              </article>
+            `).join("")}
+          </div>
+        </section>
+
+        <section class="section-block" id="warmup-box">
+          <span class="stage-tag tag-engage">出發前暖身</span>
+          <h2>讀圖與時間軸暖身：帶上歷史放大鏡再上路</h2>
+          <p style="color:var(--muted);margin-top:0;">開始探究前，先完成這 2 題讀圖練習，掌握雙色時間軸與地圖閱讀工具。</p>
+          ${WARMUPS.map(w => {
+            const picked = state.warmups[w.id];
+            const hasPicked = typeof picked === "number";
+            const isOk = hasPicked && picked === w.answer;
+            return `
+              <div class="q-box">
+                <div class="q-title">${w.q}</div>
+                <div class="opt-list">
+                  ${w.options.map((opt, idx) => `
+                    <label class="opt-item">
+                      <input type="radio" name="warm-${w.id}" value="${idx}" ${picked === idx ? "checked" : ""}/>
+                      <span>${opt}</span>
+                    </label>
+                  `).join("")}
+                </div>
+                <div style="margin-top:10px;">
+                  <button type="button" class="btn-stream btn-sm" data-check-warm="${w.id}">檢查答案</button>
+                </div>
+                ${hasPicked ? `<div class="fb ${isOk ? 'ok' : 'warn'}" role="status">${isOk ? w.ok : w.hint}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </section>
+      `;
+    }
+
+    // 每站條件配對表於單次瀏覽階段的亂數錯排順序（避免與題目順序一致，且重繪不跳動）
+    const toolOptionOrderCache = {};
+    function getShuffledToolOrder(id, L) {
+      const count = L.tool.options.length;
+      if (toolOptionOrderCache[id] && toolOptionOrderCache[id].length === count) {
+        return toolOptionOrderCache[id];
+      }
+      const base = Array.from({ length: count }, (_, idx) => idx);
+      const isValidDerangement = (arr) =>
+        arr.some((oIdx, pos) => oIdx !== pos) &&
+        L.tool.rows.every((row, pos) => pos >= arr.length || arr[pos] !== row.ans);
+
+      let chosenOrder = null;
+      for (let attempt = 0; attempt < 40; attempt++) {
+        const candidate = base.slice();
+        for (let i = candidate.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [candidate[i], candidate[j]] = [candidate[j], candidate[i]];
+        }
+        if (isValidDerangement(candidate)) {
+          chosenOrder = candidate;
+          break;
+        }
+      }
+      if (!chosenOrder) {
+        const shift = 1 + Math.floor(Math.random() * Math.max(1, count - 1));
+        chosenOrder = base.map((_, idx) => (idx + shift) % count);
+        if (!isValidDerangement(chosenOrder)) {
+          chosenOrder = base.map((_, idx) => (idx + 1) % count);
+        }
+      }
+      toolOptionOrderCache[id] = chosenOrder;
+      return chosenOrder;
+    }
+
+    function renderLesson(id) {
+      const L = LESSONS[id];
+      const pred = state.predictions[id];
+      const evState = state.evidence[id] || { checked: [], checkedOnce: false, passed: false };
+      const toolState = state.tools[id] || { answers: [], checkedOnce: false, passed: false };
+      const done = isLessonDone(id);
+      const totalTasks = 2 + L.tasks.length + L.scenarios.length;
+      const nextMap = {
+        stage1: { hash: "#stage2", label: "前往第二站：開港、樟腦與經濟北移 →" },
+        stage2: { hash: "#stage3", label: "前往第三站：外患、海防與現代化 →" },
+        stage3: { hash: "#transfer", label: "前往第四站：六何法部落探究任務 →" }
+      };
+
+      app.innerHTML = `
+        <div class="btn-row" style="margin-bottom:14px;">
+          <a class="btn btn-secondary btn-sm" href="#home">← 回探究地圖</a>
+          <span class="status-pill ${done ? 'done' : ''}" style="align-self:center;">${done ? `✓ 本站 ${totalTasks} 項任務皆已完成` : '完成證據檢核、配對表、3 挑戰與 2 遷移即可過關'}</span>
+        </div>
+
+        <section class="section-block" style="background:linear-gradient(135deg,#f4efe3,#e6f0eb);">
+          <span class="stage-tag tag-engage">${L.num} · ${L.pages}</span>
+          <h2>${L.title}</h2>
+          <p style="margin:0;color:var(--muted);">${L.summary}</p>
+        </section>
+
+        <!-- 1. 投入：先做預測 -->
+        <section class="section-block">
+          <span class="stage-tag tag-engage">投入｜先做預測</span>
+          <h3>先寫下直覺猜測，等一下用歷史與地圖證據檢查</h3>
+          <p>${L.predictPrompt}</p>
+          <div class="opt-list">
+            ${L.predictOptions.map((opt, idx) => `
+              <label class="opt-item">
+                <input type="radio" name="pred-${id}" value="${idx}" data-pred="${id}" ${pred === idx ? "checked" : ""}/>
+                <span>${opt}</span>
+              </label>
+            `).join("")}
+          </div>
+          ${typeof pred === "number" ? `<div class="fb info">已記下你的預測！往下閱讀知識卡與動態圖解，看看線索和你原本想的一不一樣。</div>` : ""}
+        </section>
+
+        <!-- 2. 探索：知識卡與動態圖解 -->
+        <section class="section-block">
+          <span class="stage-tag tag-focus">探索｜知識卡與動態圖解</span>
+          <h3>仔細讀圖與史料，找出線索</h3>
+          <p style="color:var(--muted);margin-top:0;">點圖面可放大檢視；有播放按鈕的圖解可分段觀察歷史與空間變遷過程。</p>
+          <div class="cards-grid">
+            ${L.cards.map((c, idx) => `
+              <article class="info-card">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <h3 style="margin:0;">${c.title}</h3>
+                  <span class="page-ref">${c.page}</span>
+                </div>
+                <p style="margin:0;font-size:.95rem;">${c.body}</p>
+                ${c.diagram ? `
+                  <figure class="diagram">
+                    <div class="diagram-stage" id="diag-${id}-${idx}" data-zoom-svg="${c.diagram}" data-zoom-title="${escapeHtml(c.title)}" data-zoom-cap="${escapeHtml(c.caption || '')}">
+                      ${SVG_DIAGRAMS[c.diagram]("")}
+                    </div>
+                    <figcaption>
+                      <span>${c.caption || "點擊圖面可放大"}</span>
+                      ${c.animBtns ? `
+                        <div class="btn-row" style="gap:6px;">
+                          ${c.animBtns.map(b => `<button type="button" class="${b.style || 'btn-stream'} btn-sm" data-play-anim="${b.key}" data-anim-mode="${b.mode}" data-target="diag-${id}-${idx}">${b.label}</button>`).join("")}
+                        </div>
+                      ` : ""}
+                    </figcaption>
+                  </figure>
+                ` : ""}
+              </article>
+            `).join("")}
+          </div>
+        </section>
+
+        <!-- 3. 聚焦：魔法棒證據檢核 -->
+        <section class="section-block">
+          <span class="stage-tag tag-focus">聚焦｜魔法棒證據檢核</span>
+          <h3>辨別「圖文有證據」與「過度推論」</h3>
+          <p>${L.evidence.prompt}</p>
+          ${L.evidence.refDiagram ? `
+            <figure class="diagram" style="margin-bottom:14px;">
+              <div class="diagram-stage" id="ev-ref-${id}" data-zoom-svg="${L.evidence.refDiagram.key}" data-zoom-title="${escapeHtml(L.evidence.refDiagram.title)}" data-zoom-cap="${escapeHtml(L.evidence.refDiagram.cap)}">
+                ${SVG_DIAGRAMS[L.evidence.refDiagram.key]("")}
+              </div>
+              <figcaption><span>${L.evidence.refDiagram.cap}</span></figcaption>
+            </figure>
+          ` : ""}
+          <div class="opt-list">
+            ${L.evidence.items.map((item, idx) => {
+              const checked = (evState.checked || []).includes(idx);
+              const showFb = evState.checkedOnce && checked;
+              return `
+                <label class="opt-item" style="flex-direction:column;">
+                  <div style="display:flex;gap:10px;align-items:flex-start;">
+                    <input type="checkbox" name="ev-${id}" value="${idx}" ${checked ? "checked" : ""}/>
+                    <span>${item.text}</span>
+                  </div>
+                  ${showFb ? `<div class="opt-fb ${item.correct ? 'ok' : 'warn'}">${item.fb}</div>` : ""}
+                </label>
+              `;
+            }).join("")}
+          </div>
+          <div style="margin-top:12px;">
+            <button type="button" class="btn-earth" data-check-evidence="${id}"><span id="wand-${id}">✦</span> 用魔法棒檢核證據</button>
+          </div>
+          ${evState.checkedOnce ? `
+            <div class="fb ${evState.passed ? 'ok' : 'warn'}" role="status">
+              ${evState.passed
+                ? "✦ 魔法棒確認：有證據的說法都找齊了，也沒有勾到過度推論的干擾項！"
+                : `目前找到 ${evState.foundCorrect} / ${evState.totalCorrect} 條正確證據${evState.wrongPicked ? `（另有 ${evState.wrongPicked} 條缺乏圖文證據，請看上方提示修正）` : "，還有遺漏的證據喔！"}`
+              }
+            </div>
+          ` : ""}
+        </section>
+
+        <!-- 4. 組織：條件配對表（亂數錯排） -->
+        <section class="section-block">
+          <span class="stage-tag tag-org">組織｜條件配對表</span>
+          <h3>${L.tool.title}</h3>
+          <p>${L.tool.desc}</p>
+          <div style="overflow-x:auto;">
+            <table class="match-table">
+              <thead>
+                <tr><th style="width:42%;">歷史現象、地點或人物</th><th>對應的因果關聯或歷史意義</th></tr>
+              </thead>
+              <tbody>
+                ${L.tool.rows.map((row, rIdx) => {
+                  const chosen = toolState.answers ? toolState.answers[rIdx] : "";
+                  const isOk = toolState.checkedOnce && String(chosen) === String(row.ans);
+                  const isWrong = toolState.checkedOnce && String(chosen) !== String(row.ans);
+                  return `
+                    <tr>
+                      <td>
+                        <strong>${row.cond}</strong>
+                        ${row.page ? `<span class="page-badge">${row.page}</span>` : ""}
+                      </td>
+                      <td>
+                        <select data-tool-row="${id}-${rIdx}" aria-label="${escapeHtml(row.cond)}">
+                          <option value="">— 請選擇 —</option>
+                          ${getShuffledToolOrder(id, L).map((oIdx) => `<option value="${oIdx}" ${String(chosen) === String(oIdx) ? "selected" : ""}>${L.tool.options[oIdx]}</option>`).join("")}
+                        </select>
+                        ${isOk ? `<div class="opt-fb ok">配對正確！${row.explain}</div>` : ""}
+                        ${isWrong ? `<div class="opt-fb warn">再對照左欄條件與上方知識卡線索想一想。</div>` : ""}
+                      </td>
+                    </tr>
+                  `;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>
+          <button type="button" class="btn-primary" data-check-tool="${id}">檢查全部配對</button>
+          ${toolState.checkedOnce ? `<div class="fb ${toolState.passed ? 'ok' : 'warn'}" role="status">${toolState.passed ? "太棒了！全部配對正確，你已整理出清楚的因果關聯。" : "還有幾列需要調整，請參考每列下方的提示修改後再檢查一次。"}</div>` : ""}
+        </section>
+
+        <!-- 5. 組織：三道探究挑戰 -->
+        <section class="section-block">
+          <span class="stage-tag tag-org">組織｜三道探究挑戰</span>
+          <h3>用剛整理的線索回答問題</h3>
+          ${L.tasks.map((t, tIdx) => {
+            const picked = state.tasks[`${id}-${tIdx}`];
+            const hasPicked = typeof picked === "number";
+            const ok = hasPicked && picked === t.answer;
+            return `
+              <div class="q-box">
+                <div class="q-title">${t.q}</div>
+                <div class="opt-list">
+                  ${t.options.map((opt, oIdx) => `
+                    <label class="opt-item">
+                      <input type="radio" name="task-${id}-${tIdx}" value="${oIdx}" ${picked === oIdx ? "checked" : ""}/>
+                      <span>${opt}</span>
+                    </label>
+                  `).join("")}
+                </div>
+                <div style="margin-top:10px;">
+                  <button type="button" class="btn-stream btn-sm" data-check-task="${id}" data-tidx="${tIdx}">確認這題</button>
+                </div>
+                ${hasPicked ? `<div class="fb ${ok ? 'ok' : 'warn'}" role="status">${ok ? t.ok : t.hint}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </section>
+
+        <!-- 6. 遷移：用在生活裡（兩題） -->
+        <section class="section-block">
+          <span class="stage-tag tag-transfer">遷移｜用在生活裡（共 2 題）</span>
+          <h3>把歷史與讀圖能力帶回部落與今天的生活</h3>
+          ${L.scenarios.map((s, sIdx) => {
+            const sp = state.scenarios[`${id}-${sIdx}`];
+            const hasSp = typeof sp === "number";
+            const ok = hasSp && sp === s.answer;
+            return `
+              <div class="q-box" ${sIdx === L.scenarios.length - 1 ? 'style="margin-bottom:0;"' : ''}>
+                <div class="q-title">${s.q}</div>
+                <div class="opt-list">
+                  ${s.options.map((opt, oIdx) => `
+                    <label class="opt-item">
+                      <input type="radio" name="scen-${id}-${sIdx}" value="${oIdx}" ${sp === oIdx ? "checked" : ""}/>
+                      <span>${opt}</span>
+                    </label>
+                  `).join("")}
+                </div>
+                <div style="margin-top:10px;">
+                  <button type="button" class="btn-earth btn-sm" data-check-scen="${id}" data-sidx="${sIdx}">送出生活判斷</button>
+                </div>
+                ${hasSp ? `<div class="fb ${ok ? 'ok' : 'warn'}" role="status">${ok ? s.ok : s.hint}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </section>
+
+        ${renderPadletUploadSection(id)}
+
+        <div class="btn-row" style="justify-content:space-between;">
+          <a class="btn btn-secondary" href="#home">← 回探究地圖</a>
+          <a class="btn btn-primary" href="${nextMap[id].hash}">${nextMap[id].label}</a>
+        </div>
+      `;
+    }
+
+    function renderTransfer() {
+      const tr = state.transfer;
+      const w = tr.w5h1 || { who: "", when: "", where: "", why: "" };
+      app.innerHTML = `
+        <div class="btn-row" style="margin-bottom:14px;">
+          <a class="btn btn-secondary btn-sm" href="#home">← 回探究地圖</a>
+          <span class="status-pill ${tr.submitted ? 'done' : ''}" style="align-self:center;">${tr.submitted ? '✓ 六何法歷史對話企劃已送出' : '完成六何法筆記並至少引用 2 份資料即可過關'}</span>
+        </div>
+
+        <section class="section-block" style="background:linear-gradient(135deg,#f4efe3,#e6f0eb);">
+          <span class="stage-tag tag-transfer">第四站｜課本 p.73「探究社會有絕招」× 在地遷移任務</span>
+          <h2>六何法歷史對話：從宜蘭界線、樟腦山林到族語保存的探究行動</h2>
+          <p style="color:var(--muted);margin-bottom:14px;">
+            課本 p.73 教我們發現問題後，可以用<strong>「六何法（何人、何時、何地、何事、為何、如何）」</strong>來整理資料！請我們金岳 <span class="t-word">alang（部落）</span> 小五探究員閱讀下方 4 份跨時代資料，選一個你想深入整理的探究主題，寫下屬於部落與這片山海的六何法探究筆記！
+          </p>
+          <figure class="diagram">
+            <div class="diagram-stage" data-zoom-img="images/transfer-yilan-banner.jpg" data-zoom-title="宜蘭蘭陽平原與南澳金岳山海相望全景" data-zoom-cap="蘭陽溪流過開闊平原，背後正是南澳與金岳部落世代守護的層層山嶺。">
+              <img src="images/transfer-yilan-banner.jpg" loading="lazy" decoding="async" alt="蘭陽平原農田與蘭陽溪流向大海，遠方是南澳與金岳翠綠山脈的風景插畫" />
+            </div>
+            <figcaption><span>情境圖：蘭陽平原、溪流與山林部落的空間對話（點擊可放大）</span></figcaption>
+          </figure>
+        </section>
+
+        <section class="section-block">
+          <span class="stage-tag tag-focus">步驟一｜閱讀 4 份單元與金岳歷史資料</span>
+          <h3>先整理多方證據，再提出六何法筆記</h3>
+          <div class="evidence-grid">
+            ${TRANSFER_DATA.evidences.map(ev => `
+              <article class="ev-card">
+                <span class="ev-badge">資料 ${ev.id}</span>
+                ${ev.img ? `
+                  <figure class="diagram" style="margin:6px 0 10px;">
+                    <div class="diagram-stage" data-zoom-img="${ev.img}" data-zoom-title="${escapeHtml(ev.title)}" data-zoom-cap="${escapeHtml(ev.body)}">
+                      <img src="${ev.img}" loading="lazy" decoding="async" alt="${escapeHtml(ev.alt || ev.title)}" />
+                    </div>
+                  </figure>
+                ` : ""}
+                <h3 style="font-size:1rem;">${ev.title}</h3>
+                <p style="margin:0;font-size:.93rem;color:var(--ink);">${ev.body}</p>
+              </article>
+            `).join("")}
+          </div>
+
+          <h3 style="margin-top:18px;">傾聽四種視角的聲音（點開閱讀）</h3>
+          <div class="stake-grid">
+            ${TRANSFER_DATA.stakeholders.map(st => `
+              <details class="stake-card">
+                <summary>${st.role}</summary>
+                <p style="margin:8px 0 0;font-size:.92rem;color:var(--muted);">${st.voice}</p>
+              </details>
+            `).join("")}
+          </div>
+        </section>
+
+        <section class="section-block">
+          <span class="stage-tag tag-transfer">步驟二｜用六何法（5W1H）完成我的歷史探究企劃</span>
+          <h3>選定探究主題、引用資料並完成 5W1H 重點整理</h3>
+          <form id="transfer-form" novalidate>
+            <div class="field-group">
+              <label class="field-label">1. 我想深入探究哪一個主題？（單選）</label>
+              <div class="opt-list">
+                ${TRANSFER_DATA.topics.map(t => `
+                  <label class="opt-item">
+                    <input type="radio" name="tr-topic" value="${t.id}" ${tr.topic === t.id ? "checked" : ""}/>
+                    <div><strong>${t.name}</strong><div style="font-size:.88rem;color:var(--muted);">${t.desc}</div></div>
+                  </label>
+                `).join("")}
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label">2. 我引用了哪幾份資料當證據？（請至少勾選 2 份）</label>
+              <div class="btn-row">
+                ${TRANSFER_DATA.evidences.map(ev => `
+                  <label class="opt-item" style="flex:1;min-width:190px;">
+                    <input type="checkbox" name="tr-cited" value="${ev.id}" ${(tr.cited || []).includes(ev.id) ? "checked" : ""}/>
+                    <span><strong>資料 ${ev.id}</strong>：${ev.title.split("｜")[1]}</span>
+                  </label>
+                `).join("")}
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="tr-role">3. 蒐集資料時，你會優先請教哪一位對象？（對應課本 p.73「蒐集資料」）</label>
+              <select id="tr-role" class="form-select">
+                <option value="">— 請選擇 —</option>
+                ${TRANSFER_DATA.stakeholders.map(st => `<option value="${escapeHtml(st.role)}" ${tr.role === st.role ? "selected" : ""}>${st.role}</option>`).join("")}
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label">4. 六何法重點整理（請填寫何人、何時、何地、為何發生，對應課本 p.73 六角圖）：</label>
+              <div class="w5h1-grid">
+                <div>
+                  <label for="tr-who" style="font-size:.88rem;font-weight:700;color:var(--forest);">何人（相關人物或族群）</label>
+                  <input type="text" id="tr-who" maxlength="80" value="${escapeHtml(w.who)}" placeholder="例：噶瑪蘭族、漢人開墾者、泰雅族、巴克禮或斯文豪" />
+                </div>
+                <div>
+                  <label for="tr-when" style="font-size:.88rem;font-weight:700;color:var(--forest);">何時（大致時期或年代）</label>
+                  <input type="text" id="tr-when" maxlength="80" value="${escapeHtml(w.when)}" placeholder="例：清帝國時期（18～19世紀／1860年代開港後）" />
+                </div>
+                <div>
+                  <label for="tr-where" style="font-size:.88rem;font-weight:700;color:var(--forest);">何地（發生地點或空間）</label>
+                  <input type="text" id="tr-where" maxlength="80" value="${escapeHtml(w.where)}" placeholder="例：宜蘭平原、南澳淺山 khoni、大稻埕或金岳部落" />
+                </div>
+                <div>
+                  <label for="tr-why" style="font-size:.88rem;font-weight:700;color:var(--forest);">為何（事情發生或轉變的原因）</label>
+                  <input type="text" id="tr-why" maxlength="120" value="${escapeHtml(w.why)}" placeholder="例：因耕地需求、外銷樟腦利益或需要保存母語文化" />
+                </div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="tr-action">5. 如何整理與行動省思（對應課本 p.73「我的做法」：至少 15 字，說明你和同學打算怎麼調查或應用在金岳生活裡）：</label>
+              <textarea id="tr-action" maxlength="500" placeholder="例如：我和同學想先比對課本 p.62 宜蘭界線地圖，再去請教金岳的 uba 與 uya 說出以前 Ryohen 和 Buta 的山林故事，並用宜蘭澤敖利泰雅語拼音做成小海報分享！">${escapeHtml(tr.actionPlan)}</textarea>
+              <div class="char-hint"><span id="cnt-action">${(tr.actionPlan || "").length}</span> / 500 字</div>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn-primary">送出我的六何法探究企劃</button>
+            </div>
+            <div id="tr-msg" role="status">
+              ${tr.submitted ? `<div class="fb ok">✓ 企劃已儲存到「我的紀錄」！你現在可以展開下方的對照示例，檢核自己的六何法整理是否完整。</div>` : ""}
+            </div>
+          </form>
+
+          ${tr.submitted ? `
+            <details class="vocab-box" style="margin-top:16px;margin-bottom:0;">
+              <summary>✦ 送出後，點此對照課本 p.73 的六何法整理示例（自我檢核）</summary>
+              <div style="margin-top:10px;font-size:.93rem;">
+                <p><strong>示例（主題一／資料 A＋B）：</strong><br/>
+                • <strong>何人：</strong>清代漢人開墾者、噶瑪蘭族、淺山樟腦工人與泰雅族人<br/>
+                • <strong>何時：</strong>清帝國治臺前期（漢人入墾宜蘭）至後期（1860 年代開港採樟）<br/>
+                • <strong>何地：</strong>宜蘭平原（紅藍界線）與北部至宜蘭淺山 khoni（樟腦產區）<br/>
+                • <strong>為何：</strong>耕地不足與國際樟腦外銷高獲利，促使開墾與入山熬腦不斷擴張</p>
+                <p style="margin-bottom:0;"><strong>行動省思示例：</strong>訪問部落 uba/uya 記錄祖居地名（Ryohen、Buta），並用「多元視角」說明商業利益與守護原住民族傳統領域同樣重要。</p>
+              </div>
+            </details>
+          ` : ""}
+        </section>
+
+        <!-- 延伸統整：課本 p.70–75 三位來臺文化先驅方法比較 -->
+        <section class="section-block">
+          <span class="stage-tag tag-org">延伸統整｜課本 p.70–75「寧願燒盡，不願腐朽」與文化資產</span>
+          <h2>他們怎麼記錄與愛這片土地？斯文豪 × 馬偕 × 巴克禮</h2>
+          <p style="color:var(--muted);margin-top:0;">不論研究自然還是翻譯母語，三位先驅都展現了「實地走入現場、學習在地語言、留下真實紀錄」的精神。</p>
+          <div class="arch-grid">
+            <article class="arch-card">
+              <h3>斯文豪（課本 p.70、73）</h3>
+              <p style="font-size:.9rem;margin:0;">英國外交官（1836–1877），深入臺灣山林調查鳥類、蛙類與哺乳類，發表《福爾摩沙鳥類誌》（發現近 1/3 鳥類），開啟臺灣現代生態調查。</p>
+            </article>
+            <article class="arch-card">
+              <h3>馬偕（課本 p.71、74–75）</h3>
+              <p style="font-size:.9rem;margin:0;">「比臺灣人還要愛臺灣」，學台語、娶張聰明、免費拔牙贈瘧疾藥、帶入胡蘿蔔與花椰菜種子，並建理學堂大書院與淡水女學堂提倡女子教育（6/2 馬偕日）。</p>
+            </article>
+            <article class="arch-card">
+              <h3>巴克禮（課本 p.72）</h3>
+              <p style="font-size:.9rem;margin:0;">創臺南神學院，將聖經譯為<strong>台語羅馬字</strong>，於 1885 年創辦臺灣第一份報紙《臺灣府城教會報》，讓民眾能用母語拼音閱讀與記錄歷史。</p>
+            </article>
+          </div>
+        </section>
+
+        ${renderPadletUploadSection("transfer")}
+
+        <div class="btn-row" style="justify-content:space-between;">
+          <a class="btn btn-secondary" href="#stage3">← 回第三站</a>
+          <a class="btn btn-primary" href="#quiz">前往 15 題單元檢核（含 5 題素養探索）→</a>
+        </div>
+      `;
+
+      const form = document.getElementById("transfer-form");
+      const whoEl = document.getElementById("tr-who");
+      const whenEl = document.getElementById("tr-when");
+      const whereEl = document.getElementById("tr-where");
+      const whyEl = document.getElementById("tr-why");
+      const actionEl = document.getElementById("tr-action");
+      const syncDraft = () => {
+        const topic = form.querySelector('input[name="tr-topic"]:checked')?.value || "";
+        const cited = Array.from(form.querySelectorAll('input[name="tr-cited"]:checked')).map(i => i.value);
+        const role = document.getElementById("tr-role").value;
+        state.transfer.topic = topic;
+        state.transfer.cited = cited;
+        state.transfer.role = role;
+        state.transfer.w5h1 = { who: whoEl.value, when: whenEl.value, where: whereEl.value, why: whyEl.value };
+        state.transfer.actionPlan = actionEl.value;
+        document.getElementById("cnt-action").textContent = actionEl.value.length;
+        saveState();
+      };
+      form.addEventListener("input", syncDraft);
+      form.addEventListener("change", syncDraft);
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        syncDraft();
+        const errs = [];
+        const wNow = state.transfer.w5h1;
+        if (!state.transfer.topic) errs.push("請選擇一個想探究的主題");
+        if (state.transfer.cited.length < 2) errs.push("請至少勾選 2 份單元資料當作證據");
+        if (!state.transfer.role) errs.push("請選擇優先請教與訪談的對象");
+        if (!wNow.who.trim() || !wNow.when.trim() || !wNow.where.trim() || !wNow.why.trim()) {
+          errs.push("請把「六何法」的何人、何時、何地、為何四個欄位都填寫完整");
+        }
+        if (state.transfer.actionPlan.trim().length < 15) errs.push("「我的做法與行動省思」請至少寫滿 15 個字");
+        const msgBox = document.getElementById("tr-msg");
+        if (errs.length) {
+          msgBox.innerHTML = `<div class="fb warn">還差一點點喔！請補齊以下項目：<br>• ${errs.join("<br>• ")}</div>`;
+          return;
+        }
+        state.transfer.submitted = true;
+        saveState();
+        renderTransfer();
+      });
+    }
+
+    function renderQuiz() {
+      if (state.quizDone) {
+        let correct = 0;
+        const wrongRefs = [];
+        QUIZ.forEach((item, idx) => {
+          if (state.quizAnswers[idx] === item.ans) correct++;
+          else wrongRefs.push(`${item.ref}（第 ${idx + 1} 題）`);
+        });
+        const score = Math.round((correct / QUIZ.length) * 100);
+        if (state.bestScore === null || score > state.bestScore) {
+          state.bestScore = score;
+          state.bestWrongRefs = wrongRefs;
+          saveState();
+        }
+        app.innerHTML = `
+          <section class="section-block">
+            <span class="stage-tag tag-org">單元檢核結果</span>
+            <h2>本次成績：${correct} / ${QUIZ.length} 題答對（${score} 分）</h2>
+            <p style="color:var(--muted);">本機歷史最高分：<strong>${state.bestScore} 分</strong>（達 80 分且完成 4 站即可在「我的紀錄」解鎖學習證書！）</p>
+            ${wrongRefs.length
+              ? `<div class="fb warn">建議回頭翻閱課本複習：${wrongRefs.join("、")}</div>`
+              : `<div class="fb ok">太強了！15 題（含 5 題臺灣素養探索題）全部答對，你非常擅長從歷史時間軸、地圖與史料表格中找證據！</div>`}
+            <div class="btn-row" style="margin-top:16px;">
+              <button type="button" class="btn-primary" id="quiz-restart">重新練習一次</button>
+              <a class="btn btn-secondary" href="#log">前往「我的紀錄」查看證書</a>
+            </div>
+            <details class="vocab-box" style="margin-top:18px;margin-bottom:0;">
+              <summary>展開回看 15 題逐題解析</summary>
+              <div style="margin-top:12px;">
+                ${QUIZ.map((item, idx) => {
+                  const ua = state.quizAnswers[idx];
+                  const ok = ua === item.ans;
+                  return `
+                    <div class="q-box">
+                      <div class="q-title">${idx + 1}. ${item.q} <span class="status-pill ${ok ? 'done' : ''}">${ok ? '✓ 答對' : '✗ 需複習'}</span></div>
+                      <div style="font-size:.9rem;">你的作答：${item.opts[ua] ?? "未作答"} ｜ 正解：<strong>${item.opts[item.ans]}</strong>（${item.ref}）</div>
+                      <div style="font-size:.88rem;color:var(--muted);margin-top:4px;">解析：${item.exp}</div>
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+            </details>
+          </section>
+        `;
+        document.getElementById("quiz-restart").addEventListener("click", () => {
+          state.quizIdx = 0; state.quizAnswers = {}; state.quizDone = false;
+          saveState(); renderQuiz();
+        });
+        return;
+      }
+
+      let idx = state.quizIdx || 0;
+      if (idx >= QUIZ.length) { idx = 0; state.quizIdx = 0; }
+      const item = QUIZ[idx];
+      const answered = typeof state.quizAnswers[idx] === "number";
+      const ok = answered && state.quizAnswers[idx] === item.ans;
+
+      app.innerHTML = `
+        <section class="section-block">
+          <div class="section-head">
+            <div>
+              <span class="stage-tag tag-focus">${item.tag || `單元素養檢核`} · 第 ${idx + 1} / ${QUIZ.length} 題</span>
+              <h2>單元檢核（共 15 題：10 題概念＋5 題臺灣素養探索）</h2>
+            </div>
+            <div style="min-width:180px;">
+              <div style="font-size:.82rem;color:var(--muted);text-align:right;">進度 ${idx + 1} / ${QUIZ.length}</div>
+              <progress value="${idx + 1}" max="${QUIZ.length}"></progress>
+            </div>
+          </div>
+
+          ${item.stimulus ? `<div class="quiz-stimulus">${item.stimulus}</div>` : ""}
+
+          <div class="q-box">
+            <div class="q-title">${idx + 1}. ${item.q}</div>
+            <div class="opt-list">
+              ${item.opts.map((opt, oIdx) => `
+                <label class="opt-item">
+                  <input type="radio" name="q-curr" value="${oIdx}" ${state.quizAnswers[idx] === oIdx ? "checked" : ""} ${answered ? "disabled" : ""}/>
+                  <span>${opt}</span>
+                </label>
+              `).join("")}
+            </div>
+            <div class="btn-row" style="margin-top:14px;">
+              ${!answered ? `<button type="button" class="btn-primary" id="q-submit">送出這題</button>` : ""}
+              ${answered && idx < QUIZ.length - 1 ? `<button type="button" class="btn-stream" id="q-next">下一題 →</button>` : ""}
+              ${answered && idx === QUIZ.length - 1 ? `<button type="button" class="btn-earth" id="q-finish">查看總成績 →</button>` : ""}
+            </div>
+            ${answered ? `
+              <div class="fb ${ok ? 'ok' : 'warn'}" role="status">
+                ${ok ? "✓ 答對了！" : `再確認一下，正確答案是「${item.opts[item.ans]}」。`}<br/>
+                ${item.exp}（${item.ref}）
+              </div>
+            ` : ""}
+          </div>
+        </section>
+      `;
+
+      const submitBtn = document.getElementById("q-submit");
+      if (submitBtn) {
+        submitBtn.addEventListener("click", () => {
+          const picked = app.querySelector('input[name="q-curr"]:checked');
+          if (!picked) { alert("請先選擇一個答案再送出喔！"); return; }
+          state.quizAnswers[idx] = Number(picked.value);
+          saveState(); renderQuiz();
+        });
+      }
+      const nextBtn = document.getElementById("q-next");
+      if (nextBtn) nextBtn.addEventListener("click", () => { state.quizIdx = idx + 1; saveState(); renderQuiz(); });
+      const finBtn = document.getElementById("q-finish");
+      if (finBtn) finBtn.addEventListener("click", () => { state.quizDone = true; saveState(); renderQuiz(); });
+    }
+
+    function renderTeacher() {
+      app.innerHTML = `
+        <section class="teacher-hero">
+          <div class="teacher-eyebrow">教師備課 · 國小五年級社會第三單元〈成為清帝國的領土〉（宜蘭南澳金岳部落×宜蘭澤敖利泰雅語文化回應版）</div>
+          <h1>教材分析與教學安排</h1>
+          <p style="margin:0;color:var(--muted);">單元提問：清帝國治理臺灣的政策為何由消極轉向積極？不同族群在這片土地相遇時，留下了哪些空間改變與文化資產？</p>
+        </section>
+
+        <section class="section-block">
+          <h2>文本的概念結構</h2>
+          <p style="color:var(--muted);margin-top:0;">核心概念是<strong>政策轉折、空間競爭與多元文化交會</strong>。從 1684 年消極防範與水利開墾（含宜蘭紅藍界線與深山族群分化），到 1860 年代開港、樟腦北移、兩次外患催生建省現代化，最後以西方來臺先驅與「六何法」完成跨時空對話。</p>
+          <div style="overflow-x:auto;">
+            <table class="teacher-table">
+              <thead>
+                <tr>
+                  <th style="width:22%;">教材範圍</th>
+                  <th style="width:36%;">事例與概念</th>
+                  <th>預期學生可以說明</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>第 1 課 · p.56–63</strong></td>
+                  <td>渡臺推拉力與禁令、八堡圳石笱水利、一府二鹿三艋舺、民變與械鬥、宜蘭噶瑪蘭遷移紅藍界線。概念：空間、衝突、漢化與保存。</td>
+                  <td>說出渡臺原因與水利對商業的影響；區辨「民變」與「械鬥」；從宜蘭紅藍界線圖推出漢人擴張與深山原住民保有原有文化的對比。</td>
+                </tr>
+                <tr>
+                  <td><strong>第 2 課前段 · p.64–65</strong></td>
+                  <td>雞籠、淡水、安平、打狗四港開港，領事館與洋行；茶糖樟腦產區、大稻埕集散地與淺山樟腦。概念：區位、經濟轉移、多元視角。</td>
+                  <td>對照作物產地與港口位置，解釋大稻埕崛起與經濟重心北移，並從淺山樟腦地圖思考港口商人與山林泰雅族人的雙重視角。</td>
+                </tr>
+                <tr>
+                  <td><strong>第 2 課中段 · p.66–69</strong></td>
+                  <td>橘藍雙色時間軸、1874 牡丹社事件（沈葆楨砲臺恆春城＋愛與和平碑）、1884 清法戰爭、1885 建省（劉銘傳鐵路輪船電報）。概念：主權防衛、現代化。</td>
+                  <td>比較治臺前後期政策轉變（並釐清 1858 簽約／1860s 開港），串起外患衝擊與海防、交通現代化的因果關聯。</td>
+                </tr>
+                <tr>
+                  <td><strong>第 2 課後段與探究 · p.70–75</strong></td>
+                  <td>斯文豪生態探索、馬雅各與馬偕醫療教育、巴克禮台語羅馬字報紙、p.73 六何法（5W1H）。概念：文化保存、實證探究。</td>
+                  <td>說明羅馬字與實地記錄如何保存文化（連結泰雅語拼音），並運用六何法整理一個屬於部落或臺灣史的探究企劃。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="teacher-callout">
+            <strong>可遷移的概念通則</strong>
+            治理政策與外在交流會重塑空間與產業重心；面對資源競爭與文化接觸時，須透過真實證據與多元視角對話，並善用文字與母語記錄自身歷史。
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2>108 課綱與可見的學習成果</h2>
+          <p style="color:var(--muted);margin-top:0;">依據《十二年國教社會領域課程綱要》（第三學習階段）領綱條文，對齊站內讀圖、時間軸判讀、配對表與六何法學習證據。</p>
+          <div style="overflow-x:auto;">
+            <table class="teacher-table">
+              <thead>
+                <tr>
+                  <th style="width:44%;">課綱重點（依官方領綱原文）</th>
+                  <th>網站中的學習證據</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Cb-Ⅲ-1（學習內容）</strong><br/>不同時期臺灣、世界的重要事件與人物，影響臺灣的歷史變遷。</td>
+                  <td>透過雙色時間軸、沈葆楨海防、劉銘傳鐵路電報與 15 題單元檢核，串聯清帝國前後期的轉折因果。</td>
+                </tr>
+                <tr>
+                  <td><strong>Cb-Ⅲ-2（學習內容）</strong><br/>臺灣史前文化、原住民族文化、中華文化及世界其他文化隨著時代變遷，都在臺灣留下有形與無形的文化資產，並於生活中展現特色。</td>
+                  <td>對照一府二鹿三艋舺老街、芝山岩遺跡、二鯤鯓砲臺、巴克禮台語羅馬字報紙、馬偕學堂，以及金岳泰雅族語與 Gaga 傳承。</td>
+                </tr>
+                <tr>
+                  <td><strong>Cc-Ⅲ-2（學習內容）</strong><br/>族群的遷徙、通婚及交流，與社會變遷互為因果。</td>
+                  <td>運用宜蘭「紅藍界線」動畫說明噶瑪蘭族的衝突、契約買賣與遷徙，並對比平埔漢化與深山部落差異。</td>
+                </tr>
+                <tr>
+                  <td><strong>Ab-Ⅲ-1、Ab-Ⅲ-2（學習內容）</strong><br/>臺灣的地理位置、自然環境，與歷史文化的發展有關聯性；交通運輸與產業發展會影響城鄉與區域間的人口遷移及連結互動。</td>
+                  <td>解釋八堡圳石笱灌溉帶動聚落，及 1860 年代北部茶、樟腦產區與大稻埕水運如何推動經濟重心北移。</td>
+                </tr>
+                <tr>
+                  <td><strong>Ce-Ⅲ-2、Ba-Ⅲ-1（學習內容）</strong><br/>在經濟發展過程中，資源的使用會產生意義與價值的轉變，但也可能引發爭議；每個人不同的生活背景與經驗，會使其對社會事務的觀點與感受產生差異。</td>
+                  <td>透過淺山樟腦產地「商人 vs. 山林泰雅族人」雙重視角與素養閱讀題，培養不單一簡化歷史的思辨力。</td>
+                </tr>
+                <tr>
+                  <td><strong>1b-Ⅲ-2、1b-Ⅲ-3（學習表現）</strong><br/>理解各種事實或社會現象的關係，並歸納出其間的關係或規律性；解析特定人物、族群與事件在所處時間、空間脈絡中的位置與意義。</td>
+                  <td>藉由三站亂數錯排條件配對表、魔法棒證據檢核與時間軸比較，釐清事件人物與時空因果。</td>
+                </tr>
+                <tr>
+                  <td><strong>3b-Ⅲ-2、3d-Ⅲ-2（學習表現）</strong><br/>摘取及整理社會議題相關資料的重點，判讀其正確性及價值，並加以描述和解釋；探究社會議題發生的原因與影響，評估與選擇合適的解決方案。</td>
+                  <td>在第四站運用 p.73「六何法（5W1H）」表單整理至少 2 份單元資料，提出保存金岳記憶與歷史對話的做法。</td>
+                </tr>
+                <tr>
+                  <td><strong>社-E-A2、社-E-B1、社-E-C3（核心素養）</strong><br/>敏覺居住地方變遷；透過語言文字圖像表徵解釋訊息；了解自我文化，尊重與欣賞多元文化，並融入 <strong>原E1、原E6、多E1</strong> 實質內涵。</td>
+                  <td>透過泰雅語詞彙卡魔法棒發音、宜蘭古地圖判讀、牡丹社愛與和平碑討論及 PNG 學習圖卡分享展現成果。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="teacher-footnote">
+            <a href="https://stv.naer.edu.tw/data/course_outline/pta_18535_6408773_60398.pdf" target="_blank" rel="noopener">正式課綱｜國家教育研究院（十二年國教社會領域課程綱要 PDF）</a>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2>十節課建議教學安排</h2>
+          <div style="overflow-x:auto;">
+            <table class="teacher-table">
+              <thead>
+                <tr>
+                  <th style="width:18%;">節次</th>
+                  <th style="width:26%;">探究策略</th>
+                  <th>教材對應與形成性評量</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>第 1–3 節 · 第 1 課</strong></td>
+                  <td>推拉力分析、工程步驟拆解、對比與讀界線圖</td>
+                  <td>網站第一站（p.56–63）。操作渡海與八堡圳 3 步驟動畫、比較「民變 vs. 械鬥」、觀察宜蘭紅藍界線移動並完成配對表與 PNG 圖卡。</td>
+                </tr>
+                <tr>
+                  <td><strong>第 4–5 節 · 開港北移</strong></td>
+                  <td>地圖疊圖推理、雙重視角對話</td>
+                  <td>網站第二站（p.64–65）。以四港產地大圖解釋大稻埕集散與經濟北移，並引導討論「淺山樟腦」對外商與泰雅山林的雙重意義。</td>
+                </tr>
+                <tr>
+                  <td><strong>第 6–7 節 · 海防與現代化</strong></td>
+                  <td>雙色時間軸比較、多階段動畫因果鏈</td>
+                  <td>網站第三站卡 1–3（p.66–69）。釐清 1858 簽約與 1860s 開港細節，串接牡丹社（愛與和平碑）與清法戰爭後的現代化建設。</td>
+                </tr>
+                <tr>
+                  <td><strong>第 8 節 · 西方交流與檢核</strong></td>
+                  <td>人物比較、素養讀圖讀表測驗</td>
+                  <td>網站第三站卡 4–5（p.70–72、74–75）＋ 15 題單元檢核。連結「巴克禮台語羅馬字」與「泰雅語羅馬拼音保存母語」之共鳴。</td>
+                </tr>
+                <tr>
+                  <td><strong>第 9–10 節 · 六何法探究</strong></td>
+                  <td>5W1H 鷹架整理、口頭／圖卡發表</td>
+                  <td>網站第四站（p.73＋在地遷移）。學生選擇探究主題、引用 2 份以上資料完成六何法筆記與金岳行動省思，列印結業證書或上傳 Padlet。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="teacher-callout">
+            <strong>課堂追問句建議</strong>
+            「從宜蘭的紅藍界線，你看到誰的土地變大、誰的空間變小？」、「大稻埕沒種茶，地圖哪條線索告訴我們它為什麼會繁榮？」、「巴克禮用羅馬字印報紙，跟我們學泰雅語拼音有什麼一樣重要的地方？」
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2>六何法金岳歷史對話企劃評量規準</h2>
+          <p style="color:var(--muted);margin-top:0;">搭配第四站輸出結果，依下表檢核學生資料整理與觀點深度。</p>
+          <div style="overflow-x:auto;">
+            <table class="teacher-table">
+              <thead>
+                <tr>
+                  <th style="width:18%;">觀察面向</th>
+                  <th style="width:24%;">發展中</th>
+                  <th style="width:28%;">達成</th>
+                  <th style="width:30%;">進階</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>六何法完整度與證據</strong></td>
+                  <td>僅零星填寫部分欄位，未對應資料。</td>
+                  <td>完整寫出何人、何時、何地、為何，並正確引用 2 份以上資料。</td>
+                  <td>能把課本史料（如紅藍界線、樟腦或羅馬字）精準對應金岳部落情境。</td>
+                </tr>
+                <tr>
+                  <td><strong>多元視角與同理</strong></td>
+                  <td>只從單一方立場評斷好壞。</td>
+                  <td>能說出不同族群或角色面對事件時各自的需求與困難。</td>
+                  <td>能參考「愛與和平」或 Gaga 互敬精神，提出兼顧尊重與事實的觀點。</td>
+                </tr>
+                <tr>
+                  <td><strong>在地行動省思</strong></td>
+                  <td>只寫出想多看書等籠統願望。</td>
+                  <td>提出具體調查對象（如訪問 uba/uya）或整理圖文方法。</td>
+                  <td>能運用族語拼音、數位記錄或社區分享，展現保存部落文化的主體性。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="teacher-footnote">
+            本教材架構依《十二年國教社會領域課程綱要（第三學習階段）》及五年級社會第三單元課本（p.54–75）設計。<br/>
+            族語詞彙表已去除與本單元較無關之詞項，並依《族語E樂園（宜蘭澤敖利泰雅語 did=11）》補入第三單元歷史關鍵詞（<code>lela</code> 以前／過去、<code>yaw lela</code> 故事、<code>kasu</code> 船、<code>tu’i</code> 道路、<code>c’oli / atayan</code> 人與族群、<code>bayi / pila</code> 買與錢、<code>m’iyu</code> 改變、<code>biru / miru</code> 書與書寫、<code>bbrwan ke Tayal</code> 泰雅文字）；現有音檔全部採用授課教師親錄之本地 <code>.m4a</code>（<code>audio/</code>），嚴守智慧財產權與原住民族傳統智慧創作專用權規範。
+          </div>
+        </section>
+      `;
+    }
+
+    function renderLog() {
+      const doneCount = getDoneCount();
+      const score = state.bestScore;
+      const unlocked = doneCount === 4 && score !== null && score >= 80;
+      const tr = state.transfer;
+      const chosenTopic = TRANSFER_DATA.topics.find(t => t.id === tr.topic);
+      const w = tr.w5h1 || { who: "", when: "", where: "", why: "" };
+
+      app.innerHTML = `
+        <section class="section-block no-print">
+          <span class="stage-tag tag-org">學習歷程總覽</span>
+          <h2>我的探究紀錄</h2>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0;">
+            <div class="ev-card">
+              <div style="font-size:.85rem;color:var(--muted);">四站探究完成度</div>
+              <div style="font-size:1.6rem;font-weight:900;color:var(--forest);">${doneCount} / 4 站</div>
+              <progress value="${doneCount}" max="4"></progress>
+            </div>
+            <div class="ev-card">
+              <div style="font-size:.85rem;color:var(--muted);">單元檢核最高分</div>
+              <div style="font-size:1.6rem;font-weight:900;color:var(--stream);">${score === null ? "尚未測驗" : `${score} 分`}</div>
+              <div style="font-size:.82rem;color:var(--muted);">達 80 分符合證書條件</div>
+            </div>
+          </div>
+
+          <h3>我的六何法歷史對話企劃摘要</h3>
+          ${tr.submitted ? `
+            <div class="q-box">
+              <p style="margin:0 0 6px;"><strong>探究主題：</strong>${escapeHtml(chosenTopic ? chosenTopic.name : "")}</p>
+              <p style="margin:0 0 6px;"><strong>引用資料：</strong>資料 ${(tr.cited || []).join("、資料 ")} ｜ <strong>請教對象：</strong>${escapeHtml(tr.role)}</p>
+              <p style="margin:0 0 6px;"><strong>六何法整理：</strong>何人（${escapeHtml(w.who)}）｜何時（${escapeHtml(w.when)}）｜何地（${escapeHtml(w.where)}）｜為何（${escapeHtml(w.why)}）</p>
+              <p style="margin:0;"><strong>做法與行動省思：</strong>${escapeHtml(tr.actionPlan)}</p>
+            </div>
+          ` : `<p style="color:var(--muted);">尚未送出第四站「六何法歷史對話企劃」，<a href="#transfer">點此前往撰寫</a>。</p>`}
+        </section>
+
+        <section class="section-block">
+          <div class="no-print">
+            <span class="stage-tag tag-transfer">學習證書</span>
+            <h2>清代臺灣與金岳歷史小探究員證書</h2>
+            ${unlocked
+              ? `<p style="color:var(--ok);font-weight:700;">恭喜你完成全部 4 站探究且單元檢核達 80 分以上！請輸入姓名或族名後列印或另存 PDF：</p>`
+              : `<p style="color:var(--muted);">完成 <strong>4 站探究</strong>（目前 ${doneCount}/4）且 <strong>單元檢核達 80 分以上</strong>（目前 ${score === null ? "尚未測驗" : score + " 分"}）後即可正式解鎖列印證書。</p>`}
+            <div class="btn-row" style="align-items:center;margin-bottom:14px;">
+              <input type="text" id="cert-name-input" placeholder="請輸入學生姓名或族名" value="${escapeHtml(state.certName)}" style="max-width:260px;" ${unlocked ? "" : "disabled"}/>
+              <button type="button" class="btn-primary" id="btn-print-cert" ${unlocked ? "" : "disabled"}>列印或另存 PDF（A4 橫式）</button>
+              <button type="button" class="btn-secondary btn-sm" id="btn-reset-all" style="margin-left:auto;">清除本機全部紀錄</button>
+            </div>
+          </div>
+
+          ${unlocked ? `
+            <div class="cert-box" id="cert-preview">
+              <div style="font-size:.92rem;font-weight:700;color:var(--stream);letter-spacing:.12em;">BCILUNG RU URAW · 宜蘭南澳金岳清代臺灣探究站</div>
+              <div class="cert-title">歷史與部落對話結業證書</div>
+              <p style="margin:8px 0;">Lokah su! 茲證明金岳小探究員</p>
+              <div class="cert-name" id="cert-name-display">${escapeHtml(state.certName || "（請輸入姓名）")}</div>
+              <p style="max-width:620px;margin:10px auto;color:var(--ink);">
+                完成五年級社會第三單元〈成為清帝國的領土〉四大站點探究，並以多元視角與六何法完成金岳歷史對話企劃，單元檢核成績達 <strong>${score} 分</strong>，Mhway su！特頒此狀，以資鼓勵！
+              </p>
+              <div style="margin-top:20px;font-size:.88rem;color:var(--muted);">
+                發證日期：${new Date().toLocaleDateString("zh-TW")} ｜ 核心精神：以證據讀歷史、以 Gaga 敬山海、以母語傳記憶
+              </div>
+            </div>
+          ` : ""}
+        </section>
+      `;
+
+      const nameInput = document.getElementById("cert-name-input");
+      if (nameInput) {
+        nameInput.addEventListener("input", () => {
+          state.certName = nameInput.value;
+          saveState();
+          const disp = document.getElementById("cert-name-display");
+          if (disp) disp.textContent = state.certName || "（請輸入姓名）";
+        });
+      }
+      const printBtn = document.getElementById("btn-print-cert");
+      if (printBtn) printBtn.addEventListener("click", () => window.print());
+      const resetBtn = document.getElementById("btn-reset-all");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          if (confirm("確定要清除這台裝置上的所有作答與探究企劃紀錄嗎？")) {
+            state = defaultState();
+            saveState();
+            renderLog();
+          }
+        });
+      }
+    }
+
+    /* ============================================================
+       6B. 各站 PNG 紀錄圖卡生成與 Padlet 上傳區
+       ============================================================ */
+    function renderPadletUploadSection(stationId) {
+      const cfg = PADLET_STATIONS[stationId];
+      if (!cfg) return "";
+      const note = (state.stationNotes && state.stationNotes[stationId]) || "";
+      return `
+        <section class="section-block padlet-export-box" id="padlet-export-${stationId}">
+          <span class="stage-tag tag-focus">成果留存｜下載 PNG 紀錄圖卡並上傳 Padlet</span>
+          <h3>把我在「${cfg.stationLabel}」的學習紀錄傳到 Padlet</h3>
+          <p style="margin:0 0 8px;color:var(--ink);">
+            步驟 ① 輸入座號與姓名後下載 <strong>PNG 紀錄圖卡</strong>；步驟 ② 點擊右側按鈕開啟 Padlet 上傳分享學習成果！
+          </p>
+          <div class="padlet-export-grid">
+            <div class="field-group" style="margin-bottom:0;">
+              <label class="field-label" for="rec-name-${stationId}">1. 座號與姓名（或族名）</label>
+              <input type="text" id="rec-name-${stationId}" data-record-name value="${escapeHtml(state.certName)}" placeholder="例：5號 Lokah" />
+            </div>
+            <div class="field-group" style="margin-bottom:0;">
+              <label class="field-label" for="rec-group-${stationId}">2. 組別（選填）</label>
+              <select id="rec-group-${stationId}" class="form-select" data-record-group>
+                <option value="">— 不分組 / 個人 —</option>
+                <option value="第一組" ${state.groupName === "第一組" ? "selected" : ""}>第一組</option>
+                <option value="第二組" ${state.groupName === "第二組" ? "selected" : ""}>第二組</option>
+                <option value="第三組" ${state.groupName === "第三組" ? "selected" : ""}>第三組</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group" style="margin-bottom:12px;">
+            <label class="field-label" for="rec-note-${stationId}">3. 我在這站的一句話收穫或問題（會印在圖卡上，選填）</label>
+            <input type="text" id="rec-note-${stationId}" data-record-note="${stationId}" maxlength="120" value="${escapeHtml(note)}" placeholder="${escapeHtml(cfg.notePlaceholder)}" />
+          </div>
+          <div class="btn-row" style="align-items:center;">
+            <button type="button" class="btn-primary" data-download-record="${stationId}">⬇ 下載本站 PNG 紀錄圖卡</button>
+            <a class="btn btn-earth" href="${cfg.url}" target="_blank" rel="noopener noreferrer">開啟 Padlet 分享圖卡 ↗</a>
+          </div>
+          <div id="rec-status-${stationId}" role="status"></div>
+          <div id="rec-preview-${stationId}"></div>
+        </section>
+      `;
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r, fill, stroke, lineW) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+      if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+      if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lineW || 2; ctx.stroke(); }
+    }
+
+    function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+      const str = String(text || "");
+      const chars = Array.from(str);
+      let line = "";
+      let drawn = 0;
+      for (let i = 0; i < chars.length; i++) {
+        const ch = chars[i];
+        if (ch === "\n") {
+          ctx.fillText(line, x, y + drawn * lineHeight);
+          drawn++; line = "";
+          if (drawn >= maxLines) return y + drawn * lineHeight;
+          continue;
+        }
+        const test = line + ch;
+        if (ctx.measureText(test).width > maxWidth && line.length > 0) {
+          if (drawn + 1 >= maxLines) {
+            let trimmed = line;
+            while (trimmed.length > 1 && ctx.measureText(trimmed + "…").width > maxWidth) {
+              trimmed = trimmed.slice(0, -1);
+            }
+            ctx.fillText(trimmed + "…", x, y + drawn * lineHeight);
+            return y + (drawn + 1) * lineHeight;
+          }
+          ctx.fillText(line, x, y + drawn * lineHeight);
+          drawn++; line = ch;
+        } else {
+          line = test;
+        }
+      }
+      if (line) {
+        ctx.fillText(line, x, y + drawn * lineHeight);
+        drawn++;
+      }
+      return y + Math.max(1, drawn) * lineHeight;
+    }
+
+    function buildStationRecordItems(stationId) {
+      const note = (state.stationNotes && state.stationNotes[stationId] || "").trim();
+      if (stationId === "transfer") {
+        const tr = state.transfer;
+        const topicObj = TRANSFER_DATA.topics.find(t => t.id === tr.topic);
+        const citedStr = (tr.cited && tr.cited.length) ? ("資料 " + tr.cited.join("、資料 ")) : "尚未勾選";
+        const w = tr.w5h1 || {};
+        return {
+          doneText: tr.submitted ? "✓ 六何法探究企劃已送出" : "草稿紀錄（尚未送出企劃）",
+          isDone: Boolean(tr.submitted),
+          rows: [
+            { label: "探究主題", value: topicObj ? topicObj.name : "尚未選擇主題" },
+            { label: "引用資料與請教對象", value: `${citedStr} ｜ 優先請教：${tr.role || "尚未選擇"}` },
+            { label: "六何法整理（5W1H）", value: `何人：${w.who || "—"} ｜ 何時：${w.when || "—"} ｜ 何地：${w.where || "—"} ｜ 為何：${w.why || "—"}` },
+            { label: "我的做法與行動省思", value: tr.actionPlan ? tr.actionPlan.trim() : "尚未填寫" },
+            { label: "我的補充筆記", value: note || "以證據讀歷史、以 Gaga 敬山海、以母語傳記憶！" }
+          ]
+        };
+      }
+      const L = LESSONS[stationId];
+      const predIdx = state.predictions[stationId];
+      const predText = typeof predIdx === "number" ? L.predictOptions[predIdx] : "尚未點選預測";
+      const ev = state.evidence[stationId];
+      const evText = ev && ev.passed
+        ? `✓ 魔法棒證據檢核過關（找到 ${ev.foundCorrect}/${ev.totalCorrect} 條正確證據）`
+        : (ev && ev.checkedOnce ? `已檢核：找到 ${ev.foundCorrect}/${ev.totalCorrect} 條（待修正）` : "尚未進行證據檢核");
+      const tl = state.tools[stationId];
+      let toolOkCnt = 0;
+      if (tl && Array.isArray(tl.answers)) {
+        toolOkCnt = L.tool.rows.filter((r, i) => String(tl.answers[i]) === String(r.ans)).length;
+      }
+      const toolText = tl && tl.passed
+        ? `✓ 配對表全部正確（${L.tool.rows.length}/${L.tool.rows.length} 欄）`
+        : (tl && tl.checkedOnce ? `已配對檢查：正確 ${toolOkCnt}/${L.tool.rows.length} 欄` : "尚未完成條件配對表");
+
+      const taskMarks = L.tasks.map((t, i) => {
+        const p = state.tasks[`${stationId}-${i}`];
+        if (typeof p !== "number") return `挑戰${i + 1}：未答`;
+        return `挑戰${i + 1}：${p === t.answer ? "✓" : "待修正"}`;
+      });
+      const taskRight = L.tasks.filter((t, i) => state.tasks[`${stationId}-${i}`] === t.answer).length;
+
+      const scenMarks = L.scenarios.map((s, i) => {
+        const p = state.scenarios[`${stationId}-${i}`];
+        if (typeof p !== "number") return `遷移${i + 1}：未答`;
+        return `遷移${i + 1}：${p === s.answer ? "✓" : "待修正"}`;
+      });
+      const scenRight = L.scenarios.filter((s, i) => state.scenarios[`${stationId}-${i}`] === s.answer).length;
+
+      const doneCount = (ev && ev.passed ? 1 : 0) + (tl && tl.passed ? 1 : 0) + taskRight + scenRight;
+      const totalItems = 2 + L.tasks.length + L.scenarios.length;
+      const allDone = isLessonDone(stationId);
+      return {
+        doneText: allDone ? `✓ 本站 ${totalItems} 項任務皆已完成` : `進行中：已完成 ${doneCount} / ${totalItems} 項過關任務`,
+        isDone: allDone,
+        rows: [
+          { label: "投入｜我的直覺預測", value: predText },
+          { label: "聚焦｜魔法棒證據檢核", value: evText },
+          { label: "組織｜條件配對表", value: toolText },
+          { label: `組織與遷移｜探究挑戰(${taskRight}/${L.tasks.length}) & 生活遷移(${scenRight}/${L.scenarios.length})`, value: `${taskMarks.join("  ")} ｜ ${scenMarks.join("  ")}` },
+          { label: "我的學習收穫", value: note || "（未填寫補充筆記）" }
+        ]
+      };
+    }
+
+    function downloadStationRecordPNG(stationId) {
+      const cfg = PADLET_STATIONS[stationId];
+      if (!cfg) return;
+      const studentName = (state.certName || "").trim();
+      const statusBox = document.getElementById(`rec-status-${stationId}`);
+      const previewBox = document.getElementById(`rec-preview-${stationId}`);
+      if (!studentName) {
+        if (statusBox) {
+          statusBox.innerHTML = `<div class="fb warn" style="margin-top:10px;">請先在上方輸入「座號與姓名」，這樣老師在 Padlet 才知道這張紀錄圖卡是你的喔！</div>`;
+        }
+        document.getElementById(`rec-name-${stationId}`)?.focus();
+        return;
+      }
+
+      const data = buildStationRecordItems(stationId);
+      const canvas = document.createElement("canvas");
+      canvas.width = 1200;
+      canvas.height = 880;
+      const ctx = canvas.getContext("2d");
+
+      ctx.fillStyle = "#fcfaf5";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      drawRoundRect(ctx, 26, 26, 1148, 828, 26, "#ffffff", "#d6ccb8", 3);
+
+      drawRoundRect(ctx, 48, 48, 1104, 118, 20, cfg.accent, null, 0);
+      ctx.fillStyle = "#d9ebe2";
+      ctx.font = '700 20px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+      ctx.fillText("BCILUNG RU URAW · 宜蘭金岳清代臺灣探究站（第三單元）", 78, 86);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = '900 36px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+      ctx.fillText(`${cfg.stationLabel}｜學習紀錄卡`, 78, 136);
+
+      const pillW = 330;
+      drawRoundRect(ctx, 1126 - pillW, 76, pillW, 56, 28, data.isDone ? "#e7f6ee" : "#fbf3e2", null, 0);
+      ctx.fillStyle = data.isDone ? "#1f6e4a" : "#84540f";
+      ctx.font = '800 21px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+      ctx.textAlign = "center";
+      ctx.fillText(data.doneText, 1126 - pillW / 2, 111);
+      ctx.textAlign = "left";
+
+      drawRoundRect(ctx, 48, 182, 1104, 64, 14, cfg.softBg, "#d2ddd6", 1.5);
+      ctx.fillStyle = "#1e2824";
+      ctx.font = '800 24px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+      const groupStr = state.groupName ? `　｜　組別：${state.groupName}` : "";
+      const dateStr = new Date().toLocaleDateString("zh-TW");
+      ctx.fillText(`小探究員：${studentName}${groupStr}　｜　日期：${dateStr}`, 72, 222);
+
+      let curY = 264;
+      const boxHList = stationId === "transfer" ? [84, 84, 120, 118, 84] : [100, 88, 88, 100, 114];
+      data.rows.forEach((row, idx) => {
+        const bh = boxHList[idx] || 96;
+        drawRoundRect(ctx, 48, curY, 1104, bh, 14, idx === 4 ? "#fffdf6" : "#faf8f2", "#e2dac8", 1.5);
+        drawRoundRect(ctx, 48, curY, 10, bh, 5, cfg.accent, null, 0);
+
+        ctx.fillStyle = cfg.accent;
+        ctx.font = '800 20px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+        ctx.fillText(row.label, 76, curY + 32);
+
+        ctx.fillStyle = "#1e2824";
+        ctx.font = '600 21px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+        const maxLines = bh >= 110 ? 3 : 2;
+        wrapCanvasText(ctx, row.value, 76, curY + 62, 1052, 28, maxLines);
+        curY += bh + 12;
+      });
+
+      ctx.fillStyle = "#52615b";
+      ctx.font = '700 18px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+      ctx.fillText("五年級社會第三單元〈成為清帝國的領土〉｜ 以證據讀歷史・以 Gaga 敬山海・以母語傳記憶", 60, 834);
+
+      const dataUrl = canvas.toDataURL("image/png");
+      const safeName = studentName.replace(/[\\/:*?"<>|\s]+/g, "_");
+      const fileName = `金岳清代探究站_${stationId}_${safeName}.png`;
+
+      const a = document.createElement("a");
+      a.href = dataUrl;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+
+      if (statusBox) {
+        statusBox.innerHTML = `<div class="fb ok" style="margin-top:10px;">✓ 已為 <strong>${escapeHtml(studentName)}</strong> 產生並下載圖卡（<code>${escapeHtml(fileName)}</code>）！現在可前往 Padlet 分享學習成果。</div>`;
+      }
+      if (previewBox) {
+        previewBox.innerHTML = `
+          <div class="padlet-preview-wrap">
+            <div style="font-size:.86rem;color:var(--muted);font-weight:700;">圖卡預覽（若平板未自動下載，可直接長按下方圖片儲存）：</div>
+            <img src="${dataUrl}" alt="${escapeHtml(cfg.stationLabel)}學習紀錄圖卡預覽" />
+          </div>
+        `;
+      }
+    }
+
+    /* ============================================================
+       7. 魔法棒母語語音播放器（授課教師親錄本地音檔）
+       ============================================================ */
+    let activeAudio = null;
+    let activeAudioBtn = null;
+
+    function resetAudioBtn() {
+      if (activeAudioBtn) {
+        activeAudioBtn.classList.remove("playing");
+        activeAudioBtn.innerHTML = `<span class="wand-ico">✦</span> 魔法棒聽發音`;
+        activeAudioBtn = null;
+      }
+    }
+
+    function playVocabAudio(idx, btn) {
+      const v = VOCAB[idx];
+      if (!v || !v.audio) return;
+      const statusEl = document.getElementById("vocab-audio-status");
+
+      if (activeAudio) {
+        activeAudio.pause();
+        activeAudio.currentTime = 0;
+        activeAudio = null;
+      }
+      resetAudioBtn();
+
+      const audio = new Audio(v.audio);
+      activeAudio = audio;
+      activeAudioBtn = btn;
+      btn.classList.add("playing");
+      btn.innerHTML = `<span class="wand-ico">✦</span> 播放中…`;
+      if (statusEl) statusEl.textContent = `✦ 正在播放宜蘭澤敖利泰雅語：${v.word}（${v.zh}）`;
+
+      audio.addEventListener("ended", () => {
+        if (activeAudio === audio) {
+          resetAudioBtn();
+          if (statusEl) statusEl.textContent = `✓ 播放完畢：${v.word}（${v.zh}）— 再按一次魔法棒可以跟著重聽！`;
+        }
+      });
+      audio.addEventListener("error", () => {
+        if (activeAudio === audio) {
+          resetAudioBtn();
+          if (statusEl) statusEl.textContent = `目前無法載入「${v.word}」音檔，請確認音量與檔案路徑（${v.audio}）後再試一次。`;
+        }
+      });
+      audio.play().catch(() => {
+        resetAudioBtn();
+        if (statusEl) statusEl.textContent = `請再輕點一次魔法棒按鈕以播放「${v.word}」發音。`;
+      });
+    }
+
+    /* ============================================================
+       8. 頂層事件委派與 Hash 路由
+       ============================================================ */
+    document.addEventListener("click", (e) => {
+      const vocabBtn = e.target.closest("[data-play-vocab]");
+      if (vocabBtn) {
+        playVocabAudio(Number(vocabBtn.dataset.playVocab), vocabBtn);
+        return;
+      }
+      const zImg = e.target.closest("[data-zoom-img]");
+      if (zImg) {
+        openLightbox(
+          zImg.dataset.zoomTitle || "放大檢視",
+          `<img src="${zImg.dataset.zoomImg}" alt="${escapeHtml(zImg.dataset.zoomTitle || '')}"/>`,
+          zImg.dataset.zoomCap || ""
+        );
+        return;
+      }
+      if (!e.target.closest("button")) {
+        const zSvg = e.target.closest("[data-zoom-svg]");
+        if (zSvg && SVG_DIAGRAMS[zSvg.dataset.zoomSvg]) {
+          openLightbox(
+            zSvg.dataset.zoomTitle || "教學圖解",
+            SVG_DIAGRAMS[zSvg.dataset.zoomSvg](""),
+            zSvg.dataset.zoomCap || ""
+          );
+          return;
+        }
+      }
+
+      const animBtn = e.target.closest("[data-play-anim]");
+      if (animBtn) {
+        const key = animBtn.dataset.playAnim;
+        const mode = animBtn.dataset.animMode || "play";
+        const target = document.getElementById(animBtn.dataset.target);
+        if (target && SVG_DIAGRAMS[key]) {
+          target.innerHTML = SVG_DIAGRAMS[key]("");
+          void target.offsetWidth;
+          target.innerHTML = SVG_DIAGRAMS[key](mode);
+        }
+        return;
+      }
+
+      const dlRecBtn = e.target.closest("[data-download-record]");
+      if (dlRecBtn) {
+        downloadStationRecordPNG(dlRecBtn.dataset.downloadRecord);
+        return;
+      }
+
+      const warmBtn = e.target.closest("[data-check-warm]");
+      if (warmBtn) {
+        const wid = warmBtn.dataset.checkWarm;
+        const checked = app.querySelector(`input[name="warm-${wid}"]:checked`);
+        if (!checked) { alert("請先選擇一個選項再檢查喔！"); return; }
+        state.warmups[wid] = Number(checked.value);
+        saveState();
+        renderHome();
+        return;
+      }
+
+      const evBtn = e.target.closest("[data-check-evidence]");
+      if (evBtn) {
+        const id = evBtn.dataset.checkEvidence;
+        const L = LESSONS[id];
+        const checked = Array.from(app.querySelectorAll(`input[name="ev-${id}"]:checked`)).map(i => Number(i.value));
+        const totalCorrect = L.evidence.items.filter(x => x.correct).length;
+        const foundCorrect = checked.filter(idx => L.evidence.items[idx].correct).length;
+        const wrongPicked = checked.filter(idx => !L.evidence.items[idx].correct).length;
+        const passed = foundCorrect === totalCorrect && wrongPicked === 0;
+        state.evidence[id] = { checked, checkedOnce: true, passed, foundCorrect, totalCorrect, wrongPicked };
+        saveState();
+        renderLesson(id);
+        const wand = document.getElementById(`wand-${id}`);
+        if (wand) wand.classList.add("wand-active");
+        return;
+      }
+
+      const toolBtn = e.target.closest("[data-check-tool]");
+      if (toolBtn) {
+        const id = toolBtn.dataset.checkTool;
+        const L = LESSONS[id];
+        const answers = L.tool.rows.map((_, rIdx) => {
+          const sel = app.querySelector(`[data-tool-row="${id}-${rIdx}"]`);
+          return sel ? sel.value : "";
+        });
+        const passed = L.tool.rows.every((r, rIdx) => String(answers[rIdx]) === String(r.ans));
+        state.tools[id] = { answers, checkedOnce: true, passed };
+        saveState();
+        renderLesson(id);
+        return;
+      }
+
+      const taskBtn = e.target.closest("[data-check-task]");
+      if (taskBtn) {
+        const id = taskBtn.dataset.checkTask;
+        const tIdx = Number(taskBtn.dataset.tidx);
+        const checked = app.querySelector(`input[name="task-${id}-${tIdx}"]:checked`);
+        if (!checked) { alert("請先選擇一個答案喔！"); return; }
+        state.tasks[`${id}-${tIdx}`] = Number(checked.value);
+        saveState();
+        renderLesson(id);
+        return;
+      }
+
+      const scenBtn = e.target.closest("[data-check-scen]");
+      if (scenBtn) {
+        const id = scenBtn.dataset.checkScen;
+        const sIdx = Number(scenBtn.dataset.sidx);
+        const checked = app.querySelector(`input[name="scen-${id}-${sIdx}"]:checked`);
+        if (!checked) { alert("請先選擇一個判斷喔！"); return; }
+        state.scenarios[`${id}-${sIdx}`] = Number(checked.value);
+        saveState();
+        renderLesson(id);
+        return;
+      }
+    });
+
+    document.addEventListener("input", (e) => {
+      const nameEl = e.target.closest("[data-record-name]");
+      if (nameEl) {
+        state.certName = nameEl.value;
+        saveState();
+        return;
+      }
+      const noteEl = e.target.closest("[data-record-note]");
+      if (noteEl) {
+        const sid = noteEl.dataset.recordNote;
+        if (!state.stationNotes) state.stationNotes = {};
+        state.stationNotes[sid] = noteEl.value;
+        saveState();
+      }
+    });
+
+    document.addEventListener("change", (e) => {
+      const grpEl = e.target.closest("[data-record-group]");
+      if (grpEl) {
+        state.groupName = grpEl.value;
+        saveState();
+        return;
+      }
+      const predEl = e.target.closest("[data-pred]");
+      if (predEl) {
+        const id = predEl.dataset.pred;
+        state.predictions[id] = Number(predEl.value);
+        saveState();
+        renderLesson(id);
+      }
+    });
+
+    function router() {
+      const raw = (location.hash || "#home").replace(/^#/, "");
+      const route = raw === "warmup-box" ? "home" : raw;
+      document.querySelectorAll("nav.main-nav a").forEach(a => {
+        const key = a.dataset.nav;
+        const active = (route === key) || (key === "home" && ["stage1", "stage2", "stage3", "transfer"].includes(route));
+        if (active) a.setAttribute("aria-current", "page");
+        else a.removeAttribute("aria-current");
+      });
+
+      if (route === "stage1" || route === "stage2" || route === "stage3") renderLesson(route);
+      else if (route === "transfer") renderTransfer();
+      else if (route === "quiz") renderQuiz();
+      else if (route === "teacher") renderTeacher();
+      else if (route === "log") renderLog();
+      else renderHome();
+
+      updateNavPill();
+      if (raw === "warmup-box") {
+        setTimeout(() => document.getElementById("warmup-box")?.scrollIntoView({ behavior: "smooth" }), 50);
+      } else {
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
+    }
+
+    window.addEventListener("hashchange", router);
+    router();
+  })();
+  </script>
+</body>
+</html>
